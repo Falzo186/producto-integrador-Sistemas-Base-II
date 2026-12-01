@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=1 mensaje contiene "'importar' debe aparecer antes de las clases, variables y metodos"
+// A10: 'importar' despues de una declaracion
+entero x = 1;
+importar java.util.Random;

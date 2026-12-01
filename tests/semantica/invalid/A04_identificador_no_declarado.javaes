@@ -1,0 +1,12 @@
+// ESPERADO: error linea=7 columna=16 mensaje contiene "el identificador 'b' no esta declarado"
+// ESPERADO: error linea=9 columna=5 mensaje contiene "el identificador 'c' no esta declarado"
+// ESPERADO: error linea=10 columna=14 mensaje contiene "el metodo 'noExiste' no esta declarado"
+// ESPERADO: error linea=11 columna=9 mensaje contiene "el identificador 'true' no esta declarado (en JavaES se escribe 'verdadero')"
+// A4: identificador (variable o metodo) no declarado
+vacio f() {
+    entero a = b + 1;
+    imprimir(a);
+    c = 5;
+    imprimir(noExiste(a));
+    a = true;
+}

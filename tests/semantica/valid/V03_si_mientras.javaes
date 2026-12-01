@@ -1,0 +1,36 @@
+// si / sino, mientras, romper y continuar
+// SALIDA_ESPERADA: -1
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 8
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: si
+entero clasificar(entero n) {
+    si (n < 0) {
+        retornar -1;
+    } sino {
+        si (n == 0) {
+            retornar 0;
+        }
+    }
+    retornar 1;
+}
+vacio principal() {
+    imprimir(clasificar(-5));
+    imprimir(clasificar(0));
+    imprimir(clasificar(9));
+    entero i = 0;
+    entero suma = 0;
+    mientras (i < 5) {
+        i++;
+        si (i == 2) { continuar; }
+        si (i == 5) { romper; }
+        suma += i;
+    }
+    imprimir(suma);
+    entero n = 3;
+    mientras (n > 0) { n--; }
+    imprimir(n);
+    si (falso) { imprimir("no"); }
+    si (verdadero) { imprimir("si"); } sino { imprimir("no"); }
+}

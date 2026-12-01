@@ -1,0 +1,46 @@
+// Recursion directa y mutua, y uso de metodos/variables declarados mas abajo (gracias al primer recorrido)
+// SALIDA_ESPERADA: 120
+// SALIDA_ESPERADA: 55
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 42
+vacio principal() {
+    imprimir(factorial(5));
+    imprimir(fib(10));
+    imprimir(esPar(10));
+    imprimir(esImpar(7));
+    Nodo a = nuevo Nodo();
+    Nodo b = nuevo Nodo();
+    a.valor = 3;
+    b.valor = 4;
+    a.siguiente = b;
+    imprimir(a.sumar());
+    imprimir(usaDespues());
+}
+entero factorial(entero n) {
+    si (n <= 1) { retornar 1; }
+    retornar n * factorial(n - 1);
+}
+entero fib(entero n) {
+    si (n < 2) { retornar n; }
+    retornar fib(n - 1) + fib(n - 2);
+}
+booleano esPar(entero n) {
+    si (n == 0) { retornar verdadero; }
+    retornar esImpar(n - 1);
+}
+booleano esImpar(entero n) {
+    si (n == 0) { retornar falso; }
+    retornar esPar(n - 1);
+}
+clase Nodo {
+    entero valor;
+    Nodo siguiente;
+    entero sumar() {
+        si (siguiente == nulo) { retornar valor; }
+        retornar valor + siguiente.sumar();
+    }
+}
+entero usaDespues() { retornar declaradaAlFinal; }
+entero declaradaAlFinal = 42;

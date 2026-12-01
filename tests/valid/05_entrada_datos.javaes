@@ -1,0 +1,32 @@
+// VALIDO 5: pide datos al usuario con leer() y valida lo que escriba
+// ENTRADA: Carlos
+// ENTRADA: veinte
+// ENTRADA: 20
+// SALIDA_ESPERADA: Escribe tu nombre:
+// SALIDA_ESPERADA: Escribe tu edad:
+// SALIDA_ESPERADA: Eso no es un numero, intenta otra vez
+// SALIDA_ESPERADA: Escribe tu edad:
+// SALIDA_ESPERADA: Hola Carlos, tienes 20 y eres mayor de edad
+
+entero leerEdad() {
+    para (entero intento = 0; intento < 3; intento++) {
+        imprimir("Escribe tu edad:");
+        intentar {
+            retornar Integer.parseInt(leer());
+        } capturar (NumberFormatException e) {
+            imprimir("Eso no es un numero, intenta otra vez");
+        }
+    }
+    retornar 0;
+}
+
+vacio principal() {
+    imprimir("Escribe tu nombre:");
+    cadena nombre = leer();
+    entero edad = leerEdad();
+    cadena tipo = "menor";
+    si (edad >= 18) {
+        tipo = "mayor";
+    }
+    imprimir("Hola " + nombre + ", tienes " + edad + " y eres " + tipo + " de edad");
+}

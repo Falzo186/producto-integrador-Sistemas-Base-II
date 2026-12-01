@@ -1,0 +1,12 @@
+// ESPERADO: error linea=7 columna=15 mensaje contiene "'Gato' no se puede convertir a 'Perro'"
+// ESPERADO: error linea=9 columna=16 mensaje contiene "'Perro' no se puede convertir a 'cadena'"
+// B11: objetos de clases distintas no son compatibles (JavaES no tiene herencia)
+clase Perro { }
+clase Gato { }
+vacio f() {
+    Perro p = nuevo Gato();
+    Gato g = nulo;
+    cadena s = p;
+    imprimir(g);
+    imprimir(s);
+}

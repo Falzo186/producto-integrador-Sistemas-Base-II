@@ -1,0 +1,13 @@
+// ESPERADO: error linea=10 columna=22 mensaje contiene "el identificador 't' no esta declarado"
+// Decision de diseno: cada 'caso' tiene su propio ambito
+vacio f(entero n) {
+    cambiar (n) {
+        caso 1:
+            entero t = 1;
+            imprimir(t);
+            romper;
+        caso 2:
+            imprimir(t);
+            romper;
+    }
+}

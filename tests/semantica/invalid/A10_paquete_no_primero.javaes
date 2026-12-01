@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=1 mensaje contiene "'paquete' debe ser la primera declaracion del archivo"
+// A10: 'paquete' debe ser lo primero del archivo
+importar java.util.Random;
+paquete app;

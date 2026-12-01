@@ -1,0 +1,10 @@
+// Clases vacias y combinaciones validas de modificadores (sin metodo principal: solo debe compilar)
+publico clase Vacia { }
+final clase Sellada { }
+publico final clase Ambas {
+    publico estatico final entero UNO = 1;
+    protegido entero dos;
+    privado estatico entero tres = 3;
+    publico estatico entero sumar() { retornar UNO + tres; }
+    protegido final vacio nada() { dos = 2; }
+}

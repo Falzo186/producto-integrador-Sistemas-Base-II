@@ -1,0 +1,18 @@
+// Una variable puede llamarse igual que una clase (en Java la variable gana en las
+// expresiones, pero el nombre sigue sirviendo como tipo y en 'nuevo').
+// SALIDA_ESPERADA: 9
+// SALIDA_ESPERADA: 4
+// SALIDA_ESPERADA: 2
+clase Punto {
+    estatico entero creados = 0;
+    entero x;
+}
+vacio principal() {
+    Punto Punto = nuevo Punto();
+    Punto.x = 9;
+    imprimir(Punto.x);
+    Punto otro = nuevo Punto();
+    otro.x = 4;
+    imprimir(otro.x);
+    imprimir(2);
+}

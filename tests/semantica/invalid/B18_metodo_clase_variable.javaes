@@ -1,0 +1,17 @@
+// ESPERADO: error linea=11 columna=9 mensaje contiene "'doble' es un metodo: para llamarlo escriba doble(...)"
+// ESPERADO: error linea=12 columna=5 mensaje contiene "'x' es una variable, no un metodo: no se puede llamar"
+// ESPERADO: error linea=13 columna=16 mensaje contiene "'Cosa' es el nombre de una clase y no puede usarse como valor"
+// ESPERADO: error linea=14 columna=5 mensaje contiene "'Cosa' es una clase, no un metodo: para crear un objeto use 'nuevo Cosa()'"
+// ESPERADO: error linea=15 columna=26 mensaje contiene "solo se puede llamar a un metodo por su nombre"
+// B18: confundir metodos, variables y clases
+entero doble(entero n) { retornar n * 2; }
+clase Cosa { }
+vacio f() {
+    entero x = 1;
+    x = doble;
+    x();
+    entero y = Cosa;
+    Cosa();
+    entero z = (doble(1))(2);
+    imprimir(x + y + z);
+}

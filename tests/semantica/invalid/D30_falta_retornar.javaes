@@ -1,0 +1,35 @@
+// ESPERADO: error linea=11 columna=1 mensaje contiene "al metodo 'a' (linea 9) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=14 columna=1 mensaje contiene "al metodo 'b' (linea 12) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=17 columna=1 mensaje contiene "al metodo 'c' (linea 15) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=20 columna=1 mensaje contiene "al metodo 'd' (linea 18) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=23 columna=1 mensaje contiene "al metodo 'e' (linea 21) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=25 columna=1 mensaje contiene "al metodo 'f' (linea 24) le falta 'retornar' un valor en algun camino"
+// ESPERADO: error linea=28 columna=1 mensaje contiene "al metodo 'g' (linea 26) le falta 'retornar' un valor en algun camino"
+// D30: metodos no 'vacio' con algun camino sin 'retornar' (los okN son validos y no deben marcarse)
+entero a(entero n) {
+    si (n > 0) { retornar 1; }
+}
+entero b(entero n) {
+    mientras (n > 0) { n--; }
+}
+entero c(entero n) {
+    cambiar (n) { caso 1: retornar 1; defecto: romper; }
+}
+entero d(entero n) {
+    intentar { retornar n; } capturar (Exception e) { imprimir(e); }
+}
+entero e(entero n) {
+    para (;;) { si (n > 3) { romper; } n++; }
+}
+entero f() {
+}
+entero g(entero n) {
+    cambiar (n) { caso 1: retornar 1; caso 2: retornar 2; }
+}
+entero ok1(entero n) { si (n > 0) { retornar 1; } sino { retornar 2; } }
+entero ok2() { mientras (verdadero) { } }
+entero ok3(entero n) { cambiar (n) { caso 1: retornar 1; defecto: retornar 0; } }
+entero ok4(entero n) { intentar { retornar n; } capturar (Exception e) { retornar 0; } }
+entero ok5(entero n) { hacer { n++; } mientras (verdadero); }
+entero ok6(entero n) { intentar { n++; } capturar (Exception e) { n--; } finalmente { retornar n; } }
+entero ok7(entero n) { para (;;) { n++; } }

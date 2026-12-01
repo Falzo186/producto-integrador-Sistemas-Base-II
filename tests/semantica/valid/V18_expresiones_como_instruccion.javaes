@@ -1,0 +1,47 @@
+// Expresiones que si son instrucciones validas, parentesis sobre variables y prefijos encadenados
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: -5
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 11
+// SALIDA_ESPERADA: 8
+// SALIDA_ESPERADA: 21
+// SALIDA_ESPERADA: 10
+clase Contador {
+    entero n;
+    Contador subir() {
+        n++;
+        retornar este;
+    }
+}
+vacio principal() {
+    entero x = 1;
+    (x) = 5;
+    x++;
+    ++x;
+    x--;
+    --x;
+    imprimir(x);
+    entero y = - -x;
+    imprimir(y);
+    imprimir(-(-x));
+    imprimir(- - -x);
+    imprimir(!!verdadero);
+    Contador c = nuevo Contador;
+    c.subir().subir().subir();
+    imprimir(c.n);
+    nuevo Contador().subir();
+    nuevo Contador();
+    c.n = c.n + (x = 2) * 3;
+    imprimir(c.n + x);
+    entero a;
+    entero b;
+    a = b = 4;
+    imprimir(a + b);
+    a += b -= 1;
+    imprimir(a * b);
+    (c).n++;
+    imprimir((c).n);
+}

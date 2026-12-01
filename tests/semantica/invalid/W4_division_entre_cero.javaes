@@ -1,0 +1,13 @@
+// ESPERADO: advertencia linea=7 columna=16 mensaje contiene "division entre cero: lanzara un error al ejecutar"
+// ESPERADO: advertencia linea=8 columna=16 mensaje contiene "division entre cero: lanzara un error al ejecutar"
+// ESPERADO: advertencia linea=9 columna=7 mensaje contiene "division entre cero: lanzara un error al ejecutar"
+// ESPERADO: advertencia linea=10 columna=16 mensaje contiene "division entre cero: lanzara un error al ejecutar"
+// W4: division o modulo ENTERO entre cero constante (con decimales no hay error al ejecutar)
+vacio f(entero n, decimal d) {
+    imprimir(n / 0);
+    imprimir(n % 0);
+    n /= 0;
+    imprimir(n / (1 - 1));
+    imprimir(d / 0);
+    imprimir(n / 0.0);
+}

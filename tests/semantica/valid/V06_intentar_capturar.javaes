@@ -1,0 +1,51 @@
+// intentar / capturar / finalmente: orden de capturas, excepcion verificada de una llamada a Java, anidamiento
+// SALIDA_ESPERADA: fin dividir
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: division invalida
+// SALIDA_ESPERADA: fin dividir
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: nulo
+// SALIDA_ESPERADA: dormido
+// SALIDA_ESPERADA: no es numero
+// SALIDA_ESPERADA: externo
+entero dividir(entero a, entero b) {
+    intentar {
+        retornar a / b;
+    } capturar (ArithmeticException e) {
+        imprimir("division invalida");
+        retornar 0;
+    } finalmente {
+        imprimir("fin dividir");
+    }
+}
+vacio principal() {
+    imprimir(dividir(6, 3));
+    imprimir(dividir(1, 0));
+    intentar {
+        cadena s = nulo;
+        imprimir(s.length());
+    } capturar (NullPointerException e) {
+        imprimir("nulo");
+    } capturar (RuntimeException e) {
+        imprimir("otra");
+    } capturar (Exception e) {
+        imprimir("general");
+    }
+    intentar {
+        Thread.sleep(1);
+        imprimir("dormido");
+    } capturar (InterruptedException e) {
+        imprimir("interrumpido");
+    }
+    entero cero = 0;
+    intentar {
+        intentar {
+            imprimir(Integer.parseInt("x1"));
+        } capturar (NumberFormatException e) {
+            imprimir("no es numero");
+            imprimir(10 / cero);
+        }
+    } capturar (Throwable t) {
+        imprimir("externo");
+    }
+}

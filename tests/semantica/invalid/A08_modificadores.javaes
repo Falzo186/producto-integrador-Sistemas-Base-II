@@ -1,0 +1,22 @@
+// ESPERADO: error linea=10 columna=9 mensaje contiene "modificador 'publico' repetido"
+// ESPERADO: error linea=11 columna=1 mensaje contiene "una clase no puede declararse 'privado' (solo 'publico' o 'final')"
+// ESPERADO: error linea=12 columna=1 mensaje contiene "una clase no puede declararse 'estatico' (solo 'publico' o 'final')"
+// ESPERADO: error linea=13 columna=1 mensaje contiene "una clase no puede declararse 'protegido' (solo 'publico' o 'final')"
+// ESPERADO: error linea=15 columna=13 mensaje contiene "modificadores de visibilidad contradictorios: 'publico' y 'privado'"
+// ESPERADO: error linea=16 columna=11 mensaje contiene "modificador 'final' repetido"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "el modificador 'publico' no se permite en una variable local (solo 'final')"
+// ESPERADO: error linea=19 columna=9 mensaje contiene "el modificador 'estatico' no se permite en una variable local (solo 'final')"
+// A8: modificadores repetidos, contradictorios o no permitidos
+publico publico clase A { }
+privado clase B { }
+estatico clase C { }
+protegido clase E { }
+clase D {
+    publico privado entero x;
+    final final entero y = 1;
+    vacio m() {
+        publico entero z = 1;
+        estatico final entero w = 2;
+        imprimir(z + w + x + y);
+    }
+}

@@ -1,0 +1,24 @@
+// ESPERADO: error linea=8 columna=14 mensaje contiene "el metodo 'sinValor' es 'vacio' y no puede retornar un valor"
+// ESPERADO: error linea=11 columna=14 mensaje contiene "el metodo 'otro' es 'vacio' y no puede retornar un valor"
+// ESPERADO: error linea=15 columna=9 mensaje contiene "'retornar' sin valor: el metodo 'conValor' debe retornar un valor de tipo 'entero'"
+// ESPERADO: error linea=17 columna=14 mensaje contiene "en el retorno del metodo 'conValor': tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// ESPERADO: error linea=20 columna=14 mensaje contiene "en el retorno del metodo 'recortar': posible perdida de precision al convertir 'decimal' a 'entero'"
+// D29: 'retornar' con o sin valor donde no corresponde, y tipo de retorno incompatible
+vacio sinValor() {
+    retornar 5;
+}
+vacio otro() {
+    retornar sinValor();
+}
+entero conValor(entero n) {
+    si (n > 0) {
+        retornar;
+    }
+    retornar "uno";
+}
+entero recortar(decimal d) {
+    retornar d;
+}
+decimal ampliar(entero n) {
+    retornar n;
+}

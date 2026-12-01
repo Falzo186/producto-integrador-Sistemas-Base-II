@@ -1,0 +1,15 @@
+// ESPERADO: error linea=7 columna=12 mensaje contiene "en la inicializacion de 'g': tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// ESPERADO: error linea=8 columna=12 mensaje contiene "referencia adelantada: 'k' se usa antes de su declaracion (linea 9)"
+// ESPERADO: error linea=10 columna=17 mensaje contiene "'propio' se usa en su propia inicializacion"
+// ESPERADO: error linea=12 columna=22 mensaje contiene "'booleano' no se puede convertir a 'entero'"
+// ESPERADO: error linea=12 columna=37 mensaje contiene "el identificador 'tope' no esta declarado"
+// Errores en inicializadores globales (incluida la referencia adelantada) y en la cabecera de un 'para'
+entero g = "texto";
+entero h = k + 1;
+entero k = 2;
+entero propio = propio;
+vacio f() {
+    para (entero i = verdadero; i < tope; i++) {
+        imprimir(i);
+    }
+}

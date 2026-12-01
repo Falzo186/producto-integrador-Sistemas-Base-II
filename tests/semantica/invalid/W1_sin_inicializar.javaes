@@ -1,0 +1,59 @@
+// ESPERADO: advertencia linea=13 columna=14 mensaje contiene "la variable 'x' podria usarse sin haber sido inicializada (declarada en la linea 11)"
+// ESPERADO: advertencia linea=16 columna=5 mensaje contiene "la variable 'y' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=19 columna=14 mensaje contiene "la variable 'z' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=22 columna=14 mensaje contiene "la variable 's' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=25 columna=14 mensaje contiene "la variable 'b' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=27 columna=14 mensaje contiene "la variable 'o' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=30 columna=14 mensaje contiene "la variable 'd' podria usarse sin haber sido inicializada"
+// ESPERADO: advertencia linea=30 columna=18 mensaje contiene "la variable 'c' podria usarse sin haber sido inicializada"
+// W1: variable local usada sin valor en algun camino. Es ADVERTENCIA: el traductor le da el valor por defecto
+vacio f(entero n) {
+    entero x;
+    si (n > 0) { x = 1; }
+    imprimir(x);
+    imprimir(x);
+    entero y;
+    y++;
+    entero z;
+    mientras (n > 0) { z = n; n--; }
+    imprimir(z);
+    cadena s;
+    intentar { s = "a"; } capturar (Exception e) { imprimir(e); }
+    imprimir(s);
+    booleano b;
+    cambiar (n) { caso 1: b = verdadero; romper; caso 2: b = falso; }
+    imprimir(b);
+    Object o;
+    imprimir(o);
+    decimal d;
+    caracter c;
+    imprimir(d + c);
+}
+vacio sinAvisos(entero n) {
+    entero a;
+    si (n > 0) { a = 1; } sino { a = 2; }
+    imprimir(a);
+    entero b;
+    b = 5;
+    imprimir(b);
+    booleano listo;
+    si (n > 0 && (listo = verdadero)) { imprimir(listo); }
+    entero c;
+    mientras (verdadero) { c = n; romper; }
+    imprimir(c);
+    entero d;
+    cambiar (n) { caso 1: d = 1; romper; defecto: d = 0; }
+    imprimir(d);
+    entero e;
+    intentar { e = 1; } capturar (Exception ex) { e = 2; }
+    imprimir(e);
+    entero g;
+    hacer { g = n; } mientras (g > 100);
+    imprimir(g);
+    entero h;
+    para (h = 0; h < 2; h++) { imprimir(h); }
+    imprimir(h);
+    entero i;
+    intentar { imprimir(n); } capturar (RuntimeException ex) { imprimir(ex); } finalmente { i = 3; }
+    imprimir(i);
+}

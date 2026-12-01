@@ -1,0 +1,190 @@
+Entrada: tests/invalid/04_error_semantico_ciclos.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ ENTERO_TIPO              │ entero           │      8 │      1 │
+│ IDENTIFICADOR            │ contar           │      8 │      8 │
+│ PARENTESIS_ABIERTO       │ (                │      8 │     14 │
+│ ENTERO_TIPO              │ entero           │      8 │     15 │
+│ IDENTIFICADOR            │ n                │      8 │     22 │
+│ PARENTESIS_CERRADO       │ )                │      8 │     23 │
+│ LLAVE_ABIERTA            │ {                │      8 │     25 │
+│ MIENTRAS                 │ mientras         │      9 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │      9 │     14 │
+│ IDENTIFICADOR            │ n                │      9 │     15 │
+│ MAYOR_QUE                │ >                │      9 │     17 │
+│ ENTERO                   │ 0                │      9 │     19 │
+│ PARENTESIS_CERRADO       │ )                │      9 │     20 │
+│ LLAVE_ABIERTA            │ {                │      9 │     22 │
+│ IDENTIFICADOR            │ n                │     10 │      9 │
+│ DECREMENTO               │ --               │     10 │     10 │
+│ PUNTO_Y_COMA             │ ;                │     10 │     12 │
+│ LLAVE_CERRADA            │ }                │     11 │      5 │
+│ LLAVE_CERRADA            │ }                │     12 │      1 │
+│ VACIO_TIPO               │ vacio            │     14 │      1 │
+│ IDENTIFICADOR            │ principal        │     14 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     14 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     14 │     17 │
+│ LLAVE_ABIERTA            │ {                │     14 │     19 │
+│ ENTERO_TIPO              │ entero           │     15 │      5 │
+│ IDENTIFICADOR            │ i                │     15 │     12 │
+│ ASIGNACION               │ =                │     15 │     14 │
+│ ENTERO                   │ 0                │     15 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     15 │     17 │
+│ ROMPER                   │ romper           │     16 │      5 │
+│ PUNTO_Y_COMA             │ ;                │     16 │     11 │
+│ MIENTRAS                 │ mientras         │     17 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     17 │     14 │
+│ IDENTIFICADOR            │ i                │     17 │     15 │
+│ SUMA                     │ +                │     17 │     17 │
+│ ENTERO                   │ 1                │     17 │     19 │
+│ PARENTESIS_CERRADO       │ )                │     17 │     20 │
+│ LLAVE_ABIERTA            │ {                │     17 │     22 │
+│ IDENTIFICADOR            │ i                │     18 │      9 │
+│ INCREMENTO               │ ++               │     18 │     10 │
+│ PUNTO_Y_COMA             │ ;                │     18 │     12 │
+│ LLAVE_CERRADA            │ }                │     19 │      5 │
+│ PARA                     │ para             │     20 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     20 │     10 │
+│ ENTERO_TIPO              │ entero           │     20 │     11 │
+│ IDENTIFICADOR            │ j                │     20 │     18 │
+│ ASIGNACION               │ =                │     20 │     20 │
+│ ENTERO                   │ 0                │     20 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     20 │     23 │
+│ IDENTIFICADOR            │ j                │     20 │     25 │
+│ MENOR_QUE                │ <                │     20 │     27 │
+│ ENTERO                   │ 3                │     20 │     29 │
+│ PUNTO_Y_COMA             │ ;                │     20 │     30 │
+│ IDENTIFICADOR            │ j                │     20 │     32 │
+│ INCREMENTO               │ ++               │     20 │     33 │
+│ PARENTESIS_CERRADO       │ )                │     20 │     35 │
+│ LLAVE_ABIERTA            │ {                │     20 │     37 │
+│ CONTINUAR                │ continuar        │     21 │      9 │
+│ PUNTO_Y_COMA             │ ;                │     21 │     18 │
+│ IMPRIMIR                 │ imprimir         │     22 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     22 │     17 │
+│ IDENTIFICADOR            │ j                │     22 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     22 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     22 │     20 │
+│ LLAVE_CERRADA            │ }                │     23 │      5 │
+│ ENTERO_TIPO              │ entero           │     24 │      5 │
+│ IDENTIFICADOR            │ resultado        │     24 │     12 │
+│ PUNTO_Y_COMA             │ ;                │     24 │     21 │
+│ SI                       │ si               │     25 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     25 │      8 │
+│ IDENTIFICADOR            │ i                │     25 │      9 │
+│ MAYOR_QUE                │ >                │     25 │     11 │
+│ ENTERO                   │ 0                │     25 │     13 │
+│ PARENTESIS_CERRADO       │ )                │     25 │     14 │
+│ LLAVE_ABIERTA            │ {                │     25 │     16 │
+│ IDENTIFICADOR            │ resultado        │     26 │      9 │
+│ ASIGNACION               │ =                │     26 │     19 │
+│ IDENTIFICADOR            │ contar           │     26 │     21 │
+│ PARENTESIS_ABIERTO       │ (                │     26 │     27 │
+│ IDENTIFICADOR            │ i                │     26 │     28 │
+│ PARENTESIS_CERRADO       │ )                │     26 │     29 │
+│ PUNTO_Y_COMA             │ ;                │     26 │     30 │
+│ LLAVE_CERRADA            │ }                │     27 │      5 │
+│ IMPRIMIR                 │ imprimir         │     28 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     28 │     13 │
+│ IDENTIFICADOR            │ resultado        │     28 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     28 │     23 │
+│ PUNTO_Y_COMA             │ ;                │     28 │     24 │
+│ MIENTRAS                 │ mientras         │     29 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     29 │     14 │
+│ VERDADERO                │ verdadero        │     29 │     15 │
+│ PARENTESIS_CERRADO       │ )                │     29 │     24 │
+│ LLAVE_ABIERTA            │ {                │     29 │     26 │
+│ IDENTIFICADOR            │ i                │     30 │      9 │
+│ INCREMENTO               │ ++               │     30 │     10 │
+│ PUNTO_Y_COMA             │ ;                │     30 │     12 │
+│ LLAVE_CERRADA            │ }                │     31 │      5 │
+│ IMPRIMIR                 │ imprimir         │     32 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     32 │     13 │
+│ CADENA                   │ "nunca"          │     32 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     32 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     32 │     22 │
+│ LLAVE_CERRADA            │ }                │     33 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #1
++-----------------------------------------------------+
+| Linea:       12                                     |
+| Columna:     1                                      |
++-----------------------------------------------------+
+| Descripcion: al metodo 'contar' (linea 8) le falta 'retornar' un valor en algun camino
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #2
++-----------------------------------------------------+
+| Linea:       16                                     |
+| Columna:     5                                      |
++-----------------------------------------------------+
+| Descripcion: 'romper' solo puede usarse dentro de un bucle o de un 'cambiar'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #3
++-----------------------------------------------------+
+| Linea:       17                                     |
+| Columna:     15                                     |
++-----------------------------------------------------+
+| Descripcion: la condicion de 'mientras' debe ser 'booleano', pero es 'entero'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #4
++-----------------------------------------------------+
+| Linea:       22                                     |
+| Columna:     9                                      |
++-----------------------------------------------------+
+| Descripcion: codigo inalcanzable: esta instruccion nunca se ejecuta
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ADVERTENCIA SEMANTICA #1
++-----------------------------------------------------+
+| Linea:       28                                     |
+| Columna:     14                                     |
++-----------------------------------------------------+
+| Descripcion: la variable 'resultado' podria usarse sin haber sido inicializada (declarada en la linea 24)
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #5
++-----------------------------------------------------+
+| Linea:       32                                     |
+| Columna:     5                                      |
++-----------------------------------------------------+
+| Descripcion: codigo inalcanzable: esta instruccion nunca se ejecuta
++-----------------------------------------------------+
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Se detectaron 5 error(es) semántico(s) y 1 advertencia(s).
+   No se genera la traducción a Java: corrija los errores reportados arriba.

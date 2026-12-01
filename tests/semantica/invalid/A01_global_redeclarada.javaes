@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=9 mensaje contiene "la variable global 'total' ya fue declarada (primera declaracion en la linea 3)"
+// A1: variable global redeclarada
+entero total = 1;
+decimal total = 2.0;

@@ -1,0 +1,37 @@
+// para: con declaracion, sin ella, con varias variables, vacio y anidado
+// SALIDA_ESPERADA: 6
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 9
+// SALIDA_ESPERADA: 12
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 42
+// SALIDA_ESPERADA: 1
+vacio principal() {
+    entero total = 0;
+    para (entero i = 0; i < 4; i++) { total += i; }
+    imprimir(total);
+    entero j;
+    para (j = 10; j > 7; j--) { total += 1; }
+    imprimir(j);
+    imprimir(total);
+    para (entero a = 0, b = 5; a < b; a++) { b--; total += 1; }
+    imprimir(total);
+    entero k = 0;
+    para (;;) {
+        k++;
+        si (k > 2) { romper; }
+    }
+    imprimir(k);
+    para (; k < 6;) { k += 2; }
+    imprimir(k);
+    para (entero x = 0; x < 3; x++) {
+        para (entero y = 0; y < 2; y++) {
+            si (y == 1) { continuar; }
+            total += 10;
+        }
+    }
+    imprimir(total);
+    para (k = 0, j = 0; k < 2; k++) { j += k; }
+    imprimir(j);
+}

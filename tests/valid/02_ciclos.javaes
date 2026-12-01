@@ -1,0 +1,66 @@
+// VALIDO 2: todos los ciclos, anidados, con 'romper' y 'continuar'
+// SALIDA_ESPERADA: Suma de pares: 30
+// SALIDA_ESPERADA: Primos hasta 30: 2 3 5 7 11 13 17 19 23 29
+// SALIDA_ESPERADA: Factorial de 6: 720
+// SALIDA_ESPERADA: Cuenta regresiva: 3 2 1
+// SALIDA_ESPERADA: Fibonacci de 15: 610
+
+booleano esPrimo(entero n) {
+    si (n < 2) {
+        retornar falso;
+    }
+    para (entero d = 2; d * d <= n; d++) {
+        si (n % d == 0) {
+            retornar falso;
+        }
+    }
+    retornar verdadero;
+}
+
+entero fibonacci(entero n) {
+    si (n < 2) {
+        retornar n;
+    }
+    retornar fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+vacio principal() {
+    entero suma = 0;
+    para (entero i = 1; i <= 10; i++) {
+        si (i % 2 != 0) {
+            continuar;
+        }
+        suma += i;
+    }
+    imprimir("Suma de pares: " + suma);
+
+    cadena primos = "";
+    entero numero = 0;
+    mientras (verdadero) {
+        numero++;
+        si (numero > 30) {
+            romper;
+        }
+        si (esPrimo(numero)) {
+            primos += " " + numero;
+        }
+    }
+    imprimir("Primos hasta 30:" + primos);
+
+    entero factorial = 1;
+    entero k = 1;
+    mientras (k <= 6) {
+        factorial *= k;
+        k++;
+    }
+    imprimir("Factorial de 6: " + factorial);
+
+    cadena cuenta = "";
+    entero c = 3;
+    hacer {
+        cuenta += " " + c;
+        c--;
+    } mientras (c > 0);
+    imprimir("Cuenta regresiva:" + cuenta);
+    imprimir("Fibonacci de 15: " + fibonacci(15));
+}

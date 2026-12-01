@@ -1,0 +1,10 @@
+// ESPERADO: advertencia linea=5 columna=20 mensaje contiene "el atributo 'privado' 'peso' nunca se usa"
+// ESPERADO: advertencia linea=7 columna=19 mensaje contiene "el metodo 'privado' 'ayuda()' nunca se usa"
+// W6: miembros 'privado' que nadie usa (fuera de su clase son inaccesibles: sobran)
+clase Caja {
+    privado entero peso;
+    privado entero usado;
+    privado vacio ayuda() { }
+    privado vacio util() { usado++; }
+    publico vacio abrir() { util(); }
+}

@@ -1,0 +1,27 @@
+// ESPERADO: error linea=14 columna=9 mensaje contiene "el atributo de instancia 'valor' no puede usarse en un contexto estatico"
+// ESPERADO: error linea=15 columna=9 mensaje contiene "el metodo de instancia 'subir' no puede llamarse desde un contexto estatico"
+// ESPERADO: error linea=16 columna=9 mensaje contiene "'este' no puede usarse en un contexto estatico"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "el metodo de instancia 'toString' no puede llamarse desde un contexto estatico"
+// ESPERADO: error linea=20 columna=31 mensaje contiene "el atributo de instancia 'valor' no puede usarse en un contexto estatico"
+// ESPERADO: error linea=23 columna=23 mensaje contiene "el atributo 'valor' no es 'estatico': no puede accederse con el nombre de la clase 'Contador'"
+// ESPERADO: error linea=24 columna=14 mensaje contiene "el metodo 'subir' no es 'estatico': no puede llamarse con el nombre de la clase 'Contador'"
+// C25: en un metodo 'estatico' no hay objeto actual
+clase Contador {
+    entero valor;
+    estatico entero total;
+    vacio subir() { valor++; }
+    estatico vacio reiniciar() {
+        valor = 0;
+        subir();
+        este.valor = 1;
+        total = 0;
+        toString();
+    }
+    estatico entero inicial = valor;
+}
+vacio f() {
+    imprimir(Contador.valor);
+    Contador.subir();
+    Contador.reiniciar();
+    imprimir(Contador.total + Contador.inicial);
+}

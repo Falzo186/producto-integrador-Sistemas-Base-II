@@ -1,0 +1,13 @@
+// ESPERADO: error linea=8 columna=12 mensaje contiene "el metodo 'toString()' redefine el de Object: debe declararse 'publico' y retornar 'cadena'"
+// ESPERADO: error linea=9 columna=21 mensaje contiene "el metodo 'hashCode()' redefine el de Object: debe declararse 'publico' y retornar 'entero'"
+// ESPERADO: error linea=10 columna=19 mensaje contiene "no se puede declarar 'getClass()': Java no permite redefinir ese metodo heredado de Object"
+// ESPERADO: error linea=11 columna=31 mensaje contiene "el metodo 'equals(Object)' no puede ser 'estatico'"
+// ESPERADO: error linea=13 columna=8 mensaje contiene "un metodo global no puede llamarse 'toString()'"
+// Metodos que chocan con los que toda clase de Java hereda de Object
+clase Persona {
+    cadena toString() { retornar "p"; }
+    publico decimal hashCode() { retornar 1.0; }
+    publico vacio getClass() { }
+    publico estatico booleano equals(Object o) { retornar o == nulo; }
+}
+cadena toString() { retornar "g"; }

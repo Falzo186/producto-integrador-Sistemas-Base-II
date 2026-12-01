@@ -1,0 +1,22 @@
+// paquete + importar: clases de Java importadas y de java.lang (sus miembros no se verifican)
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: a1
+// SALIDA_ESPERADA: 8
+// SALIDA_ESPERADA: 0
+paquete com.ejemplo.app;
+importar java.util.Random;
+importar java.util.ArrayList;
+publico clase Dado {
+    privado Random azar = nuevo Random(7);
+    publico entero tirar() { retornar azar.nextInt(1) + 1; }
+}
+vacio principal() {
+    Dado d = nuevo Dado();
+    imprimir(d.tirar());
+    StringBuilder sb = nuevo StringBuilder();
+    sb.append("a").append(1);
+    imprimir(sb.toString());
+    imprimir(Math.max(3, 8));
+    ArrayList lista = nuevo ArrayList();
+    imprimir(lista.size());
+}

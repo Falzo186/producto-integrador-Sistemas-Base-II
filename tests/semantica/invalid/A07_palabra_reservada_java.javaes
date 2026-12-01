@@ -1,0 +1,22 @@
+// ESPERADO: error linea=11 columna=8 mensaje contiene "'class' es una palabra reservada de Java y no puede usarse como nombre de variable"
+// ESPERADO: error linea=12 columna=7 mensaje contiene "'interface' es una palabra reservada de Java y no puede usarse como nombre de clase"
+// ESPERADO: error linea=13 columna=7 mensaje contiene "'ProgramaGlobal' esta reservado para el codigo Java generado"
+// ESPERADO: error linea=14 columna=7 mensaje contiene "'var' no puede usarse como nombre de clase en Java"
+// ESPERADO: error linea=16 columna=12 mensaje contiene "'int' es una palabra reservada de Java y no puede usarse como nombre de atributo"
+// ESPERADO: error linea=17 columna=11 mensaje contiene "'new' es una palabra reservada de Java y no puede usarse como nombre de metodo"
+// ESPERADO: error linea=17 columna=22 mensaje contiene "'static' es una palabra reservada de Java y no puede usarse como nombre de parametro"
+// ESPERADO: error linea=18 columna=16 mensaje contiene "'double' es una palabra reservada de Java y no puede usarse como nombre de variable"
+// ESPERADO: error linea=19 columna=16 mensaje contiene "contiene un caracter que Java no admite en identificadores"
+// A7: nombres validos en JavaES pero invalidos en Java (la traduccion no compilaria)
+entero class = 1;
+clase interface { }
+clase ProgramaGlobal { }
+clase var { }
+clase Datos {
+    entero int;
+    vacio new(entero static) {
+        entero double = static;
+        entero a×b = 2;
+        imprimir(double + a×b);
+    }
+}

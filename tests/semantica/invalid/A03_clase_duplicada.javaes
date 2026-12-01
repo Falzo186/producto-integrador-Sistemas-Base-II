@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=7 mensaje contiene "la clase 'Nodo' ya fue declarada (primera declaracion en la linea 3)"
+// A3: clase duplicada
+clase Nodo { }
+clase Nodo { }

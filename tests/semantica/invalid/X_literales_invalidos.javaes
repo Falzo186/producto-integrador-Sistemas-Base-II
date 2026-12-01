@@ -1,0 +1,13 @@
+// ESPERADO: error linea=7 columna=16 mensaje contiene "cadena no valido en Java: secuencia de escape '\q' no valida en Java"
+// ESPERADO: error linea=8 columna=16 mensaje contiene "secuencia de escape unicode incompleta"
+// ESPERADO: error linea=9 columna=18 mensaje contiene "este simbolo no cabe en un solo 'caracter' de Java"
+// ESPERADO: error linea=10 columna=18 mensaje contiene "caracter no valido en Java: secuencia de escape '\z' no valida en Java"
+// Literales que el lexer de JavaES acepta pero que no son validos en Java
+vacio f() {
+    cadena a = "hola \q";
+    cadena b = "x \u12";
+    caracter c = '😀';
+    caracter d = '\z';
+    cadena e = "ok \n \t \\ \" A \101";
+    imprimir(a + b + c + d + e);
+}

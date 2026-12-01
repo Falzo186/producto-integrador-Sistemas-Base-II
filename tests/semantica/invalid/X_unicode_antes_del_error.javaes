@@ -1,0 +1,6 @@
+// ESPERADO: error linea=4 columna=48 mensaje contiene "'cadena' no se puede convertir a 'entero'"
+// Caracteres Unicode (acentos, simbolos, emoji) antes del error en la misma linea
+vacio f() {
+    cadena s = "áéíóú ñ ü → 😀 日本語"; entero n = "x";
+    imprimir(s + n);
+}

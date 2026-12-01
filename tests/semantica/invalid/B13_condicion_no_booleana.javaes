@@ -1,0 +1,13 @@
+// ESPERADO: error linea=8 columna=9 mensaje contiene "la condicion de 'si' debe ser 'booleano', pero es 'entero'"
+// ESPERADO: error linea=9 columna=15 mensaje contiene "la condicion de 'mientras' debe ser 'booleano', pero es 'cadena'"
+// ESPERADO: error linea=10 columna=25 mensaje contiene "la condicion de 'para' debe ser 'booleano', pero es 'entero'"
+// ESPERADO: error linea=11 columna=30 mensaje contiene "la condicion de 'hacer...mientras' debe ser 'booleano', pero es 'entero'"
+// ESPERADO: error linea=12 columna=9 mensaje contiene "la condicion de 'si' debe ser 'booleano', pero es 'entero'"
+// B13: las condiciones deben ser 'booleano'
+vacio f(entero n, cadena s) {
+    si (n) { imprimir(n); }
+    mientras (s) { imprimir(s); }
+    para (entero i = 0; i + 1; i++) { imprimir(i); }
+    hacer { n--; } mientras (n);
+    si (n = 5) { imprimir(n); }
+}

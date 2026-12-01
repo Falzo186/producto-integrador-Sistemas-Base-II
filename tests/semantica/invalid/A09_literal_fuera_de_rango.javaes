@@ -1,0 +1,11 @@
+// ESPERADO: error linea=8 columna=17 mensaje contiene "el literal entero 2147483648 esta fuera del rango de 'entero'"
+// ESPERADO: error linea=9 columna=18 mensaje contiene "el literal entero 2147483649 esta fuera del rango de 'entero'"
+// ESPERADO: error linea=10 columna=17 mensaje contiene "el literal entero 2147483648 esta fuera del rango de 'entero'"
+// ESPERADO: error linea=11 columna=19 mensaje contiene "el literal decimal es demasiado grande para el tipo 'decimal'"
+// A9: literales fuera del rango de su tipo (los dos primeros son los limites validos)
+entero maximo = 2147483647;
+entero minimo = -2147483648;
+entero grande = 2147483648;
+entero enorme = -2147483649;
+entero otro = -(2147483648);
+decimal gigante = 9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999.0;

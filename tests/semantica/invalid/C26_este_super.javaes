@@ -1,0 +1,21 @@
+// ESPERADO: error linea=11 columna=15 mensaje contiene "'super' se refiere a Object (JavaES no tiene herencia) y Object no tiene un metodo 'saludar'"
+// ESPERADO: error linea=12 columna=24 mensaje contiene "'super' se refiere a Object (JavaES no tiene herencia) y Object no tiene un atributo 'nombre'"
+// ESPERADO: error linea=15 columna=18 mensaje contiene "'super' solo puede usarse para acceder a un miembro"
+// ESPERADO: error linea=19 columna=5 mensaje contiene "'este' solo puede usarse dentro de una clase"
+// ESPERADO: error linea=20 columna=14 mensaje contiene "'super' solo puede usarse dentro de una clase"
+// C26: 'este' y 'super' fuera de una clase; 'super' solo da acceso a Object (no hay herencia)
+clase Animal {
+    cadena nombre = "x";
+    vacio saludar() { imprimir(nombre); }
+    vacio probar() {
+        super.saludar();
+        imprimir(super.nombre);
+        imprimir(super.toString());
+        imprimir(super.hashCode());
+        imprimir(super);
+    }
+}
+vacio f() {
+    este.x = 1;
+    imprimir(super.toString());
+}

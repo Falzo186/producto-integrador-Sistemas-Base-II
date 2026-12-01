@@ -1,0 +1,214 @@
+Entrada: tests/valid/05_entrada_datos.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ ENTERO_TIPO              │ entero           │     11 │      1 │
+│ IDENTIFICADOR            │ leerEdad         │     11 │      8 │
+│ PARENTESIS_ABIERTO       │ (                │     11 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     11 │     17 │
+│ LLAVE_ABIERTA            │ {                │     11 │     19 │
+│ PARA                     │ para             │     12 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     12 │     10 │
+│ ENTERO_TIPO              │ entero           │     12 │     11 │
+│ IDENTIFICADOR            │ intento          │     12 │     18 │
+│ ASIGNACION               │ =                │     12 │     26 │
+│ ENTERO                   │ 0                │     12 │     28 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     29 │
+│ IDENTIFICADOR            │ intento          │     12 │     31 │
+│ MENOR_QUE                │ <                │     12 │     39 │
+│ ENTERO                   │ 3                │     12 │     41 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     42 │
+│ IDENTIFICADOR            │ intento          │     12 │     44 │
+│ INCREMENTO               │ ++               │     12 │     51 │
+│ PARENTESIS_CERRADO       │ )                │     12 │     53 │
+│ LLAVE_ABIERTA            │ {                │     12 │     55 │
+│ IMPRIMIR                 │ imprimir         │     13 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     13 │     17 │
+│ CADENA                   │ "Escribe tu e... │     13 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     13 │     36 │
+│ PUNTO_Y_COMA             │ ;                │     13 │     37 │
+│ INTENTAR                 │ intentar         │     14 │      9 │
+│ LLAVE_ABIERTA            │ {                │     14 │     18 │
+│ RETORNAR                 │ retornar         │     15 │     13 │
+│ IDENTIFICADOR            │ Integer          │     15 │     22 │
+│ PUNTO                    │ .                │     15 │     29 │
+│ IDENTIFICADOR            │ parseInt         │     15 │     30 │
+│ PARENTESIS_ABIERTO       │ (                │     15 │     38 │
+│ LEER                     │ leer             │     15 │     39 │
+│ PARENTESIS_ABIERTO       │ (                │     15 │     43 │
+│ PARENTESIS_CERRADO       │ )                │     15 │     44 │
+│ PARENTESIS_CERRADO       │ )                │     15 │     45 │
+│ PUNTO_Y_COMA             │ ;                │     15 │     46 │
+│ LLAVE_CERRADA            │ }                │     16 │      9 │
+│ CAPTURAR                 │ capturar         │     16 │     11 │
+│ PARENTESIS_ABIERTO       │ (                │     16 │     20 │
+│ IDENTIFICADOR            │ NumberFormatE... │     16 │     21 │
+│ IDENTIFICADOR            │ e                │     16 │     43 │
+│ PARENTESIS_CERRADO       │ )                │     16 │     44 │
+│ LLAVE_ABIERTA            │ {                │     16 │     46 │
+│ IMPRIMIR                 │ imprimir         │     17 │     13 │
+│ PARENTESIS_ABIERTO       │ (                │     17 │     21 │
+│ CADENA                   │ "Eso no es un... │     17 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     17 │     61 │
+│ PUNTO_Y_COMA             │ ;                │     17 │     62 │
+│ LLAVE_CERRADA            │ }                │     18 │      9 │
+│ LLAVE_CERRADA            │ }                │     19 │      5 │
+│ RETORNAR                 │ retornar         │     20 │      5 │
+│ ENTERO                   │ 0                │     20 │     14 │
+│ PUNTO_Y_COMA             │ ;                │     20 │     15 │
+│ LLAVE_CERRADA            │ }                │     21 │      1 │
+│ VACIO_TIPO               │ vacio            │     23 │      1 │
+│ IDENTIFICADOR            │ principal        │     23 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     23 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     23 │     17 │
+│ LLAVE_ABIERTA            │ {                │     23 │     19 │
+│ IMPRIMIR                 │ imprimir         │     24 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     24 │     13 │
+│ CADENA                   │ "Escribe tu n... │     24 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     24 │     34 │
+│ PUNTO_Y_COMA             │ ;                │     24 │     35 │
+│ CADENA_TIPO              │ cadena           │     25 │      5 │
+│ IDENTIFICADOR            │ nombre           │     25 │     12 │
+│ ASIGNACION               │ =                │     25 │     19 │
+│ LEER                     │ leer             │     25 │     21 │
+│ PARENTESIS_ABIERTO       │ (                │     25 │     25 │
+│ PARENTESIS_CERRADO       │ )                │     25 │     26 │
+│ PUNTO_Y_COMA             │ ;                │     25 │     27 │
+│ ENTERO_TIPO              │ entero           │     26 │      5 │
+│ IDENTIFICADOR            │ edad             │     26 │     12 │
+│ ASIGNACION               │ =                │     26 │     17 │
+│ IDENTIFICADOR            │ leerEdad         │     26 │     19 │
+│ PARENTESIS_ABIERTO       │ (                │     26 │     27 │
+│ PARENTESIS_CERRADO       │ )                │     26 │     28 │
+│ PUNTO_Y_COMA             │ ;                │     26 │     29 │
+│ CADENA_TIPO              │ cadena           │     27 │      5 │
+│ IDENTIFICADOR            │ tipo             │     27 │     12 │
+│ ASIGNACION               │ =                │     27 │     17 │
+│ CADENA                   │ "menor"          │     27 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     27 │     26 │
+│ SI                       │ si               │     28 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     28 │      8 │
+│ IDENTIFICADOR            │ edad             │     28 │      9 │
+│ MAYOR_IGUAL_QUE          │ >=               │     28 │     14 │
+│ ENTERO                   │ 18               │     28 │     17 │
+│ PARENTESIS_CERRADO       │ )                │     28 │     19 │
+│ LLAVE_ABIERTA            │ {                │     28 │     21 │
+│ IDENTIFICADOR            │ tipo             │     29 │      9 │
+│ ASIGNACION               │ =                │     29 │     14 │
+│ CADENA                   │ "mayor"          │     29 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     29 │     23 │
+│ LLAVE_CERRADA            │ }                │     30 │      5 │
+│ IMPRIMIR                 │ imprimir         │     31 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     31 │     13 │
+│ CADENA                   │ "Hola "          │     31 │     14 │
+│ SUMA                     │ +                │     31 │     22 │
+│ IDENTIFICADOR            │ nombre           │     31 │     24 │
+│ SUMA                     │ +                │     31 │     31 │
+│ CADENA                   │ ", tienes "      │     31 │     33 │
+│ SUMA                     │ +                │     31 │     45 │
+│ IDENTIFICADOR            │ edad             │     31 │     47 │
+│ SUMA                     │ +                │     31 │     52 │
+│ CADENA                   │ " y eres "       │     31 │     54 │
+│ SUMA                     │ +                │     31 │     65 │
+│ IDENTIFICADOR            │ tipo             │     31 │     67 │
+│ SUMA                     │ +                │     31 │     72 │
+│ CADENA                   │ " de edad"       │     31 │     74 │
+│ PARENTESIS_CERRADO       │ )                │     31 │     84 │
+│ PUNTO_Y_COMA             │ ;                │     31 │     85 │
+│ LLAVE_CERRADA            │ }                │     32 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis semántico completado sin errores.
+
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         TRADUCCIÓN A JAVA                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Archivos generados en salida\05_entrada_datos:
+   - ProgramaGlobal.java
+   - JavaESRuntime.java
+
+¿Mostrar el código Java? (1=sí, 2=no): 
+// ===== ProgramaGlobal.java =====
+public class ProgramaGlobal {
+    static int leerEdad() {
+        for (int intento = 0; intento < 3; intento++) {
+            System.out.println("Escribe tu edad:");
+            try {
+                return Integer.parseInt(JavaESRuntime.leer());
+            } catch (NumberFormatException e) {
+                System.out.println("Eso no es un numero, intenta otra vez");
+            }
+        }
+        return 0;
+    }
+
+    static void principal() {
+        System.out.println("Escribe tu nombre:");
+        String nombre = JavaESRuntime.leer();
+        int edad = leerEdad();
+        String tipo = "menor";
+        if (edad >= 18) {
+            tipo = "mayor";
+        }
+        System.out.println("Hola " + nombre + ", tienes " + edad + " y eres " + tipo + " de edad");
+    }
+
+    public static void main(String[] args) {
+        principal();
+    }
+}
+
+// ===== JavaESRuntime.java =====
+public final class JavaESRuntime {
+    private static final java.util.Scanner ENTRADA = new java.util.Scanner(System.in);
+
+    private JavaESRuntime() {
+    }
+
+    public static String leer() {
+        return ENTRADA.hasNextLine() ? ENTRADA.nextLine() : "";
+    }
+}
+
+╔═══════════════════════════════════════════════════════════╗
+║         COMPILACIÓN CON JAVA                              ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Compilación exitosa, sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         EJECUCIÓN                                         ║
+╚═══════════════════════════════════════════════════════════╝
+
+ El programa pide datos: escriba cada uno y presione Enter.
+
+Escribe tu nombre:
+Escribe tu edad:
+Eso no es un numero, intenta otra vez
+Escribe tu edad:
+Hola Carlos, tienes 20 y eres mayor de edad
+
+ Ejecución terminada correctamente.

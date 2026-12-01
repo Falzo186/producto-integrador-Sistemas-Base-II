@@ -1,0 +1,58 @@
+// Clases: atributos, metodos, este, nuevo, llamadas encadenadas, miembros estaticos, privado dentro de la clase
+// SALIDA_ESPERADA: (1, 2)
+// SALIDA_ESPERADA: (10, 2)
+// SALIDA_ESPERADA: 10
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 10
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: p(1, 2)
+publico clase Punto {
+    privado entero x;
+    privado entero y;
+    estatico entero creados = 0;
+    publico vacio fijar(entero x, entero y) {
+        este.x = x;
+        este.y = y;
+    }
+    publico entero obtenerX() { retornar x; }
+    publico Punto desplazar(entero dx) {
+        Punto p = nuevo Punto();
+        p.fijar(x + dx, y);
+        creados++;
+        retornar p;
+    }
+    publico booleano igualA(Punto otro) {
+        retornar otro != nulo && x == otro.x && y == otro.y;
+    }
+    publico cadena toString() { retornar "(" + x + ", " + y + ")"; }
+    estatico entero cuantos() { retornar creados; }
+}
+clase Linea {
+    Punto inicio = nuevo Punto();
+    Punto fin;
+    entero largo() { retornar fin.obtenerX() - inicio.obtenerX(); }
+}
+vacio principal() {
+    Punto a = nuevo Punto();
+    a.fijar(1, 2);
+    Punto b = a.desplazar(4).desplazar(5);
+    imprimir(a);
+    imprimir(b.toString());
+    imprimir(b.obtenerX());
+    imprimir(a.igualA(b));
+    imprimir(a.igualA(a.desplazar(0)));
+    imprimir(Punto.cuantos());
+    imprimir(Punto.creados);
+    Linea l = nuevo Linea();
+    l.fin = b;
+    imprimir(l.largo());
+    imprimir(l.inicio.obtenerX() + nuevo Punto().obtenerX());
+    imprimir(a.equals(a));
+    imprimir(a == b);
+    imprimir("p" + a);
+}

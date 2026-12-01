@@ -1,0 +1,144 @@
+Entrada: tests/invalid/03_error_semantico_tipos.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ FINAL                    │ final            │      8 │      1 │
+│ ENTERO_TIPO              │ entero           │      8 │      7 │
+│ IDENTIFICADOR            │ MAXIMO           │      8 │     14 │
+│ ASIGNACION               │ =                │      8 │     21 │
+│ ENTERO                   │ 10               │      8 │     23 │
+│ PUNTO_Y_COMA             │ ;                │      8 │     25 │
+│ VACIO_TIPO               │ vacio            │     10 │      1 │
+│ IDENTIFICADOR            │ principal        │     10 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     10 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     10 │     17 │
+│ LLAVE_ABIERTA            │ {                │     10 │     19 │
+│ ENTERO_TIPO              │ entero           │     11 │      5 │
+│ IDENTIFICADOR            │ edad             │     11 │     12 │
+│ ASIGNACION               │ =                │     11 │     17 │
+│ CADENA                   │ "veinte"         │     11 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     11 │     27 │
+│ CADENA_TIPO              │ cadena           │     12 │      5 │
+│ IDENTIFICADOR            │ nombre           │     12 │     12 │
+│ ASIGNACION               │ =                │     12 │     19 │
+│ CADENA                   │ "Ana"            │     12 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     26 │
+│ ENTERO_TIPO              │ entero           │     13 │      5 │
+│ IDENTIFICADOR            │ nombre2          │     13 │     12 │
+│ ASIGNACION               │ =                │     13 │     20 │
+│ IDENTIFICADOR            │ nombre           │     13 │     22 │
+│ MULTIPLICACION           │ *                │     13 │     29 │
+│ ENTERO                   │ 2                │     13 │     31 │
+│ PUNTO_Y_COMA             │ ;                │     13 │     32 │
+│ IDENTIFICADOR            │ total            │     14 │      5 │
+│ ASIGNACION               │ =                │     14 │     11 │
+│ IDENTIFICADOR            │ edad             │     14 │     13 │
+│ SUMA                     │ +                │     14 │     18 │
+│ ENTERO                   │ 1                │     14 │     20 │
+│ PUNTO_Y_COMA             │ ;                │     14 │     21 │
+│ IDENTIFICADOR            │ MAXIMO           │     15 │      5 │
+│ ASIGNACION               │ =                │     15 │     12 │
+│ ENTERO                   │ 20               │     15 │     14 │
+│ PUNTO_Y_COMA             │ ;                │     15 │     16 │
+│ SI                       │ si               │     16 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     16 │      8 │
+│ IDENTIFICADOR            │ edad             │     16 │      9 │
+│ PARENTESIS_CERRADO       │ )                │     16 │     13 │
+│ LLAVE_ABIERTA            │ {                │     16 │     15 │
+│ IMPRIMIR                 │ imprimir         │     17 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     17 │     17 │
+│ IDENTIFICADOR            │ nombre           │     17 │     18 │
+│ SUMA                     │ +                │     17 │     25 │
+│ IDENTIFICADOR            │ nombre2          │     17 │     27 │
+│ PARENTESIS_CERRADO       │ )                │     17 │     34 │
+│ PUNTO_Y_COMA             │ ;                │     17 │     35 │
+│ LLAVE_CERRADA            │ }                │     18 │      5 │
+│ ENTERO_TIPO              │ entero           │     19 │      5 │
+│ IDENTIFICADOR            │ edad             │     19 │     12 │
+│ ASIGNACION               │ =                │     19 │     17 │
+│ ENTERO                   │ 3                │     19 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     19 │     20 │
+│ LLAVE_CERRADA            │ }                │     20 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #1
++-----------------------------------------------------+
+| Linea:       11                                     |
+| Columna:     19                                     |
++-----------------------------------------------------+
+| Descripcion: en la inicializacion de 'edad': tipos incompatibles, 'cadena' no se puede convertir a 'entero'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #2
++-----------------------------------------------------+
+| Linea:       13                                     |
+| Columna:     29                                     |
++-----------------------------------------------------+
+| Descripcion: el operador '*' no se puede aplicar a 'cadena' y 'entero'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #3
++-----------------------------------------------------+
+| Linea:       14                                     |
+| Columna:     5                                      |
++-----------------------------------------------------+
+| Descripcion: el identificador 'total' no esta declarado
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #4
++-----------------------------------------------------+
+| Linea:       15                                     |
+| Columna:     5                                      |
++-----------------------------------------------------+
+| Descripcion: no se puede asignar a la variable global 'MAXIMO' porque es 'final' (declarada en la linea 8)
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #5
++-----------------------------------------------------+
+| Linea:       16                                     |
+| Columna:     9                                      |
++-----------------------------------------------------+
+| Descripcion: la condicion de 'si' debe ser 'booleano', pero es 'entero'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #6
++-----------------------------------------------------+
+| Linea:       19                                     |
+| Columna:     12                                     |
++-----------------------------------------------------+
+| Descripcion: la variable 'edad' ya fue declarada en este ambito (primera declaracion en la linea 11)
++-----------------------------------------------------+
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Se detectaron 6 error(es) semántico(s) y 0 advertencia(s).
+   No se genera la traducción a Java: corrija los errores reportados arriba.

@@ -1,0 +1,39 @@
+// VALIDO 4: errores en tiempo de ejecucion controlados con 'intentar' / 'capturar' / 'finalmente'
+// SALIDA_ESPERADA: 10 / 2 = 5
+// SALIDA_ESPERADA: operacion terminada
+// SALIDA_ESPERADA: No se puede dividir entre cero
+// SALIDA_ESPERADA: operacion terminada
+// SALIDA_ESPERADA: Texto no numerico
+// SALIDA_ESPERADA: Posicion fuera de la cadena
+// SALIDA_ESPERADA: El programa sigue funcionando
+
+vacio dividir(entero a, entero b) {
+    intentar {
+        entero r = a / b;
+        imprimir(a + " / " + b + " = " + r);
+    } capturar (ArithmeticException e) {
+        imprimir("No se puede dividir entre cero");
+    } finalmente {
+        imprimir("operacion terminada");
+    }
+}
+
+vacio principal() {
+    dividir(10, 2);
+    dividir(10, 0);
+    intentar {
+        entero n = Integer.parseInt("abc");
+        imprimir(n);
+    } capturar (NumberFormatException e) {
+        imprimir("Texto no numerico");
+    }
+    intentar {
+        cadena s = "hola";
+        imprimir(s.charAt(20));
+    } capturar (IndexOutOfBoundsException e) {
+        imprimir("Posicion fuera de la cadena");
+    } capturar (Exception e) {
+        imprimir("Otro error");
+    }
+    imprimir("El programa sigue funcionando");
+}

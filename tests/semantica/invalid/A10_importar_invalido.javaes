@@ -1,0 +1,11 @@
+// ESPERADO: advertencia linea=7 columna=20 mensaje contiene "importacion repetida de 'java.util.Random'"
+// ESPERADO: error linea=9 columna=19 mensaje contiene "ya se importo otra clase con el nombre 'List' ('java.util.List')"
+// ESPERADO: error linea=10 columna=10 mensaje contiene "'importar utilidades' necesita un nombre calificado"
+// ESPERADO: error linea=11 columna=20 mensaje contiene "la clase 'java.util.NoExisteEstaClase' no existe en la biblioteca de Java"
+// A10: importaciones repetidas (advertencia: javac las acepta), ambiguas, sin paquete o inexistentes
+importar java.util.Random;
+importar java.util.Random;
+importar java.util.List;
+importar java.awt.List;
+importar utilidades;
+importar java.util.NoExisteEstaClase;

@@ -1,0 +1,31 @@
+// Nombres validos en Java que podrian confundir al traductor: metodo igual que la clase,
+// metodo igual que un atributo, identificadores con acentos, metodo global llamado 'main'.
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 12
+// SALIDA_ESPERADA: añoManana
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: ok
+clase Medida {
+    entero valor;
+    entero valor() { retornar valor; }
+    vacio Medida() { valor = 5; }
+    entero largo(cadena s) { retornar s.length(); }
+}
+entero año = 3;
+cadena mañana = "Manana";
+vacio main() { imprimir("ok"); }
+vacio principal() {
+    Medida m = nuevo Medida();
+    m.Medida();
+    imprimir(m.valor);
+    imprimir(m.valor());
+    imprimir(m.largo("hola mundito"));
+    imprimir("año" + mañana);
+    imprimir(año);
+    Medida otra = nuevo Medida;
+    otra.valor = 1;
+    imprimir(otra.valor());
+    main();
+}

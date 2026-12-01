@@ -1,0 +1,22 @@
+// ESPERADO: error linea=13 columna=41 mensaje contiene "'entero' no es una excepcion"
+// ESPERADO: error linea=14 columna=41 mensaje contiene "'MiClase' no es una excepcion"
+// ESPERADO: error linea=15 columna=41 mensaje contiene "'cadena' no es una excepcion"
+// ESPERADO: error linea=16 columna=41 mensaje contiene "'Object' no es una excepcion"
+// ESPERADO: error linea=17 columna=81 mensaje contiene "captura inalcanzable: 'RuntimeException' ya queda capturada por el 'capturar (Exception)' anterior"
+// ESPERADO: error linea=18 columna=91 mensaje contiene "captura inalcanzable: 'ArithmeticException'"
+// ESPERADO: error linea=19 columna=41 mensaje contiene "la excepcion verificada 'IOException' nunca se lanza en el cuerpo del 'intentar'"
+// ESPERADO: error linea=21 columna=51 mensaje contiene "la variable de captura 'e' oculta a la variable local del mismo nombre"
+// B20: tipos de 'capturar' que no son excepciones, orden inalcanzable y verificadas que nunca se lanzan
+importar java.io.IOException;
+clase MiClase { }
+vacio f() {
+    intentar { imprimir(1); } capturar (entero e) { imprimir(2); }
+    intentar { imprimir(1); } capturar (MiClase e) { imprimir(2); }
+    intentar { imprimir(1); } capturar (cadena e) { imprimir(2); }
+    intentar { imprimir(1); } capturar (Object e) { imprimir(2); }
+    intentar { imprimir(1); } capturar (Exception e) { imprimir(2); } capturar (RuntimeException e) { imprimir(3); }
+    intentar { imprimir(1); } capturar (ArithmeticException e) { imprimir(2); } capturar (ArithmeticException e) { imprimir(3); }
+    intentar { imprimir(1); } capturar (IOException e) { imprimir(2); }
+    entero e = 1;
+    intentar { imprimir(e); } capturar (Exception e) { imprimir(2); }
+}

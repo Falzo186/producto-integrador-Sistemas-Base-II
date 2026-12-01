@@ -1,0 +1,32 @@
+Entrada: tests/invalid/01_error_lexico.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ ENTERO_TIPO              │ entero           │      2 │      1 │
+│ IDENTIFICADOR            │ precio           │      2 │      8 │
+│ ASIGNACION               │ =                │      2 │     15 │
+│ ENTERO                   │ 10               │      2 │     17 │
+│ ERROR_LEXICO             │ #                │      2 │     20 │
+│ ENTERO                   │ 2                │      2 │     22 │
+│ PUNTO_Y_COMA             │ ;                │      2 │     23 │
+│ ENTERO_TIPO              │ entero           │      3 │      1 │
+│ IDENTIFICADOR_INVALIDO   │ 2do              │      3 │      8 │
+│ ASIGNACION               │ =                │      3 │     12 │
+│ ENTERO                   │ 5                │      3 │     14 │
+│ PUNTO_Y_COMA             │ ;                │      3 │     15 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+┌─────────────────────────────────────────────────┐
+│               ERROR LÉXICO DETECTADO             │
+├─────────────────────────────────────────────────┤
+│ Error léxico: carácter inválido '#' en línea 2, columna 20. │
+│ Error léxico: identificador inválido '2do' en línea 3, columna 8. │
+└─────────────────────────────────────────────────┘
+ Análisis detenido: hay errores léxicos. No se continúa con las fases sintáctica y semántica.

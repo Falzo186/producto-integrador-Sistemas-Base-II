@@ -1,0 +1,33 @@
+// ESPERADO: error linea=16 columna=19 mensaje contiene "el operador '+' no se puede aplicar a 'entero' y 'booleano'"
+// ESPERADO: error linea=17 columna=19 mensaje contiene "el operador '*' no se puede aplicar a 'entero' y 'cadena'"
+// ESPERADO: error linea=18 columna=21 mensaje contiene "el operador '&&' no se puede aplicar a 'entero' y 'booleano'"
+// ESPERADO: error linea=19 columna=21 mensaje contiene "el operador '<' no se puede aplicar a 'cadena' y 'entero'"
+// ESPERADO: error linea=20 columna=21 mensaje contiene "el operador '==' no se puede aplicar a 'entero' y 'cadena'"
+// ESPERADO: error linea=21 columna=19 mensaje contiene "el operador '!' requiere un operando 'booleano', pero es 'entero'"
+// ESPERADO: error linea=22 columna=17 mensaje contiene "el operador '-' requiere un operando numerico, pero es 'booleano'"
+// ESPERADO: error linea=23 columna=21 mensaje contiene "el operador '==' no se puede aplicar a 'booleano' y 'nulo'"
+// ESPERADO: error linea=24 columna=19 mensaje contiene "el operador '-' no se puede aplicar a 'cadena' y 'entero'"
+// ESPERADO: error linea=25 columna=22 mensaje contiene "el operador '||' no se puede aplicar a 'booleano' y 'cadena'"
+// ESPERADO: error linea=26 columna=7 mensaje contiene "el operador '+=' no se puede aplicar a 'booleano' y 'entero'"
+// ESPERADO: error linea=27 columna=7 mensaje contiene "el operador '-=' no se puede aplicar a 'entero' y 'cadena'"
+// ESPERADO: error linea=28 columna=6 mensaje contiene "el operador '++' requiere una variable numerica, pero es 'booleano'"
+// B12: cada operador con tipos invalidos; el error se ubica en el operador
+vacio f(entero a, booleano b, cadena s) {
+    entero r1 = a + b;
+    entero r2 = a * s;
+    booleano r3 = a && b;
+    booleano r4 = s < a;
+    booleano r5 = a == s;
+    booleano r6 = !a;
+    entero r7 = -b;
+    booleano r8 = b == nulo;
+    cadena r9 = s - a;
+    booleano r10 = b || s;
+    b += 1;
+    a -= s;
+    b++;
+    imprimir(r1 + r2);
+    imprimir(r3 || r4 || r5 || r6 || r8 || r10);
+    imprimir(r7);
+    imprimir(r9);
+}

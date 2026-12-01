@@ -1,0 +1,42 @@
+// ESPERADO: error linea=13 columna=14 mensaje contiene "la variable global 'final' 'VACIA' debe inicializarse en su declaracion"
+// ESPERADO: error linea=16 columna=18 mensaje contiene "el atributo 'final' 'minimo' debe inicializarse en su declaracion"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "no se puede asignar al atributo 'maximo' porque es 'final'"
+// ESPERADO: error linea=19 columna=9 mensaje contiene "no se puede asignar al atributo 'maximo' porque es 'final'"
+// ESPERADO: error linea=20 columna=15 mensaje contiene "no se puede modificar el atributo 'maximo' con '++' porque es 'final'"
+// ESPERADO: error linea=21 columna=9 mensaje contiene "no se puede asignar a la variable global 'LIMITE' porque es 'final'"
+// ESPERADO: error linea=23 columna=9 mensaje contiene "no se puede asignar a la variable local 'local' porque es 'final'"
+// ESPERADO: error linea=26 columna=9 mensaje contiene "la variable 'final' 'tardia' podria recibir valor mas de una vez"
+// ESPERADO: advertencia linea=31 columna=18 mensaje contiene "la variable local 'x' se declara pero nunca se usa"
+// ESPERADO: error linea=33 columna=9 mensaje contiene "la variable 'final' 'x' podria recibir valor mas de una vez"
+// B15: un 'final' recibe valor una sola vez
+final entero LIMITE = 10;
+final entero VACIA;
+clase Config {
+    final entero maximo = 5;
+    final entero minimo;
+    vacio ajustar() {
+        maximo = 6;
+        este.maximo = 7;
+        maximo++;
+        LIMITE += 1;
+        final entero local = 1;
+        local = 2;
+        final entero tardia;
+        tardia = 3;
+        tardia = 4;
+        imprimir(local + tardia + minimo + VACIA);
+    }
+}
+vacio g(entero n) {
+    final entero x;
+    mientras (n > 0) {
+        x = n;
+        n--;
+    }
+    final entero y;
+    si (n > 5) { y = 1; } sino { y = 2; }
+    imprimir(y);
+    final entero z;
+    mientras (verdadero) { z = 1; romper; }
+    imprimir(z);
+}

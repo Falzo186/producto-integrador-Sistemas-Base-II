@@ -1,0 +1,20 @@
+// Muestra los numeros primos menores que 50
+booleano esPrimo(entero n) {
+    si (n < 2) {
+        retornar falso;
+    }
+    para (entero d = 2; d * d <= n; d++) {
+        si (n % d == 0) {
+            retornar falso;
+        }
+    }
+    retornar verdadero;
+}
+
+vacio principal() {
+    para (entero i = 1; i < 50; i++) {
+        si (esPrimo(i)) {
+            imprimir(i);
+        }
+    }
+}

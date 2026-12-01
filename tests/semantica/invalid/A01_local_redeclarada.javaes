@@ -1,0 +1,11 @@
+// ESPERADO: error linea=6 columna=12 mensaje contiene "la variable 'x' ya fue declarada en este ambito"
+// ESPERADO: error linea=8 columna=25 mensaje contiene "la variable 'i' ya fue declarada en este ambito"
+// A1: variable local redeclarada en el mismo ambito
+vacio f() {
+    entero x = 1;
+    entero x = 2;
+    imprimir(x);
+    para (entero i = 0, i = 1; i < 2; i++) {
+        imprimir(i);
+    }
+}

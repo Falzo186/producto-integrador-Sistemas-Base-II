@@ -1,0 +1,12 @@
+// ESPERADO: error linea=7 columna=5 mensaje contiene "'romper' solo puede usarse dentro de un bucle o de un 'cambiar'"
+// ESPERADO: error linea=8 columna=5 mensaje contiene "'continuar' solo puede usarse dentro de un bucle"
+// ESPERADO: error linea=9 columna=18 mensaje contiene "'romper' solo puede usarse dentro de un bucle o de un 'cambiar'"
+// ESPERADO: error linea=10 columna=27 mensaje contiene "'continuar' solo puede usarse dentro de un bucle"
+// D32: 'romper' y 'continuar' fuera de lugar (cada uno se reporta solo, sin errores derivados)
+vacio f(entero n) {
+    romper;
+    continuar;
+    si (n > 0) { romper; }
+    cambiar (n) { caso 1: continuar; defecto: romper; }
+    mientras (n > 0) { cambiar (n) { caso 1: continuar; defecto: romper; } n--; }
+}

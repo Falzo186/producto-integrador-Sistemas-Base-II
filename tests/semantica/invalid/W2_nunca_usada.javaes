@@ -1,0 +1,12 @@
+// ESPERADO: advertencia linea=6 columna=16 mensaje contiene "el parametro 'sobra' nunca se usa"
+// ESPERADO: advertencia linea=7 columna=12 mensaje contiene "la variable local 'a' se declara pero nunca se usa"
+// ESPERADO: advertencia linea=8 columna=12 mensaje contiene "la variable local 'b' se declara pero nunca se usa"
+// ESPERADO: advertencia linea=10 columna=18 mensaje contiene "la variable local 'i' se declara pero nunca se usa"
+// W2: variables locales y parametros declarados que nunca se leen
+vacio f(entero sobra, entero usado) {
+    entero a = 1;
+    entero b;
+    b = usado;
+    para (entero i = 0; usado < 3; usado++) { }
+    intentar { imprimir(usado); } capturar (Exception e) { }
+}

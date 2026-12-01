@@ -1,0 +1,21 @@
+// ESPERADO: error linea=10 columna=9 mensaje contiene "el metodo 'arrancar' no esta declarado"
+// ESPERADO: error linea=11 columna=14 mensaje contiene "la clase 'Motor' no tiene un metodo 'apagar'"
+// ESPERADO: error linea=16 columna=7 mensaje contiene "la clase 'Motor' no tiene un metodo 'acelerar'"
+// ESPERADO: error linea=17 columna=11 mensaje contiene "la clase 'Motor' no tiene un metodo 'frenar'"
+// ESPERADO: error linea=18 columna=5 mensaje contiene "el metodo 'global' no esta declarado"
+// C21: llamada a metodo inexistente (global, de clase, via 'este', via objeto y estatica)
+clase Motor {
+    estatico vacio encender() { imprimir("on"); }
+    vacio revisar() {
+        arrancar();
+        este.apagar();
+    }
+}
+vacio f() {
+    Motor m = nuevo Motor();
+    m.acelerar(3);
+    Motor.frenar();
+    global(1, 2);
+    Motor.encender();
+    m.revisar();
+}

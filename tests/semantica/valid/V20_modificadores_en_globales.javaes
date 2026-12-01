@@ -1,0 +1,11 @@
+// Modificadores en variables y metodos globales (el traductor agrega 'static' solo si falta)
+// SALIDA_ESPERADA: 20
+publico entero visible = 1;
+estatico entero yaEstatico = 2;
+privado entero interno = 3;
+publico estatico final entero CONSTANTE = 4;
+publico estatico entero doble(entero n) { retornar n * 2; }
+privado entero ayuda() { retornar interno; }
+vacio principal() {
+    imprimir(visible + yaEstatico + ayuda() + CONSTANTE + doble(5));
+}

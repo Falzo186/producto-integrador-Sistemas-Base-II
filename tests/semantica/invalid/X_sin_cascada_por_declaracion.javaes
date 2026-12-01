@@ -1,0 +1,9 @@
+// ESPERADO: error linea=4 columna=5 mensaje contiene "el tipo 'Raro' no esta declarado"
+// Tras un error en una declaracion, el simbolo queda registrado: usarlo despues no genera mas errores
+vacio f() {
+    Raro r = nulo;
+    imprimir(r);
+    r.metodo();
+    entero x = r.campo + 1;
+    imprimir(x);
+}

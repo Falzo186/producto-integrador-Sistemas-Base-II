@@ -1,0 +1,3 @@
+// INVALIDO 1 (ERROR LEXICO): simbolo que no existe e identificador que empieza con numero
+entero precio = 10 # 2;
+entero 2do = 5;

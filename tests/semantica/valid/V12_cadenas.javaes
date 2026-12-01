@@ -1,0 +1,50 @@
+// Metodos de 'cadena' (String): los de la tabla conocida y otros que se aceptan sin verificar
+// SALIDA_ESPERADA: 10
+// SALIDA_ESPERADA: H
+// SALIDA_ESPERADA: Mundo
+// SALIDA_ESPERADA: Hola
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: HOLA MUNDO
+// SALIDA_ESPERADA: hola mundo
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: H0la Mund0
+// SALIDA_ESPERADA: Adios Mundo
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: 11
+// SALIDA_ESPERADA: abcabc
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: JavaES
+vacio principal() {
+    cadena s = "Hola Mundo";
+    imprimir(s.length());
+    imprimir(s.charAt(0));
+    imprimir(s.substring(5));
+    imprimir(s.substring(0, 4));
+    imprimir(s.indexOf("Mundo"));
+    imprimir(s.indexOf('o'));
+    imprimir(s.toUpperCase());
+    imprimir(s.toLowerCase().trim());
+    imprimir(s.contains("la"));
+    imprimir(s.startsWith("Ho") && s.endsWith("do"));
+    imprimir(s.equals("Hola Mundo"));
+    imprimir(s.isEmpty());
+    imprimir(s.replace('o', '0'));
+    imprimir(s.replace("Hola", "Adios"));
+    imprimir(s.compareTo("Hola Mundo"));
+    imprimir(s.concat("!").length());
+    imprimir("abc".repeat(2));
+    imprimir(s.split(" ").length);
+    imprimir(String.valueOf(12).length());
+    imprimir(s.charAt(s.length() - 1) == 'o');
+    cadena vacia = "";
+    imprimir(vacia.isEmpty() || vacia.length() > 0);
+    String otra = "Java";
+    imprimir(otra + "ES");
+}

@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=7 mensaje contiene "el metodo 'saludar()' ya fue declarado (primera declaracion en la linea 3)"
+// A3: metodo global duplicado
+vacio saludar() { imprimir("a"); }
+vacio saludar() { imprimir("b"); }

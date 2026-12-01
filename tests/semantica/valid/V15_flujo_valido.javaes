@@ -1,0 +1,102 @@
+// Flujo: retorno en todos los caminos, bucles infinitos y asignacion definida de locales 'final'.
+// (Con 'final' el traductor no pone valor por defecto: es javac quien confirma que el analisis es correcto.)
+// SALIDA_ESPERADA: -1
+// SALIDA_ESPERADA: 4
+// SALIDA_ESPERADA: 8
+// SALIDA_ESPERADA: 20
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: n no es positivo
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 5
+entero signo(entero n) {
+    final entero r;
+    si (n > 0) {
+        r = 1;
+    } sino {
+        si (n < 0) { r = -1; } sino { r = 0; }
+    }
+    retornar r;
+}
+entero primeroMayor(entero limite) {
+    entero i = 0;
+    mientras (verdadero) {
+        si (i * i > limite) { retornar i; }
+        i++;
+    }
+}
+entero buscar(entero n) {
+    final entero hallado;
+    mientras (verdadero) {
+        hallado = n * 2;
+        romper;
+    }
+    retornar hallado;
+}
+entero conCambiar(entero n) {
+    final entero r;
+    cambiar (n) {
+        caso 1: r = 10; romper;
+        caso 2: r = 20; romper;
+        defecto: r = 0;
+    }
+    retornar r;
+}
+entero conIntentar(entero n) {
+    final entero r;
+    intentar {
+        imprimir(n);
+    } capturar (RuntimeException e) {
+        imprimir(e);
+    } finalmente {
+        r = 7;
+    }
+    retornar r;
+}
+booleano conLogicos(entero n) {
+    final booleano ok;
+    si (n > 0 && (ok = n > 5)) {
+        retornar ok;
+    }
+    retornar falso;
+}
+entero conHacer(entero n) {
+    final entero r;
+    hacer { r = n + 1; } mientras (falso);
+    retornar r;
+}
+vacio sinRetorno(entero n) {
+    si (n > 0) { retornar; }
+    imprimir("n no es positivo");
+}
+entero infinitoPara() {
+    para (;;) { }
+}
+entero conSino(entero n) {
+    final entero a;
+    si (n == 0) { a = 1; } sino { retornar -1; }
+    retornar a;
+}
+entero conCapturas(entero n) {
+    final entero r;
+    intentar {
+        r = 10 / n;
+        retornar r;
+    } capturar (ArithmeticException e) {
+        retornar 5;
+    }
+}
+vacio principal() {
+    imprimir(signo(-3));
+    imprimir(primeroMayor(10));
+    imprimir(buscar(4));
+    imprimir(conCambiar(2));
+    imprimir(conIntentar(1));
+    imprimir(conLogicos(9));
+    imprimir(conHacer(1));
+    sinRetorno(0);
+    imprimir(conSino(0));
+    imprimir(conCapturas(0));
+}

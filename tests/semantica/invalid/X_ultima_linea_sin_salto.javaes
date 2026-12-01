@@ -1,0 +1,3 @@
+// ESPERADO: error linea=3 columna=12 mensaje contiene "el identificador 'y' no esta declarado"
+// Error en la ultima linea del archivo, que no termina en salto de linea
+entero x = y;

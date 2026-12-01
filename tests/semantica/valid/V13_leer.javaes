@@ -1,0 +1,13 @@
+// leer() devuelve una linea de la entrada como cadena ("" si la entrada se acabo)
+// ENTRADA: Ana
+// ENTRADA: 21
+// SALIDA_ESPERADA: Hola Ana
+// SALIDA_ESPERADA: 22
+// SALIDA_ESPERADA: fin []
+vacio principal() {
+    cadena nombre = leer();
+    imprimir("Hola " + nombre);
+    entero edad = Integer.parseInt(leer());
+    imprimir(edad + 1);
+    imprimir("fin [" + leer() + "]");
+}

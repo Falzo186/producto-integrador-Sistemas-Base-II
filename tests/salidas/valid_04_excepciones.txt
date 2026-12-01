@@ -1,0 +1,246 @@
+Entrada: tests/valid/04_excepciones.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ VACIO_TIPO               │ vacio            │     10 │      1 │
+│ IDENTIFICADOR            │ dividir          │     10 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     10 │     14 │
+│ ENTERO_TIPO              │ entero           │     10 │     15 │
+│ IDENTIFICADOR            │ a                │     10 │     22 │
+│ COMA                     │ ,                │     10 │     23 │
+│ ENTERO_TIPO              │ entero           │     10 │     25 │
+│ IDENTIFICADOR            │ b                │     10 │     32 │
+│ PARENTESIS_CERRADO       │ )                │     10 │     33 │
+│ LLAVE_ABIERTA            │ {                │     10 │     35 │
+│ INTENTAR                 │ intentar         │     11 │      5 │
+│ LLAVE_ABIERTA            │ {                │     11 │     14 │
+│ ENTERO_TIPO              │ entero           │     12 │      9 │
+│ IDENTIFICADOR            │ r                │     12 │     16 │
+│ ASIGNACION               │ =                │     12 │     18 │
+│ IDENTIFICADOR            │ a                │     12 │     20 │
+│ DIVISION                 │ /                │     12 │     22 │
+│ IDENTIFICADOR            │ b                │     12 │     24 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     25 │
+│ IMPRIMIR                 │ imprimir         │     13 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     13 │     17 │
+│ IDENTIFICADOR            │ a                │     13 │     18 │
+│ SUMA                     │ +                │     13 │     20 │
+│ CADENA                   │ " / "            │     13 │     22 │
+│ SUMA                     │ +                │     13 │     28 │
+│ IDENTIFICADOR            │ b                │     13 │     30 │
+│ SUMA                     │ +                │     13 │     32 │
+│ CADENA                   │ " = "            │     13 │     34 │
+│ SUMA                     │ +                │     13 │     40 │
+│ IDENTIFICADOR            │ r                │     13 │     42 │
+│ PARENTESIS_CERRADO       │ )                │     13 │     43 │
+│ PUNTO_Y_COMA             │ ;                │     13 │     44 │
+│ LLAVE_CERRADA            │ }                │     14 │      5 │
+│ CAPTURAR                 │ capturar         │     14 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     14 │     16 │
+│ IDENTIFICADOR            │ ArithmeticExc... │     14 │     17 │
+│ IDENTIFICADOR            │ e                │     14 │     37 │
+│ PARENTESIS_CERRADO       │ )                │     14 │     38 │
+│ LLAVE_ABIERTA            │ {                │     14 │     40 │
+│ IMPRIMIR                 │ imprimir         │     15 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     15 │     17 │
+│ CADENA                   │ "No se puede ... │     15 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     15 │     50 │
+│ PUNTO_Y_COMA             │ ;                │     15 │     51 │
+│ LLAVE_CERRADA            │ }                │     16 │      5 │
+│ FINALMENTE               │ finalmente       │     16 │      7 │
+│ LLAVE_ABIERTA            │ {                │     16 │     18 │
+│ IMPRIMIR                 │ imprimir         │     17 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     17 │     17 │
+│ CADENA                   │ "operacion te... │     17 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     17 │     39 │
+│ PUNTO_Y_COMA             │ ;                │     17 │     40 │
+│ LLAVE_CERRADA            │ }                │     18 │      5 │
+│ LLAVE_CERRADA            │ }                │     19 │      1 │
+│ VACIO_TIPO               │ vacio            │     21 │      1 │
+│ IDENTIFICADOR            │ principal        │     21 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     21 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     21 │     17 │
+│ LLAVE_ABIERTA            │ {                │     21 │     19 │
+│ IDENTIFICADOR            │ dividir          │     22 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     22 │     12 │
+│ ENTERO                   │ 10               │     22 │     13 │
+│ COMA                     │ ,                │     22 │     15 │
+│ ENTERO                   │ 2                │     22 │     17 │
+│ PARENTESIS_CERRADO       │ )                │     22 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     22 │     19 │
+│ IDENTIFICADOR            │ dividir          │     23 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     23 │     12 │
+│ ENTERO                   │ 10               │     23 │     13 │
+│ COMA                     │ ,                │     23 │     15 │
+│ ENTERO                   │ 0                │     23 │     17 │
+│ PARENTESIS_CERRADO       │ )                │     23 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     23 │     19 │
+│ INTENTAR                 │ intentar         │     24 │      5 │
+│ LLAVE_ABIERTA            │ {                │     24 │     14 │
+│ ENTERO_TIPO              │ entero           │     25 │      9 │
+│ IDENTIFICADOR            │ n                │     25 │     16 │
+│ ASIGNACION               │ =                │     25 │     18 │
+│ IDENTIFICADOR            │ Integer          │     25 │     20 │
+│ PUNTO                    │ .                │     25 │     27 │
+│ IDENTIFICADOR            │ parseInt         │     25 │     28 │
+│ PARENTESIS_ABIERTO       │ (                │     25 │     36 │
+│ CADENA                   │ "abc"            │     25 │     37 │
+│ PARENTESIS_CERRADO       │ )                │     25 │     42 │
+│ PUNTO_Y_COMA             │ ;                │     25 │     43 │
+│ IMPRIMIR                 │ imprimir         │     26 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     26 │     17 │
+│ IDENTIFICADOR            │ n                │     26 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     26 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     26 │     20 │
+│ LLAVE_CERRADA            │ }                │     27 │      5 │
+│ CAPTURAR                 │ capturar         │     27 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     27 │     16 │
+│ IDENTIFICADOR            │ NumberFormatE... │     27 │     17 │
+│ IDENTIFICADOR            │ e                │     27 │     39 │
+│ PARENTESIS_CERRADO       │ )                │     27 │     40 │
+│ LLAVE_ABIERTA            │ {                │     27 │     42 │
+│ IMPRIMIR                 │ imprimir         │     28 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     28 │     17 │
+│ CADENA                   │ "Texto no num... │     28 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     28 │     37 │
+│ PUNTO_Y_COMA             │ ;                │     28 │     38 │
+│ LLAVE_CERRADA            │ }                │     29 │      5 │
+│ INTENTAR                 │ intentar         │     30 │      5 │
+│ LLAVE_ABIERTA            │ {                │     30 │     14 │
+│ CADENA_TIPO              │ cadena           │     31 │      9 │
+│ IDENTIFICADOR            │ s                │     31 │     16 │
+│ ASIGNACION               │ =                │     31 │     18 │
+│ CADENA                   │ "hola"           │     31 │     20 │
+│ PUNTO_Y_COMA             │ ;                │     31 │     26 │
+│ IMPRIMIR                 │ imprimir         │     32 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     32 │     17 │
+│ IDENTIFICADOR            │ s                │     32 │     18 │
+│ PUNTO                    │ .                │     32 │     19 │
+│ IDENTIFICADOR            │ charAt           │     32 │     20 │
+│ PARENTESIS_ABIERTO       │ (                │     32 │     26 │
+│ ENTERO                   │ 20               │     32 │     27 │
+│ PARENTESIS_CERRADO       │ )                │     32 │     29 │
+│ PARENTESIS_CERRADO       │ )                │     32 │     30 │
+│ PUNTO_Y_COMA             │ ;                │     32 │     31 │
+│ LLAVE_CERRADA            │ }                │     33 │      5 │
+│ CAPTURAR                 │ capturar         │     33 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     33 │     16 │
+│ IDENTIFICADOR            │ IndexOutOfBou... │     33 │     17 │
+│ IDENTIFICADOR            │ e                │     33 │     43 │
+│ PARENTESIS_CERRADO       │ )                │     33 │     44 │
+│ LLAVE_ABIERTA            │ {                │     33 │     46 │
+│ IMPRIMIR                 │ imprimir         │     34 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     34 │     17 │
+│ CADENA                   │ "Posicion fue... │     34 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     34 │     47 │
+│ PUNTO_Y_COMA             │ ;                │     34 │     48 │
+│ LLAVE_CERRADA            │ }                │     35 │      5 │
+│ CAPTURAR                 │ capturar         │     35 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     35 │     16 │
+│ IDENTIFICADOR            │ Exception        │     35 │     17 │
+│ IDENTIFICADOR            │ e                │     35 │     27 │
+│ PARENTESIS_CERRADO       │ )                │     35 │     28 │
+│ LLAVE_ABIERTA            │ {                │     35 │     30 │
+│ IMPRIMIR                 │ imprimir         │     36 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     36 │     17 │
+│ CADENA                   │ "Otro error"     │     36 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     36 │     30 │
+│ PUNTO_Y_COMA             │ ;                │     36 │     31 │
+│ LLAVE_CERRADA            │ }                │     37 │      5 │
+│ IMPRIMIR                 │ imprimir         │     38 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     38 │     13 │
+│ CADENA                   │ "El programa ... │     38 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     38 │     45 │
+│ PUNTO_Y_COMA             │ ;                │     38 │     46 │
+│ LLAVE_CERRADA            │ }                │     39 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis semántico completado sin errores.
+
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         TRADUCCIÓN A JAVA                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Archivos generados en salida\04_excepciones:
+   - ProgramaGlobal.java
+
+¿Mostrar el código Java? (1=sí, 2=no): 
+// ===== ProgramaGlobal.java =====
+public class ProgramaGlobal {
+    static void dividir(int a, int b) {
+        try {
+            int r = a / b;
+            System.out.println(a + " / " + b + " = " + r);
+        } catch (ArithmeticException e) {
+            System.out.println("No se puede dividir entre cero");
+        } finally {
+            System.out.println("operacion terminada");
+        }
+    }
+
+    static void principal() {
+        dividir(10, 2);
+        dividir(10, 0);
+        try {
+            int n = Integer.parseInt("abc");
+            System.out.println(n);
+        } catch (NumberFormatException e) {
+            System.out.println("Texto no numerico");
+        }
+        try {
+            String s = "hola";
+            System.out.println(s.charAt(20));
+        } catch (IndexOutOfBoundsException e) {
+            System.out.println("Posicion fuera de la cadena");
+        } catch (Exception e) {
+            System.out.println("Otro error");
+        }
+        System.out.println("El programa sigue funcionando");
+    }
+
+    public static void main(String[] args) {
+        principal();
+    }
+}
+
+╔═══════════════════════════════════════════════════════════╗
+║         COMPILACIÓN CON JAVA                              ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Compilación exitosa, sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         EJECUCIÓN                                         ║
+╚═══════════════════════════════════════════════════════════╝
+
+10 / 2 = 5
+operacion terminada
+No se puede dividir entre cero
+operacion terminada
+Texto no numerico
+Posicion fuera de la cadena
+El programa sigue funcionando
+
+ Ejecución terminada correctamente.

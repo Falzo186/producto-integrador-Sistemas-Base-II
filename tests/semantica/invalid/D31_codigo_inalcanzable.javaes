@@ -1,0 +1,42 @@
+// ESPERADO: error linea=12 columna=5 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// ESPERADO: error linea=22 columna=9 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// ESPERADO: error linea=25 columna=5 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// ESPERADO: error linea=28 columna=22 mensaje contiene "codigo inalcanzable: el cuerpo del 'mientras' nunca se ejecuta porque su condicion siempre es falsa"
+// ESPERADO: error linea=29 columna=20 mensaje contiene "codigo inalcanzable: el cuerpo del 'para' nunca se ejecuta porque su condicion siempre es falsa"
+// ESPERADO: error linea=36 columna=13 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// ESPERADO: error linea=41 columna=5 mensaje contiene "codigo inalcanzable: esta instruccion nunca se ejecuta"
+// D31: codigo que nunca puede ejecutarse (solo los casos que Java rechaza; "si (falso)" es valido)
+entero a() {
+    retornar 1;
+    imprimir("nunca");
+    imprimir("tampoco");
+}
+vacio b(entero n) {
+    mientras (n > 0) {
+        romper;
+        n--;
+    }
+    para (entero i = 0; i < 3; i++) {
+        continuar;
+        imprimir(i);
+    }
+    mientras (verdadero) { n++; }
+    imprimir(n);
+}
+vacio c() {
+    mientras (falso) { imprimir(1); }
+    para (;falso;) { imprimir(2); }
+    si (falso) { imprimir(3); }
+}
+vacio d(entero n) {
+    cambiar (n) {
+        caso 1:
+            retornar;
+            imprimir(n);
+        defecto:
+            imprimir(0);
+    }
+    hacer { retornar; } mientras (n > 0);
+    imprimir(n);
+}

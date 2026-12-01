@@ -1,0 +1,36 @@
+// Literales: secuencias de escape, unicode, ceros a la izquierda
+// SALIDA_ESPERADA: tab[	] comilla["] barra[\] apostrofo[']
+// SALIDA_ESPERADA: unicode Aé octal A
+// SALIDA_ESPERADA: salto
+// SALIDA_ESPERADA: fin
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: '
+// SALIDA_ESPERADA: "
+// SALIDA_ESPERADA: \
+// SALIDA_ESPERADA: 11
+// SALIDA_ESPERADA: 3.5
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 0.75
+// SALIDA_ESPERADA: 1000000000
+// SALIDA_ESPERADA: a
+// SALIDA_ESPERADA: truenull1.0c2
+// SALIDA_ESPERADA: "0
+vacio principal() {
+    imprimir("tab[\t] comilla[\"] barra[\\] apostrofo[\']");
+    imprimir("unicode Aé octal \101");
+    imprimir("salto\u000afin");
+    imprimir('\n' == 10);
+    imprimir('\'');
+    imprimir('"');
+    imprimir('\\');
+    imprimir("ñandú 日本 😀".length());
+    imprimir(3.50);
+    imprimir(007);
+    imprimir(0.5 + 0.25);
+    imprimir(1000000 * 1000);
+    imprimir('a');
+    imprimir("" + verdadero + nulo + 1.0 + 'c' + 2);
+    caracter comilla = '"';
+    cadena vacia = "";
+    imprimir(vacia + comilla + vacia.length());
+}

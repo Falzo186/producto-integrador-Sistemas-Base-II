@@ -1,0 +1,21 @@
+// ESPERADO: error linea=11 columna=16 mensaje contiene "en la inicializacion de 'a': posible perdida de precision al convertir 'decimal' a 'entero'"
+// ESPERADO: error linea=12 columna=16 mensaje contiene "en la inicializacion de 's': tipos incompatibles, 'entero' no se puede convertir a 'cadena'"
+// ESPERADO: error linea=13 columna=18 mensaje contiene "'entero' no se puede convertir a 'booleano'"
+// ESPERADO: error linea=14 columna=16 mensaje contiene "'nulo' no se puede asignar al tipo primitivo 'entero'"
+// ESPERADO: error linea=15 columna=18 mensaje contiene "posible perdida de precision al convertir 'entero' a 'caracter'"
+// ESPERADO: error linea=17 columna=9 mensaje contiene "en la asignacion: tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "'booleano' no se puede convertir a 'decimal'"
+// ESPERADO: error linea=19 columna=9 mensaje contiene "posible perdida de precision al convertir 'entero' a 'caracter'"
+// B11: inicializacion y asignacion con tipos incompatibles
+vacio f() {
+    entero a = 3.5;
+    cadena s = 10;
+    booleano b = 1;
+    entero n = nulo;
+    caracter c = 70000;
+    decimal d = 1;
+    a = "texto";
+    d = verdadero;
+    c = a;
+    imprimir(s + b + n + c + d);
+}

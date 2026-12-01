@@ -1,0 +1,9 @@
+// ESPERADO: advertencia linea=5 columna=11 mensaje contiene "comparar cadenas con '==' compara referencias, no su contenido: use .equals()"
+// ESPERADO: advertencia linea=6 columna=11 mensaje contiene "comparar cadenas con '!=' compara referencias, no su contenido: use .equals()"
+// W3: comparar cadenas con == o != compara referencias
+vacio f(cadena a, cadena b) {
+    si (a == b) { imprimir(1); }
+    si (a != "x") { imprimir(2); }
+    si (a == nulo) { imprimir(3); }
+    si (a.equals(b)) { imprimir(4); }
+}

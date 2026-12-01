@@ -1,0 +1,4 @@
+// ESPERADO: error linea=3 columna=20 mensaje contiene "la importacion 'java.util.Random' choca con la clase 'Random' declarada en el programa"
+// A10: el nombre importado choca con una clase del programa
+importar java.util.Random;
+clase Random { }

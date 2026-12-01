@@ -1,0 +1,385 @@
+Entrada: tests/valid/02_ciclos.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ BOOLEANO_TIPO            │ booleano         │      8 │      1 │
+│ IDENTIFICADOR            │ esPrimo          │      8 │     10 │
+│ PARENTESIS_ABIERTO       │ (                │      8 │     17 │
+│ ENTERO_TIPO              │ entero           │      8 │     18 │
+│ IDENTIFICADOR            │ n                │      8 │     25 │
+│ PARENTESIS_CERRADO       │ )                │      8 │     26 │
+│ LLAVE_ABIERTA            │ {                │      8 │     28 │
+│ SI                       │ si               │      9 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │      9 │      8 │
+│ IDENTIFICADOR            │ n                │      9 │      9 │
+│ MENOR_QUE                │ <                │      9 │     11 │
+│ ENTERO                   │ 2                │      9 │     13 │
+│ PARENTESIS_CERRADO       │ )                │      9 │     14 │
+│ LLAVE_ABIERTA            │ {                │      9 │     16 │
+│ RETORNAR                 │ retornar         │     10 │      9 │
+│ FALSO                    │ falso            │     10 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     10 │     23 │
+│ LLAVE_CERRADA            │ }                │     11 │      5 │
+│ PARA                     │ para             │     12 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     12 │     10 │
+│ ENTERO_TIPO              │ entero           │     12 │     11 │
+│ IDENTIFICADOR            │ d                │     12 │     18 │
+│ ASIGNACION               │ =                │     12 │     20 │
+│ ENTERO                   │ 2                │     12 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     23 │
+│ IDENTIFICADOR            │ d                │     12 │     25 │
+│ MULTIPLICACION           │ *                │     12 │     27 │
+│ IDENTIFICADOR            │ d                │     12 │     29 │
+│ MENOR_IGUAL_QUE          │ <=               │     12 │     31 │
+│ IDENTIFICADOR            │ n                │     12 │     34 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     35 │
+│ IDENTIFICADOR            │ d                │     12 │     37 │
+│ INCREMENTO               │ ++               │     12 │     38 │
+│ PARENTESIS_CERRADO       │ )                │     12 │     40 │
+│ LLAVE_ABIERTA            │ {                │     12 │     42 │
+│ SI                       │ si               │     13 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     13 │     12 │
+│ IDENTIFICADOR            │ n                │     13 │     13 │
+│ MODULO                   │ %                │     13 │     15 │
+│ IDENTIFICADOR            │ d                │     13 │     17 │
+│ IGUALDAD                 │ ==               │     13 │     19 │
+│ ENTERO                   │ 0                │     13 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     13 │     23 │
+│ LLAVE_ABIERTA            │ {                │     13 │     25 │
+│ RETORNAR                 │ retornar         │     14 │     13 │
+│ FALSO                    │ falso            │     14 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     14 │     27 │
+│ LLAVE_CERRADA            │ }                │     15 │      9 │
+│ LLAVE_CERRADA            │ }                │     16 │      5 │
+│ RETORNAR                 │ retornar         │     17 │      5 │
+│ VERDADERO                │ verdadero        │     17 │     14 │
+│ PUNTO_Y_COMA             │ ;                │     17 │     23 │
+│ LLAVE_CERRADA            │ }                │     18 │      1 │
+│ ENTERO_TIPO              │ entero           │     20 │      1 │
+│ IDENTIFICADOR            │ fibonacci        │     20 │      8 │
+│ PARENTESIS_ABIERTO       │ (                │     20 │     17 │
+│ ENTERO_TIPO              │ entero           │     20 │     18 │
+│ IDENTIFICADOR            │ n                │     20 │     25 │
+│ PARENTESIS_CERRADO       │ )                │     20 │     26 │
+│ LLAVE_ABIERTA            │ {                │     20 │     28 │
+│ SI                       │ si               │     21 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     21 │      8 │
+│ IDENTIFICADOR            │ n                │     21 │      9 │
+│ MENOR_QUE                │ <                │     21 │     11 │
+│ ENTERO                   │ 2                │     21 │     13 │
+│ PARENTESIS_CERRADO       │ )                │     21 │     14 │
+│ LLAVE_ABIERTA            │ {                │     21 │     16 │
+│ RETORNAR                 │ retornar         │     22 │      9 │
+│ IDENTIFICADOR            │ n                │     22 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     22 │     19 │
+│ LLAVE_CERRADA            │ }                │     23 │      5 │
+│ RETORNAR                 │ retornar         │     24 │      5 │
+│ IDENTIFICADOR            │ fibonacci        │     24 │     14 │
+│ PARENTESIS_ABIERTO       │ (                │     24 │     23 │
+│ IDENTIFICADOR            │ n                │     24 │     24 │
+│ RESTA                    │ -                │     24 │     26 │
+│ ENTERO                   │ 1                │     24 │     28 │
+│ PARENTESIS_CERRADO       │ )                │     24 │     29 │
+│ SUMA                     │ +                │     24 │     31 │
+│ IDENTIFICADOR            │ fibonacci        │     24 │     33 │
+│ PARENTESIS_ABIERTO       │ (                │     24 │     42 │
+│ IDENTIFICADOR            │ n                │     24 │     43 │
+│ RESTA                    │ -                │     24 │     45 │
+│ ENTERO                   │ 2                │     24 │     47 │
+│ PARENTESIS_CERRADO       │ )                │     24 │     48 │
+│ PUNTO_Y_COMA             │ ;                │     24 │     49 │
+│ LLAVE_CERRADA            │ }                │     25 │      1 │
+│ VACIO_TIPO               │ vacio            │     27 │      1 │
+│ IDENTIFICADOR            │ principal        │     27 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     27 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     27 │     17 │
+│ LLAVE_ABIERTA            │ {                │     27 │     19 │
+│ ENTERO_TIPO              │ entero           │     28 │      5 │
+│ IDENTIFICADOR            │ suma             │     28 │     12 │
+│ ASIGNACION               │ =                │     28 │     17 │
+│ ENTERO                   │ 0                │     28 │     19 │
+│ PUNTO_Y_COMA             │ ;                │     28 │     20 │
+│ PARA                     │ para             │     29 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     29 │     10 │
+│ ENTERO_TIPO              │ entero           │     29 │     11 │
+│ IDENTIFICADOR            │ i                │     29 │     18 │
+│ ASIGNACION               │ =                │     29 │     20 │
+│ ENTERO                   │ 1                │     29 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     29 │     23 │
+│ IDENTIFICADOR            │ i                │     29 │     25 │
+│ MENOR_IGUAL_QUE          │ <=               │     29 │     27 │
+│ ENTERO                   │ 10               │     29 │     30 │
+│ PUNTO_Y_COMA             │ ;                │     29 │     32 │
+│ IDENTIFICADOR            │ i                │     29 │     34 │
+│ INCREMENTO               │ ++               │     29 │     35 │
+│ PARENTESIS_CERRADO       │ )                │     29 │     37 │
+│ LLAVE_ABIERTA            │ {                │     29 │     39 │
+│ SI                       │ si               │     30 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     30 │     12 │
+│ IDENTIFICADOR            │ i                │     30 │     13 │
+│ MODULO                   │ %                │     30 │     15 │
+│ ENTERO                   │ 2                │     30 │     17 │
+│ DESIGUALDAD              │ !=               │     30 │     19 │
+│ ENTERO                   │ 0                │     30 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     30 │     23 │
+│ LLAVE_ABIERTA            │ {                │     30 │     25 │
+│ CONTINUAR                │ continuar        │     31 │     13 │
+│ PUNTO_Y_COMA             │ ;                │     31 │     22 │
+│ LLAVE_CERRADA            │ }                │     32 │      9 │
+│ IDENTIFICADOR            │ suma             │     33 │      9 │
+│ SUMA_ASIGNACION          │ +=               │     33 │     14 │
+│ IDENTIFICADOR            │ i                │     33 │     17 │
+│ PUNTO_Y_COMA             │ ;                │     33 │     18 │
+│ LLAVE_CERRADA            │ }                │     34 │      5 │
+│ IMPRIMIR                 │ imprimir         │     35 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     35 │     13 │
+│ CADENA                   │ "Suma de pare... │     35 │     14 │
+│ SUMA                     │ +                │     35 │     32 │
+│ IDENTIFICADOR            │ suma             │     35 │     34 │
+│ PARENTESIS_CERRADO       │ )                │     35 │     38 │
+│ PUNTO_Y_COMA             │ ;                │     35 │     39 │
+│ CADENA_TIPO              │ cadena           │     37 │      5 │
+│ IDENTIFICADOR            │ primos           │     37 │     12 │
+│ ASIGNACION               │ =                │     37 │     19 │
+│ CADENA                   │ ""               │     37 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     37 │     23 │
+│ ENTERO_TIPO              │ entero           │     38 │      5 │
+│ IDENTIFICADOR            │ numero           │     38 │     12 │
+│ ASIGNACION               │ =                │     38 │     19 │
+│ ENTERO                   │ 0                │     38 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     38 │     22 │
+│ MIENTRAS                 │ mientras         │     39 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     39 │     14 │
+│ VERDADERO                │ verdadero        │     39 │     15 │
+│ PARENTESIS_CERRADO       │ )                │     39 │     24 │
+│ LLAVE_ABIERTA            │ {                │     39 │     26 │
+│ IDENTIFICADOR            │ numero           │     40 │      9 │
+│ INCREMENTO               │ ++               │     40 │     15 │
+│ PUNTO_Y_COMA             │ ;                │     40 │     17 │
+│ SI                       │ si               │     41 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     41 │     12 │
+│ IDENTIFICADOR            │ numero           │     41 │     13 │
+│ MAYOR_QUE                │ >                │     41 │     20 │
+│ ENTERO                   │ 30               │     41 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     41 │     24 │
+│ LLAVE_ABIERTA            │ {                │     41 │     26 │
+│ ROMPER                   │ romper           │     42 │     13 │
+│ PUNTO_Y_COMA             │ ;                │     42 │     19 │
+│ LLAVE_CERRADA            │ }                │     43 │      9 │
+│ SI                       │ si               │     44 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     44 │     12 │
+│ IDENTIFICADOR            │ esPrimo          │     44 │     13 │
+│ PARENTESIS_ABIERTO       │ (                │     44 │     20 │
+│ IDENTIFICADOR            │ numero           │     44 │     21 │
+│ PARENTESIS_CERRADO       │ )                │     44 │     27 │
+│ PARENTESIS_CERRADO       │ )                │     44 │     28 │
+│ LLAVE_ABIERTA            │ {                │     44 │     30 │
+│ IDENTIFICADOR            │ primos           │     45 │     13 │
+│ SUMA_ASIGNACION          │ +=               │     45 │     20 │
+│ CADENA                   │ " "              │     45 │     23 │
+│ SUMA                     │ +                │     45 │     27 │
+│ IDENTIFICADOR            │ numero           │     45 │     29 │
+│ PUNTO_Y_COMA             │ ;                │     45 │     35 │
+│ LLAVE_CERRADA            │ }                │     46 │      9 │
+│ LLAVE_CERRADA            │ }                │     47 │      5 │
+│ IMPRIMIR                 │ imprimir         │     48 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     48 │     13 │
+│ CADENA                   │ "Primos hasta... │     48 │     14 │
+│ SUMA                     │ +                │     48 │     33 │
+│ IDENTIFICADOR            │ primos           │     48 │     35 │
+│ PARENTESIS_CERRADO       │ )                │     48 │     41 │
+│ PUNTO_Y_COMA             │ ;                │     48 │     42 │
+│ ENTERO_TIPO              │ entero           │     50 │      5 │
+│ IDENTIFICADOR            │ factorial        │     50 │     12 │
+│ ASIGNACION               │ =                │     50 │     22 │
+│ ENTERO                   │ 1                │     50 │     24 │
+│ PUNTO_Y_COMA             │ ;                │     50 │     25 │
+│ ENTERO_TIPO              │ entero           │     51 │      5 │
+│ IDENTIFICADOR            │ k                │     51 │     12 │
+│ ASIGNACION               │ =                │     51 │     14 │
+│ ENTERO                   │ 1                │     51 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     51 │     17 │
+│ MIENTRAS                 │ mientras         │     52 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     52 │     14 │
+│ IDENTIFICADOR            │ k                │     52 │     15 │
+│ MENOR_IGUAL_QUE          │ <=               │     52 │     17 │
+│ ENTERO                   │ 6                │     52 │     20 │
+│ PARENTESIS_CERRADO       │ )                │     52 │     21 │
+│ LLAVE_ABIERTA            │ {                │     52 │     23 │
+│ IDENTIFICADOR            │ factorial        │     53 │      9 │
+│ MULTIPLICACION_ASIGNACION │ *=               │     53 │     19 │
+│ IDENTIFICADOR            │ k                │     53 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     53 │     23 │
+│ IDENTIFICADOR            │ k                │     54 │      9 │
+│ INCREMENTO               │ ++               │     54 │     10 │
+│ PUNTO_Y_COMA             │ ;                │     54 │     12 │
+│ LLAVE_CERRADA            │ }                │     55 │      5 │
+│ IMPRIMIR                 │ imprimir         │     56 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     56 │     13 │
+│ CADENA                   │ "Factorial de... │     56 │     14 │
+│ SUMA                     │ +                │     56 │     33 │
+│ IDENTIFICADOR            │ factorial        │     56 │     35 │
+│ PARENTESIS_CERRADO       │ )                │     56 │     44 │
+│ PUNTO_Y_COMA             │ ;                │     56 │     45 │
+│ CADENA_TIPO              │ cadena           │     58 │      5 │
+│ IDENTIFICADOR            │ cuenta           │     58 │     12 │
+│ ASIGNACION               │ =                │     58 │     19 │
+│ CADENA                   │ ""               │     58 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     58 │     23 │
+│ ENTERO_TIPO              │ entero           │     59 │      5 │
+│ IDENTIFICADOR            │ c                │     59 │     12 │
+│ ASIGNACION               │ =                │     59 │     14 │
+│ ENTERO                   │ 3                │     59 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     59 │     17 │
+│ HACER                    │ hacer            │     60 │      5 │
+│ LLAVE_ABIERTA            │ {                │     60 │     11 │
+│ IDENTIFICADOR            │ cuenta           │     61 │      9 │
+│ SUMA_ASIGNACION          │ +=               │     61 │     16 │
+│ CADENA                   │ " "              │     61 │     19 │
+│ SUMA                     │ +                │     61 │     23 │
+│ IDENTIFICADOR            │ c                │     61 │     25 │
+│ PUNTO_Y_COMA             │ ;                │     61 │     26 │
+│ IDENTIFICADOR            │ c                │     62 │      9 │
+│ DECREMENTO               │ --               │     62 │     10 │
+│ PUNTO_Y_COMA             │ ;                │     62 │     12 │
+│ LLAVE_CERRADA            │ }                │     63 │      5 │
+│ MIENTRAS                 │ mientras         │     63 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     63 │     16 │
+│ IDENTIFICADOR            │ c                │     63 │     17 │
+│ MAYOR_QUE                │ >                │     63 │     19 │
+│ ENTERO                   │ 0                │     63 │     21 │
+│ PARENTESIS_CERRADO       │ )                │     63 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     63 │     23 │
+│ IMPRIMIR                 │ imprimir         │     64 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     64 │     13 │
+│ CADENA                   │ "Cuenta regre... │     64 │     14 │
+│ SUMA                     │ +                │     64 │     34 │
+│ IDENTIFICADOR            │ cuenta           │     64 │     36 │
+│ PARENTESIS_CERRADO       │ )                │     64 │     42 │
+│ PUNTO_Y_COMA             │ ;                │     64 │     43 │
+│ IMPRIMIR                 │ imprimir         │     65 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     65 │     13 │
+│ CADENA                   │ "Fibonacci de... │     65 │     14 │
+│ SUMA                     │ +                │     65 │     34 │
+│ IDENTIFICADOR            │ fibonacci        │     65 │     36 │
+│ PARENTESIS_ABIERTO       │ (                │     65 │     45 │
+│ ENTERO                   │ 15               │     65 │     46 │
+│ PARENTESIS_CERRADO       │ )                │     65 │     48 │
+│ PARENTESIS_CERRADO       │ )                │     65 │     49 │
+│ PUNTO_Y_COMA             │ ;                │     65 │     50 │
+│ LLAVE_CERRADA            │ }                │     66 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis semántico completado sin errores.
+
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         TRADUCCIÓN A JAVA                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Archivos generados en salida\02_ciclos:
+   - ProgramaGlobal.java
+
+¿Mostrar el código Java? (1=sí, 2=no): 
+// ===== ProgramaGlobal.java =====
+public class ProgramaGlobal {
+    static boolean esPrimo(int n) {
+        if (n < 2) {
+            return false;
+        }
+        for (int d = 2; d * d <= n; d++) {
+            if (n % d == 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    static int fibonacci(int n) {
+        if (n < 2) {
+            return n;
+        }
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    static void principal() {
+        int suma = 0;
+        for (int i = 1; i <= 10; i++) {
+            if (i % 2 != 0) {
+                continue;
+            }
+            suma += i;
+        }
+        System.out.println("Suma de pares: " + suma);
+        String primos = "";
+        int numero = 0;
+        while (true) {
+            numero++;
+            if (numero > 30) {
+                break;
+            }
+            if (esPrimo(numero)) {
+                primos += " " + numero;
+            }
+        }
+        System.out.println("Primos hasta 30:" + primos);
+        int factorial = 1;
+        int k = 1;
+        while (k <= 6) {
+            factorial *= k;
+            k++;
+        }
+        System.out.println("Factorial de 6: " + factorial);
+        String cuenta = "";
+        int c = 3;
+        do {
+            cuenta += " " + c;
+            c--;
+        } while (c > 0);
+        System.out.println("Cuenta regresiva:" + cuenta);
+        System.out.println("Fibonacci de 15: " + fibonacci(15));
+    }
+
+    public static void main(String[] args) {
+        principal();
+    }
+}
+
+╔═══════════════════════════════════════════════════════════╗
+║         COMPILACIÓN CON JAVA                              ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Compilación exitosa, sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         EJECUCIÓN                                         ║
+╚═══════════════════════════════════════════════════════════╝
+
+Suma de pares: 30
+Primos hasta 30: 2 3 5 7 11 13 17 19 23 29
+Factorial de 6: 720
+Cuenta regresiva: 3 2 1
+Fibonacci de 15: 610
+
+ Ejecución terminada correctamente.

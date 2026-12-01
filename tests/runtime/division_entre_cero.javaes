@@ -1,0 +1,10 @@
+// ERROR EN TIEMPO DE EJECUCION: el programa es correcto, pero divide entre cero
+// al ejecutarse (el divisor solo se conoce mientras corre)
+entero dividir(entero a, entero b) {
+    retornar a / b;
+}
+
+vacio principal() {
+    imprimir("Antes de dividir");
+    imprimir(dividir(10, 0));
+}

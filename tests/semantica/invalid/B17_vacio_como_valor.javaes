@@ -1,0 +1,15 @@
+// ESPERADO: error linea=9 columna=16 mensaje contiene "esta llamada no produce ningun valor (el metodo es 'vacio')"
+// ESPERADO: error linea=10 columna=14 mensaje contiene "esta llamada no produce ningun valor"
+// ESPERADO: error linea=11 columna=20 mensaje contiene "esta llamada no produce ningun valor"
+// ESPERADO: error linea=12 columna=9 mensaje contiene "esta llamada no produce ningun valor"
+// ESPERADO: error linea=14 columna=22 mensaje contiene "esta llamada no produce ningun valor"
+// B17: un metodo 'vacio' no produce valor
+vacio nada() { }
+entero f(entero x) {
+    entero a = nada();
+    imprimir(nada());
+    entero b = x + nada();
+    si (nada()) { x++; }
+    nada();
+    retornar a + b + imprimir(x);
+}

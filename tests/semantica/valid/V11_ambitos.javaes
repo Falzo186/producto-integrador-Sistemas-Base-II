@@ -1,0 +1,59 @@
+// Ambitos: mismo nombre en bloques hermanos, local que oculta atributo o global, un ambito por 'caso'
+// SALIDA_ESPERADA: 100
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: otro
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 9
+// SALIDA_ESPERADA: 15
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 3
+entero x = 100;
+clase Caja {
+    entero x = 5;
+    entero conParametro(entero x) { retornar x + este.x; }
+    entero conLocal() {
+        entero x = 1;
+        retornar x;
+    }
+    entero atributo() { retornar x; }
+}
+vacio principal() {
+    imprimir(x);
+    si (x > 0) { entero t = 1; imprimir(t); }
+    si (x > 0) { entero t = 2; imprimir(t); }
+    para (entero i = 0; i < 1; i++) { imprimir(i); }
+    para (entero i = 5; i < 6; i++) { imprimir(i); }
+    { entero interno = 7; imprimir(interno); }
+    { cadena interno = "otro"; imprimir(interno); }
+    cambiar (x) {
+        caso 100:
+            entero v = 1;
+            imprimir(v);
+            romper;
+        defecto:
+            entero v = 2;
+            imprimir(v);
+    }
+    intentar { entero q = 1; imprimir(q); } capturar (Exception e) { imprimir(e); }
+    intentar {
+        entero q = 2;
+        imprimir(q / (q - 2));
+    } capturar (ArithmeticException e) {
+        entero z = 9;
+        imprimir(z);
+    } capturar (Exception e) {
+        imprimir(0);
+    }
+    Caja c = nuevo Caja();
+    imprimir(c.conParametro(10));
+    imprimir(c.conLocal());
+    imprimir(c.atributo());
+    entero x = 3;
+    imprimir(x);
+}

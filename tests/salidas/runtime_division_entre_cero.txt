@@ -1,0 +1,108 @@
+Entrada: tests/runtime/division_entre_cero.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ ENTERO_TIPO              │ entero           │      3 │      1 │
+│ IDENTIFICADOR            │ dividir          │      3 │      8 │
+│ PARENTESIS_ABIERTO       │ (                │      3 │     15 │
+│ ENTERO_TIPO              │ entero           │      3 │     16 │
+│ IDENTIFICADOR            │ a                │      3 │     23 │
+│ COMA                     │ ,                │      3 │     24 │
+│ ENTERO_TIPO              │ entero           │      3 │     26 │
+│ IDENTIFICADOR            │ b                │      3 │     33 │
+│ PARENTESIS_CERRADO       │ )                │      3 │     34 │
+│ LLAVE_ABIERTA            │ {                │      3 │     36 │
+│ RETORNAR                 │ retornar         │      4 │      5 │
+│ IDENTIFICADOR            │ a                │      4 │     14 │
+│ DIVISION                 │ /                │      4 │     16 │
+│ IDENTIFICADOR            │ b                │      4 │     18 │
+│ PUNTO_Y_COMA             │ ;                │      4 │     19 │
+│ LLAVE_CERRADA            │ }                │      5 │      1 │
+│ VACIO_TIPO               │ vacio            │      7 │      1 │
+│ IDENTIFICADOR            │ principal        │      7 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │      7 │     16 │
+│ PARENTESIS_CERRADO       │ )                │      7 │     17 │
+│ LLAVE_ABIERTA            │ {                │      7 │     19 │
+│ IMPRIMIR                 │ imprimir         │      8 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │      8 │     13 │
+│ CADENA                   │ "Antes de div... │      8 │     14 │
+│ PARENTESIS_CERRADO       │ )                │      8 │     32 │
+│ PUNTO_Y_COMA             │ ;                │      8 │     33 │
+│ IMPRIMIR                 │ imprimir         │      9 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │      9 │     13 │
+│ IDENTIFICADOR            │ dividir          │      9 │     14 │
+│ PARENTESIS_ABIERTO       │ (                │      9 │     21 │
+│ ENTERO                   │ 10               │      9 │     22 │
+│ COMA                     │ ,                │      9 │     24 │
+│ ENTERO                   │ 0                │      9 │     26 │
+│ PARENTESIS_CERRADO       │ )                │      9 │     27 │
+│ PARENTESIS_CERRADO       │ )                │      9 │     28 │
+│ PUNTO_Y_COMA             │ ;                │      9 │     29 │
+│ LLAVE_CERRADA            │ }                │     10 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis semántico completado sin errores.
+
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         TRADUCCIÓN A JAVA                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Archivos generados en salida\division_entre_cero:
+   - ProgramaGlobal.java
+
+¿Mostrar el código Java? (1=sí, 2=no): 
+// ===== ProgramaGlobal.java =====
+public class ProgramaGlobal {
+    static int dividir(int a, int b) {
+        return a / b;
+    }
+
+    static void principal() {
+        System.out.println("Antes de dividir");
+        System.out.println(dividir(10, 0));
+    }
+
+    public static void main(String[] args) {
+        principal();
+    }
+}
+
+╔═══════════════════════════════════════════════════════════╗
+║         COMPILACIÓN CON JAVA                              ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Compilación exitosa, sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         EJECUCIÓN                                         ║
+╚═══════════════════════════════════════════════════════════╝
+
+Antes de dividir
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+	at ProgramaGlobal.dividir(ProgramaGlobal.java:3)
+	at ProgramaGlobal.principal(ProgramaGlobal.java:8)
+	at ProgramaGlobal.main(ProgramaGlobal.java:12)
+
+ El programa terminó con un error en tiempo de ejecución (código 1).

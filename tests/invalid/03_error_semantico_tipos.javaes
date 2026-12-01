@@ -1,0 +1,20 @@
+// ESPERADO: error linea=11 columna=19 mensaje contiene "tipos incompatibles"
+// ESPERADO: error linea=13 columna=29 mensaje contiene "el operador '*'"
+// ESPERADO: error linea=14 columna=5 mensaje contiene "no esta declarado"
+// ESPERADO: error linea=15 columna=5 mensaje contiene "es 'final'"
+// ESPERADO: error linea=16 columna=9 mensaje contiene "la condicion de 'si'"
+// ESPERADO: error linea=19 columna=12 mensaje contiene "ya fue declarada"
+// INVALIDO 3 (ERROR SEMANTICO): tipos, variables no declaradas y 'final'
+final entero MAXIMO = 10;
+
+vacio principal() {
+    entero edad = "veinte";
+    cadena nombre = "Ana";
+    entero nombre2 = nombre * 2;
+    total = edad + 1;
+    MAXIMO = 20;
+    si (edad) {
+        imprimir(nombre + nombre2);
+    }
+    entero edad = 3;
+}

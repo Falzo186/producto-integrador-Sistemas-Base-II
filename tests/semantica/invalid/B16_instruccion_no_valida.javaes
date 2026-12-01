@@ -1,0 +1,21 @@
+// ESPERADO: error linea=11 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=12 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=13 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=14 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=15 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=16 columna=5 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=17 columna=11 mensaje contiene "esta expresion no es una instruccion valida"
+// ESPERADO: error linea=17 columna=21 mensaje contiene "esta expresion no es una instruccion valida"
+// B16: expresiones que Java no admite como instruccion
+vacio f(entero a, entero b) {
+    5 + 3;
+    a;
+    a == b;
+    (a = 1);
+    -a;
+    "hola";
+    para (a; a < 3; a < b) { romper; }
+    a++;
+    ++b;
+    nuevo Object();
+}

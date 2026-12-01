@@ -1,0 +1,4 @@
+// ESPERADO: error linea=4 columna=1 mensaje contiene "declaracion 'paquete' repetida"
+// A10: solo puede haber un 'paquete'
+paquete uno;
+paquete dos;

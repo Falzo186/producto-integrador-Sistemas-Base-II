@@ -1,0 +1,9 @@
+// ESPERADO: advertencia linea=7 columna=9 mensaje contiene "la variable 'x' se asigna a si misma"
+// W5: asignar una variable a si misma no hace nada (suele ser un 'este.' olvidado)
+clase P {
+    entero x;
+    vacio fijar(entero x) {
+        este.x = x;
+        x = x;
+    }
+}

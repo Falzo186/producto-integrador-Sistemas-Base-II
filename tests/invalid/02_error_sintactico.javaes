@@ -1,0 +1,19 @@
+// INVALIDO 2 (ERRORES SINTACTICOS): falta un punto y coma, un parentesis sin
+// cerrar y una palabra reservada mal ubicada
+vacio sumar() {
+    entero total = 0
+    total = total + 1;
+}
+
+vacio contar() {
+    para (entero i = 0; i < 5; i++ {
+        imprimir(i);
+    }
+}
+
+vacio principal() {
+    entero x = 1;
+    sino {
+        imprimir(x);
+    }
+}

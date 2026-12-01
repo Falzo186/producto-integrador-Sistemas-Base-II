@@ -1,0 +1,20 @@
+// ESPERADO: error linea=11 columna=5 mensaje contiene "el lado izquierdo de '=' debe ser una variable"
+// ESPERADO: error linea=12 columna=5 mensaje contiene "el lado izquierdo de '=' debe ser una variable"
+// ESPERADO: error linea=13 columna=5 mensaje contiene "el lado izquierdo de '=' debe ser una variable"
+// ESPERADO: error linea=14 columna=5 mensaje contiene "el lado izquierdo de '+=' debe ser una variable"
+// ESPERADO: error linea=16 columna=6 mensaje contiene "el operador '++' solo se puede aplicar a una variable"
+// ESPERADO: error linea=17 columna=5 mensaje contiene "el operador '--' solo se puede aplicar a una variable"
+// ESPERADO: error linea=18 columna=9 mensaje contiene "el operador '++' solo se puede aplicar a una variable"
+// B14: solo se puede asignar (o aplicar ++/--) a una variable
+entero dame() { retornar 1; }
+vacio f(entero a, entero b) {
+    5 = a;
+    a + b = 3;
+    dame() = 2;
+    (a + 1) += 2;
+    (a) = 4;
+    5++;
+    --dame();
+    a++ ++;
+    imprimir(b);
+}

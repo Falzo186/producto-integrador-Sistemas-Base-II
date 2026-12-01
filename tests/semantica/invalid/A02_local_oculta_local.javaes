@@ -1,0 +1,15 @@
+// ESPERADO: error linea=7 columna=16 mensaje contiene "la variable 'x' oculta a la variable local del mismo nombre"
+// ESPERADO: error linea=11 columna=16 mensaje contiene "la variable 'n' oculta al parametro del mismo nombre"
+// A2: una local no puede ocultar a otra local ni a un parametro de un ambito envolvente
+vacio f(entero n) {
+    entero x = n;
+    si (x > 0) {
+        entero x = 5;
+        imprimir(x);
+    }
+    mientras (x < 3) {
+        cadena n = "a";
+        imprimir(n);
+        x++;
+    }
+}

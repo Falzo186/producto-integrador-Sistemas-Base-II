@@ -1,0 +1,57 @@
+// VALIDO 3: clases, objetos, 'este', metodos, sobrecarga y miembros estaticos
+// SALIDA_ESPERADA: Cuenta de Ana: 1500.0
+// SALIDA_ESPERADA: Retiro rechazado
+// SALIDA_ESPERADA: Cuenta de Ana: 1300.0
+// SALIDA_ESPERADA: Cuenta de Luis: 50.0
+// SALIDA_ESPERADA: Cuentas creadas: 2
+
+publico clase Cuenta {
+    privado cadena titular;
+    privado decimal saldo;
+    estatico entero total = 0;
+
+    publico vacio abrir(cadena titular, decimal saldo) {
+        este.titular = titular;
+        este.saldo = saldo;
+        total++;
+    }
+
+    publico vacio abrir(cadena titular) {
+        abrir(titular, 0.0);
+    }
+
+    publico vacio depositar(decimal monto) {
+        si (monto > 0) {
+            saldo += monto;
+        }
+    }
+
+    publico booleano retirar(decimal monto) {
+        si (monto > saldo) {
+            retornar falso;
+        }
+        saldo -= monto;
+        retornar verdadero;
+    }
+
+    publico cadena toString() {
+        retornar "Cuenta de " + titular + ": " + saldo;
+    }
+}
+
+vacio principal() {
+    Cuenta ana = nuevo Cuenta();
+    ana.abrir("Ana", 1000);
+    ana.depositar(500);
+    imprimir(ana);
+    si (!ana.retirar(5000)) {
+        imprimir("Retiro rechazado");
+    }
+    ana.retirar(200);
+    imprimir(ana);
+    Cuenta luis = nuevo Cuenta();
+    luis.abrir("Luis");
+    luis.depositar(50);
+    imprimir(luis);
+    imprimir("Cuentas creadas: " + Cuenta.total);
+}

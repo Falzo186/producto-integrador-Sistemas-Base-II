@@ -1,0 +1,55 @@
+// Tipos basicos, conversiones implicitas validas y asignacion compuesta
+// SALIDA_ESPERADA: 11
+// SALIDA_ESPERADA: 10.0
+// SALIDA_ESPERADA: 65
+// SALIDA_ESPERADA: 65.0
+// SALIDA_ESPERADA: B
+// SALIDA_ESPERADA: C
+// SALIDA_ESPERADA: null
+// SALIDA_ESPERADA: x11trueA2.5
+// SALIDA_ESPERADA: C
+// SALIDA_ESPERADA: 11
+// SALIDA_ESPERADA: -2147483648
+// SALIDA_ESPERADA: 0.5
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 98
+// SALIDA_ESPERADA: a1
+// SALIDA_ESPERADA: -2147483648
+vacio principal() {
+    entero e = 10;
+    decimal d = e;              // entero -> decimal
+    caracter c = 'A';
+    entero codigo = c;          // caracter -> entero
+    decimal dc = c;             // caracter -> decimal
+    caracter k = 66;            // constante entera que cabe en caracter
+    final entero BASE = 60;
+    caracter m = BASE + 7;      // expresion constante que cabe en caracter
+    cadena s = nulo;            // nulo -> cadena
+    booleano b = verdadero;
+    cadena t = "x";
+    e += 1.5;                   // compuesta: el resultado se convierte al tipo del destino
+    t += e;
+    t += b;
+    t += c;
+    t += 2.5;
+    c += 1;
+    c++;
+    imprimir(e);
+    imprimir(d);
+    imprimir(codigo);
+    imprimir(dc);
+    imprimir(k);
+    imprimir(m);
+    imprimir(s);
+    imprimir(t);
+    imprimir(c);
+    imprimir(010 + 1);          // en JavaES 010 es diez (en Java seria octal)
+    imprimir(-2147483648);
+    imprimir(1 / 2.0);
+    imprimir(7 / 2);
+    imprimir(7 % 3);
+    imprimir('a' + 1);
+    imprimir("" + 'a' + 1);
+    imprimir(2147483647 + 1);
+}

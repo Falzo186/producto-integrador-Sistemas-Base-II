@@ -1,0 +1,55 @@
+// Lo global se traduce calificado (ProgramaGlobal.x), pero un atributo, parametro o
+// local del mismo nombre lo tapa: ahi NO debe calificarse o cambiaria el significado.
+// SALIDA_ESPERADA: global 1
+// SALIDA_ESPERADA: atributo 2
+// SALIDA_ESPERADA: parametro 3
+// SALIDA_ESPERADA: local 4
+// SALIDA_ESPERADA: bloque 5
+// SALIDA_ESPERADA: global 1
+// SALIDA_ESPERADA: metodo de clase
+// SALIDA_ESPERADA: metodo global
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 1
+entero dato = 1;
+cadena origen = "global";
+vacio reportar(cadena quien, entero valor) { imprimir(quien + " " + valor); }
+cadena cual() { retornar "metodo global"; }
+clase Sombra {
+    entero dato = 2;
+    vacio desdeAtributo() { reportar("atributo", dato); }
+    vacio desdeParametro(entero dato) { reportar("parametro", dato); }
+    vacio desdeLocal() {
+        entero dato = 4;
+        reportar("local", dato);
+        {
+            entero interno = 5;
+            reportar("bloque", interno);
+        }
+    }
+    vacio desdeGlobal() { reportar(origen, ProgramaGlobalNoExiste()); }
+    entero ProgramaGlobalNoExiste() { retornar 1; }
+    cadena cual() { retornar "metodo de clase"; }
+    vacio cuales() {
+        imprimir(cual());
+        imprimir(ProgramaGlobal_cual());
+    }
+    vacio modifica() {
+        dato = 7;
+        imprimir(dato);
+    }
+    entero atributo() { retornar este.dato; }
+}
+cadena ProgramaGlobal_cual() { retornar cual(); }
+vacio principal() {
+    reportar(origen, dato);
+    Sombra s = nuevo Sombra();
+    s.desdeAtributo();
+    s.desdeParametro(3);
+    s.desdeLocal();
+    s.desdeGlobal();
+    s.cuales();
+    s.modifica();
+    imprimir(s.atributo());
+    imprimir(dato);
+}

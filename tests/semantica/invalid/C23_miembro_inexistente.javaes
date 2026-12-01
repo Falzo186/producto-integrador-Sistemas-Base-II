@@ -1,0 +1,27 @@
+// ESPERADO: error linea=17 columna=16 mensaje contiene "la clase 'Punto' no tiene un atributo 'z'"
+// ESPERADO: error linea=18 columna=16 mensaje contiene "la clase 'Punto' no tiene un atributo 'norma': es un metodo, para llamarlo use parentesis"
+// ESPERADO: error linea=19 columna=16 mensaje contiene "el tipo primitivo 'entero' no tiene miembros: no se puede acceder a 'valor'"
+// ESPERADO: error linea=20 columna=16 mensaje contiene "el tipo primitivo 'entero' no tiene metodos: no se puede llamar a 'toString'"
+// ESPERADO: error linea=21 columna=19 mensaje contiene "no se puede acceder a 'campo' sobre 'nulo'"
+// ESPERADO: error linea=22 columna=16 mensaje contiene "'cadena' no tiene un atributo 'length': para la longitud use length()"
+// ESPERADO: error linea=23 columna=16 mensaje contiene "'cadena' no tiene un metodo 'noExiste' con 0 argumento(s)"
+// ESPERADO: error linea=24 columna=23 mensaje contiene "en el argumento 1 de 'charAt': tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// ESPERADO: error linea=26 columna=18 mensaje contiene "el tipo primitivo 'entero' no tiene miembros: no se puede acceder a 'y'"
+// C23: acceso a miembros que no existen, o sobre primitivos, nulo y cadena
+clase Punto {
+    entero x;
+    entero norma() { retornar x; }
+}
+vacio f(entero n, cadena s) {
+    Punto p = nuevo Punto();
+    imprimir(p.z);
+    imprimir(p.norma);
+    imprimir(n.valor);
+    imprimir(n.toString());
+    imprimir(nulo.campo);
+    imprimir(s.length);
+    imprimir(s.noExiste());
+    imprimir(s.charAt("0"));
+    imprimir(s.length() + p.x + p.norma());
+    imprimir(p.x.y.z);
+}

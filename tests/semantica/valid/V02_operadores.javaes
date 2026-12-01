@@ -1,0 +1,76 @@
+// Todos los operadores con tipos validos
+// SALIDA_ESPERADA: 9
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 14
+// SALIDA_ESPERADA: 3
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 9.5
+// SALIDA_ESPERADA: 17.5
+// SALIDA_ESPERADA: -7
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: false
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: -7
+// SALIDA_ESPERADA: a12
+// SALIDA_ESPERADA: 3a
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 10
+// SALIDA_ESPERADA: 6
+// SALIDA_ESPERADA: 7
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 1.25
+// SALIDA_ESPERADA: false
+vacio principal() {
+    entero a = 7;
+    entero b = 2;
+    decimal x = 2.5;
+    booleano p = verdadero;
+    booleano q = falso;
+    imprimir(a + b);
+    imprimir(a - b);
+    imprimir(a * b);
+    imprimir(a / b);
+    imprimir(a % b);
+    imprimir(a + x);
+    imprimir(a * x);
+    imprimir(-a);
+    imprimir(+a);
+    imprimir(- -a);
+    imprimir(a > b);
+    imprimir(a < b);
+    imprimir(a >= 7);
+    imprimir(a <= 6);
+    imprimir(a == 7);
+    imprimir(a != 7);
+    imprimir(p && q);
+    imprimir(p || q);
+    imprimir(!p);
+    imprimir(!(a == b) && (p || q));
+    imprimir(a + b * 2 - (a + b) * 2);
+    imprimir("a" + 1 + 2);
+    imprimir(1 + 2 + "a");
+    imprimir('a' < 'b');
+    imprimir(a++ + ++b);
+    imprimir(a-- - --b);
+    imprimir(a);
+    imprimir(b);
+    a += 3;
+    a -= 1;
+    a *= 2;
+    a /= 3;
+    a %= 4;
+    imprimir(a);
+    x /= 2;
+    imprimir(x);
+    imprimir(p == q);
+}

@@ -1,0 +1,9 @@
+// ESPERADO: error linea=5 columna=19 mensaje contiene "el operador '+' no se puede aplicar a 'entero' y 'booleano'"
+// ESPERADO: error linea=6 columna=12 mensaje contiene "el operador '+' no se puede aplicar a 'entero' y 'booleano'"
+// B12: un error raiz dentro de una expresion grande se reporta UNA sola vez
+vacio f(entero a, booleano b) {
+    entero r = (a + b) * 2 - a / 3 + (a % 2);
+    si ((a + b) > 3 && b) {
+        imprimir(r);
+    }
+}

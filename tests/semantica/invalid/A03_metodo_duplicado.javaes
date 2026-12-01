@@ -1,0 +1,7 @@
+// ESPERADO: error linea=6 columna=13 mensaje contiene "el metodo 'doble(entero)' ya fue declarado en la clase 'Calc'"
+// A3: metodo con la misma firma; la sobrecarga (firma distinta) SI es valida
+clase Calc {
+    entero doble(entero a) { retornar a * 2; }
+    decimal doble(decimal a) { retornar a * 2; }
+    decimal doble(entero b) { retornar b * 2.0; }
+}

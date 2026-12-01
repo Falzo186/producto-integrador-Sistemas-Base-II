@@ -1,0 +1,12 @@
+// ESPERADO: error linea=6 columna=21 mensaje contiene "la clase 'Rueda' no tiene un constructor con parametros"
+// ESPERADO: error linea=7 columna=21 mensaje contiene "no se puede crear un objeto de 'Volante': la clase no esta declarada ni importada"
+// C27: 'nuevo' sobre clase inexistente o con argumentos (no hay constructores)
+clase Rueda { }
+vacio f() {
+    Rueda r = nuevo Rueda(4);
+    Rueda s = nuevo Volante();
+    Rueda t = nuevo Rueda;
+    imprimir(r);
+    imprimir(s);
+    imprimir(t);
+}

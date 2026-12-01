@@ -1,0 +1,25 @@
+// ESPERADO: error linea=18 columna=16 mensaje contiene "es 'privado'"
+// ESPERADO: error linea=19 columna=7 mensaje contiene "no tiene un metodo 'despedir'"
+// ESPERADO: error linea=20 columna=7 mensaje contiene "espera 0 argumento(s)"
+// ESPERADO: error linea=21 columna=5 mensaje contiene "el tipo 'Maestro' no esta declarado"
+// ESPERADO: error linea=23 columna=16 mensaje contiene "no produce ningun valor"
+// INVALIDO 5 (ERROR SEMANTICO): clases, metodos y miembros
+clase Alumno {
+    privado entero matricula;
+    cadena nombre;
+
+    vacio saludar() {
+        imprimir("Hola " + nombre + matricula);
+    }
+}
+
+vacio principal() {
+    Alumno a = nuevo Alumno();
+    imprimir(a.matricula);
+    a.despedir();
+    a.saludar(5);
+    Maestro m = nulo;
+    imprimir(m);
+    entero x = a.saludar();
+    imprimir(x);
+}

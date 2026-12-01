@@ -1,0 +1,34 @@
+// Sobrecarga: se elige la version mas especifica, igual que Java
+// SALIDA_ESPERADA: entero 1
+// SALIDA_ESPERADA: decimal 1.0
+// SALIDA_ESPERADA: entero 99
+// SALIDA_ESPERADA: cadena s
+// SALIDA_ESPERADA: cadena null
+// SALIDA_ESPERADA: entero,decimal 1 2.0
+// SALIDA_ESPERADA: decimal,decimal 1.5 2.0
+// SALIDA_ESPERADA: caracter x
+// SALIDA_ESPERADA: entero 120
+// SALIDA_ESPERADA: booleano true
+cadena tipo(entero n) { retornar "entero " + n; }
+cadena tipo(decimal d) { retornar "decimal " + d; }
+cadena tipo(cadena s) { retornar "cadena " + s; }
+cadena tipo(entero a, decimal b) { retornar "entero,decimal " + a + " " + b; }
+cadena tipo(decimal a, decimal b) { retornar "decimal,decimal " + a + " " + b; }
+clase Impresora {
+    vacio mostrar(caracter c) { imprimir("caracter " + c); }
+    vacio mostrar(entero n) { imprimir("entero " + n); }
+    vacio mostrar(booleano b) { imprimir("booleano " + b); }
+}
+vacio principal() {
+    imprimir(tipo(1));
+    imprimir(tipo(1.0));
+    imprimir(tipo('c'));
+    imprimir(tipo("s"));
+    imprimir(tipo(nulo));
+    imprimir(tipo(1, 2));
+    imprimir(tipo(1.5, 2));
+    Impresora i = nuevo Impresora();
+    i.mostrar('x');
+    i.mostrar(120);
+    i.mostrar(verdadero);
+}

@@ -1,0 +1,7 @@
+// ESPERADO: error linea=5 columna=26 mensaje contiene "el identificador 'z' no esta declarado"
+// ESPERADO: error linea=5 columna=44 mensaje contiene "en el argumento 1 de 'g': tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// Errores dentro de expresiones anidadas y en argumentos
+entero f(entero a) {
+    retornar ((a + (a * (z - 1))) / 2) + g("1", a);
+}
+entero g(entero p, entero q) { retornar p + q; }

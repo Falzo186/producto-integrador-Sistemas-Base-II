@@ -1,0 +1,10 @@
+// ESPERADO: error linea=5 columna=1 mensaje contiene "'vacio' no puede ser el tipo de una variable"
+// ESPERADO: error linea=6 columna=9 mensaje contiene "'vacio' no puede ser el tipo de un parametro"
+// ESPERADO: error linea=7 columna=5 mensaje contiene "'vacio' no puede ser el tipo de una variable"
+// A6: 'vacio' solo es valido como tipo de retorno
+vacio nada;
+vacio f(vacio p) {
+    vacio local;
+    local = p;
+    imprimir(local);
+}

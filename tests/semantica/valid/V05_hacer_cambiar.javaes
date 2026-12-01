@@ -1,0 +1,59 @@
+// hacer...mientras y cambiar sobre entero, caracter y cadena (con caida entre casos y defecto)
+// SALIDA_ESPERADA: lunes
+// SALIDA_ESPERADA: finde
+// SALIDA_ESPERADA: otro
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 0
+// SALIDA_ESPERADA: 12
+// SALIDA_ESPERADA: 110
+cadena nombreDia(entero d) {
+    cadena r;
+    cambiar (d) {
+        caso 1: r = "lunes"; romper;
+        caso 2: r = "martes"; romper;
+        caso 6:
+        caso 7: r = "finde"; romper;
+        defecto: r = "otro";
+    }
+    retornar r;
+}
+entero contarVocales(cadena s) {
+    entero n = 0;
+    para (entero i = 0; i < s.length(); i++) {
+        cambiar (s.charAt(i)) {
+            caso 'a': caso 'e': caso 'i': caso 'o': caso 'u':
+                n++;
+                romper;
+            defecto:
+                romper;
+        }
+    }
+    retornar n;
+}
+entero porTexto(cadena t) {
+    cambiar (t) {
+        caso "uno": retornar 1;
+        caso "dos": retornar 2;
+        defecto: retornar 0;
+    }
+}
+vacio principal() {
+    imprimir(nombreDia(1));
+    imprimir(nombreDia(7));
+    imprimir(nombreDia(4));
+    imprimir(contarVocales("murcielago"));
+    imprimir(porTexto("dos"));
+    imprimir(porTexto("tres"));
+    entero i = 0;
+    hacer { i += 3; } mientras (i < 10);
+    imprimir(i);
+    entero caida = 0;
+    cambiar (2) {
+        caso 1: caida += 1;
+        caso 2: caida += 10;
+        caso 3: caida += 100; romper;
+        caso 4: caida += 1000;
+    }
+    imprimir(caida);
+}

@@ -1,0 +1,341 @@
+Entrada: tests/valid/03_clases.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ PUBLICO                  │ publico          │      8 │      1 │
+│ CLASE                    │ clase            │      8 │      9 │
+│ IDENTIFICADOR            │ Cuenta           │      8 │     15 │
+│ LLAVE_ABIERTA            │ {                │      8 │     22 │
+│ PRIVADO                  │ privado          │      9 │      5 │
+│ CADENA_TIPO              │ cadena           │      9 │     13 │
+│ IDENTIFICADOR            │ titular          │      9 │     20 │
+│ PUNTO_Y_COMA             │ ;                │      9 │     27 │
+│ PRIVADO                  │ privado          │     10 │      5 │
+│ DECIMAL_TIPO             │ decimal          │     10 │     13 │
+│ IDENTIFICADOR            │ saldo            │     10 │     21 │
+│ PUNTO_Y_COMA             │ ;                │     10 │     26 │
+│ ESTATICO                 │ estatico         │     11 │      5 │
+│ ENTERO_TIPO              │ entero           │     11 │     14 │
+│ IDENTIFICADOR            │ total            │     11 │     21 │
+│ ASIGNACION               │ =                │     11 │     27 │
+│ ENTERO                   │ 0                │     11 │     29 │
+│ PUNTO_Y_COMA             │ ;                │     11 │     30 │
+│ PUBLICO                  │ publico          │     13 │      5 │
+│ VACIO_TIPO               │ vacio            │     13 │     13 │
+│ IDENTIFICADOR            │ abrir            │     13 │     19 │
+│ PARENTESIS_ABIERTO       │ (                │     13 │     24 │
+│ CADENA_TIPO              │ cadena           │     13 │     25 │
+│ IDENTIFICADOR            │ titular          │     13 │     32 │
+│ COMA                     │ ,                │     13 │     39 │
+│ DECIMAL_TIPO             │ decimal          │     13 │     41 │
+│ IDENTIFICADOR            │ saldo            │     13 │     49 │
+│ PARENTESIS_CERRADO       │ )                │     13 │     54 │
+│ LLAVE_ABIERTA            │ {                │     13 │     56 │
+│ ESTE                     │ este             │     14 │      9 │
+│ PUNTO                    │ .                │     14 │     13 │
+│ IDENTIFICADOR            │ titular          │     14 │     14 │
+│ ASIGNACION               │ =                │     14 │     22 │
+│ IDENTIFICADOR            │ titular          │     14 │     24 │
+│ PUNTO_Y_COMA             │ ;                │     14 │     31 │
+│ ESTE                     │ este             │     15 │      9 │
+│ PUNTO                    │ .                │     15 │     13 │
+│ IDENTIFICADOR            │ saldo            │     15 │     14 │
+│ ASIGNACION               │ =                │     15 │     20 │
+│ IDENTIFICADOR            │ saldo            │     15 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     15 │     27 │
+│ IDENTIFICADOR            │ total            │     16 │      9 │
+│ INCREMENTO               │ ++               │     16 │     14 │
+│ PUNTO_Y_COMA             │ ;                │     16 │     16 │
+│ LLAVE_CERRADA            │ }                │     17 │      5 │
+│ PUBLICO                  │ publico          │     19 │      5 │
+│ VACIO_TIPO               │ vacio            │     19 │     13 │
+│ IDENTIFICADOR            │ abrir            │     19 │     19 │
+│ PARENTESIS_ABIERTO       │ (                │     19 │     24 │
+│ CADENA_TIPO              │ cadena           │     19 │     25 │
+│ IDENTIFICADOR            │ titular          │     19 │     32 │
+│ PARENTESIS_CERRADO       │ )                │     19 │     39 │
+│ LLAVE_ABIERTA            │ {                │     19 │     41 │
+│ IDENTIFICADOR            │ abrir            │     20 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     20 │     14 │
+│ IDENTIFICADOR            │ titular          │     20 │     15 │
+│ COMA                     │ ,                │     20 │     22 │
+│ DECIMAL                  │ 0.0              │     20 │     24 │
+│ PARENTESIS_CERRADO       │ )                │     20 │     27 │
+│ PUNTO_Y_COMA             │ ;                │     20 │     28 │
+│ LLAVE_CERRADA            │ }                │     21 │      5 │
+│ PUBLICO                  │ publico          │     23 │      5 │
+│ VACIO_TIPO               │ vacio            │     23 │     13 │
+│ IDENTIFICADOR            │ depositar        │     23 │     19 │
+│ PARENTESIS_ABIERTO       │ (                │     23 │     28 │
+│ DECIMAL_TIPO             │ decimal          │     23 │     29 │
+│ IDENTIFICADOR            │ monto            │     23 │     37 │
+│ PARENTESIS_CERRADO       │ )                │     23 │     42 │
+│ LLAVE_ABIERTA            │ {                │     23 │     44 │
+│ SI                       │ si               │     24 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     24 │     12 │
+│ IDENTIFICADOR            │ monto            │     24 │     13 │
+│ MAYOR_QUE                │ >                │     24 │     19 │
+│ ENTERO                   │ 0                │     24 │     21 │
+│ PARENTESIS_CERRADO       │ )                │     24 │     22 │
+│ LLAVE_ABIERTA            │ {                │     24 │     24 │
+│ IDENTIFICADOR            │ saldo            │     25 │     13 │
+│ SUMA_ASIGNACION          │ +=               │     25 │     19 │
+│ IDENTIFICADOR            │ monto            │     25 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     25 │     27 │
+│ LLAVE_CERRADA            │ }                │     26 │      9 │
+│ LLAVE_CERRADA            │ }                │     27 │      5 │
+│ PUBLICO                  │ publico          │     29 │      5 │
+│ BOOLEANO_TIPO            │ booleano         │     29 │     13 │
+│ IDENTIFICADOR            │ retirar          │     29 │     22 │
+│ PARENTESIS_ABIERTO       │ (                │     29 │     29 │
+│ DECIMAL_TIPO             │ decimal          │     29 │     30 │
+│ IDENTIFICADOR            │ monto            │     29 │     38 │
+│ PARENTESIS_CERRADO       │ )                │     29 │     43 │
+│ LLAVE_ABIERTA            │ {                │     29 │     45 │
+│ SI                       │ si               │     30 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     30 │     12 │
+│ IDENTIFICADOR            │ monto            │     30 │     13 │
+│ MAYOR_QUE                │ >                │     30 │     19 │
+│ IDENTIFICADOR            │ saldo            │     30 │     21 │
+│ PARENTESIS_CERRADO       │ )                │     30 │     26 │
+│ LLAVE_ABIERTA            │ {                │     30 │     28 │
+│ RETORNAR                 │ retornar         │     31 │     13 │
+│ FALSO                    │ falso            │     31 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     31 │     27 │
+│ LLAVE_CERRADA            │ }                │     32 │      9 │
+│ IDENTIFICADOR            │ saldo            │     33 │      9 │
+│ RESTA_ASIGNACION         │ -=               │     33 │     15 │
+│ IDENTIFICADOR            │ monto            │     33 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     33 │     23 │
+│ RETORNAR                 │ retornar         │     34 │      9 │
+│ VERDADERO                │ verdadero        │     34 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     34 │     27 │
+│ LLAVE_CERRADA            │ }                │     35 │      5 │
+│ PUBLICO                  │ publico          │     37 │      5 │
+│ CADENA_TIPO              │ cadena           │     37 │     13 │
+│ IDENTIFICADOR            │ toString         │     37 │     20 │
+│ PARENTESIS_ABIERTO       │ (                │     37 │     28 │
+│ PARENTESIS_CERRADO       │ )                │     37 │     29 │
+│ LLAVE_ABIERTA            │ {                │     37 │     31 │
+│ RETORNAR                 │ retornar         │     38 │      9 │
+│ CADENA                   │ "Cuenta de "     │     38 │     18 │
+│ SUMA                     │ +                │     38 │     31 │
+│ IDENTIFICADOR            │ titular          │     38 │     33 │
+│ SUMA                     │ +                │     38 │     41 │
+│ CADENA                   │ ": "             │     38 │     43 │
+│ SUMA                     │ +                │     38 │     48 │
+│ IDENTIFICADOR            │ saldo            │     38 │     50 │
+│ PUNTO_Y_COMA             │ ;                │     38 │     55 │
+│ LLAVE_CERRADA            │ }                │     39 │      5 │
+│ LLAVE_CERRADA            │ }                │     40 │      1 │
+│ VACIO_TIPO               │ vacio            │     42 │      1 │
+│ IDENTIFICADOR            │ principal        │     42 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     42 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     42 │     17 │
+│ LLAVE_ABIERTA            │ {                │     42 │     19 │
+│ IDENTIFICADOR            │ Cuenta           │     43 │      5 │
+│ IDENTIFICADOR            │ ana              │     43 │     12 │
+│ ASIGNACION               │ =                │     43 │     16 │
+│ NUEVO                    │ nuevo            │     43 │     18 │
+│ IDENTIFICADOR            │ Cuenta           │     43 │     24 │
+│ PARENTESIS_ABIERTO       │ (                │     43 │     30 │
+│ PARENTESIS_CERRADO       │ )                │     43 │     31 │
+│ PUNTO_Y_COMA             │ ;                │     43 │     32 │
+│ IDENTIFICADOR            │ ana              │     44 │      5 │
+│ PUNTO                    │ .                │     44 │      8 │
+│ IDENTIFICADOR            │ abrir            │     44 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     44 │     14 │
+│ CADENA                   │ "Ana"            │     44 │     15 │
+│ COMA                     │ ,                │     44 │     20 │
+│ ENTERO                   │ 1000             │     44 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     44 │     26 │
+│ PUNTO_Y_COMA             │ ;                │     44 │     27 │
+│ IDENTIFICADOR            │ ana              │     45 │      5 │
+│ PUNTO                    │ .                │     45 │      8 │
+│ IDENTIFICADOR            │ depositar        │     45 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     45 │     18 │
+│ ENTERO                   │ 500              │     45 │     19 │
+│ PARENTESIS_CERRADO       │ )                │     45 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     45 │     23 │
+│ IMPRIMIR                 │ imprimir         │     46 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     46 │     13 │
+│ IDENTIFICADOR            │ ana              │     46 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     46 │     17 │
+│ PUNTO_Y_COMA             │ ;                │     46 │     18 │
+│ SI                       │ si               │     47 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     47 │      8 │
+│ NEGACION                 │ !                │     47 │      9 │
+│ IDENTIFICADOR            │ ana              │     47 │     10 │
+│ PUNTO                    │ .                │     47 │     13 │
+│ IDENTIFICADOR            │ retirar          │     47 │     14 │
+│ PARENTESIS_ABIERTO       │ (                │     47 │     21 │
+│ ENTERO                   │ 5000             │     47 │     22 │
+│ PARENTESIS_CERRADO       │ )                │     47 │     26 │
+│ PARENTESIS_CERRADO       │ )                │     47 │     27 │
+│ LLAVE_ABIERTA            │ {                │     47 │     29 │
+│ IMPRIMIR                 │ imprimir         │     48 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     48 │     17 │
+│ CADENA                   │ "Retiro recha... │     48 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     48 │     36 │
+│ PUNTO_Y_COMA             │ ;                │     48 │     37 │
+│ LLAVE_CERRADA            │ }                │     49 │      5 │
+│ IDENTIFICADOR            │ ana              │     50 │      5 │
+│ PUNTO                    │ .                │     50 │      8 │
+│ IDENTIFICADOR            │ retirar          │     50 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     50 │     16 │
+│ ENTERO                   │ 200              │     50 │     17 │
+│ PARENTESIS_CERRADO       │ )                │     50 │     20 │
+│ PUNTO_Y_COMA             │ ;                │     50 │     21 │
+│ IMPRIMIR                 │ imprimir         │     51 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     51 │     13 │
+│ IDENTIFICADOR            │ ana              │     51 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     51 │     17 │
+│ PUNTO_Y_COMA             │ ;                │     51 │     18 │
+│ IDENTIFICADOR            │ Cuenta           │     52 │      5 │
+│ IDENTIFICADOR            │ luis             │     52 │     12 │
+│ ASIGNACION               │ =                │     52 │     17 │
+│ NUEVO                    │ nuevo            │     52 │     19 │
+│ IDENTIFICADOR            │ Cuenta           │     52 │     25 │
+│ PARENTESIS_ABIERTO       │ (                │     52 │     31 │
+│ PARENTESIS_CERRADO       │ )                │     52 │     32 │
+│ PUNTO_Y_COMA             │ ;                │     52 │     33 │
+│ IDENTIFICADOR            │ luis             │     53 │      5 │
+│ PUNTO                    │ .                │     53 │      9 │
+│ IDENTIFICADOR            │ abrir            │     53 │     10 │
+│ PARENTESIS_ABIERTO       │ (                │     53 │     15 │
+│ CADENA                   │ "Luis"           │     53 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     53 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     53 │     23 │
+│ IDENTIFICADOR            │ luis             │     54 │      5 │
+│ PUNTO                    │ .                │     54 │      9 │
+│ IDENTIFICADOR            │ depositar        │     54 │     10 │
+│ PARENTESIS_ABIERTO       │ (                │     54 │     19 │
+│ ENTERO                   │ 50               │     54 │     20 │
+│ PARENTESIS_CERRADO       │ )                │     54 │     22 │
+│ PUNTO_Y_COMA             │ ;                │     54 │     23 │
+│ IMPRIMIR                 │ imprimir         │     55 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     55 │     13 │
+│ IDENTIFICADOR            │ luis             │     55 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     55 │     18 │
+│ PUNTO_Y_COMA             │ ;                │     55 │     19 │
+│ IMPRIMIR                 │ imprimir         │     56 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     56 │     13 │
+│ CADENA                   │ "Cuentas crea... │     56 │     14 │
+│ SUMA                     │ +                │     56 │     34 │
+│ IDENTIFICADOR            │ Cuenta           │     56 │     36 │
+│ PUNTO                    │ .                │     56 │     42 │
+│ IDENTIFICADOR            │ total            │     56 │     43 │
+│ PARENTESIS_CERRADO       │ )                │     56 │     48 │
+│ PUNTO_Y_COMA             │ ;                │     56 │     49 │
+│ LLAVE_CERRADA            │ }                │     57 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis semántico completado sin errores.
+
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         TRADUCCIÓN A JAVA                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Archivos generados en salida\03_clases:
+   - Cuenta.java
+   - ProgramaGlobal.java
+
+¿Mostrar el código Java? (1=sí, 2=no): 
+// ===== Cuenta.java =====
+public class Cuenta {
+    private String titular;
+    private double saldo;
+    static int total = 0;
+
+    public void abrir(String titular, double saldo) {
+        this.titular = titular;
+        this.saldo = saldo;
+        total++;
+    }
+
+    public void abrir(String titular) {
+        abrir(titular, 0.0);
+    }
+
+    public void depositar(double monto) {
+        if (monto > 0) {
+            saldo += monto;
+        }
+    }
+
+    public boolean retirar(double monto) {
+        if (monto > saldo) {
+            return false;
+        }
+        saldo -= monto;
+        return true;
+    }
+
+    public String toString() {
+        return "Cuenta de " + titular + ": " + saldo;
+    }
+}
+
+// ===== ProgramaGlobal.java =====
+public class ProgramaGlobal {
+    static void principal() {
+        Cuenta ana = new Cuenta();
+        ana.abrir("Ana", 1000);
+        ana.depositar(500);
+        System.out.println(ana);
+        if (!ana.retirar(5000)) {
+            System.out.println("Retiro rechazado");
+        }
+        ana.retirar(200);
+        System.out.println(ana);
+        Cuenta luis = new Cuenta();
+        luis.abrir("Luis");
+        luis.depositar(50);
+        System.out.println(luis);
+        System.out.println("Cuentas creadas: " + Cuenta.total);
+    }
+
+    public static void main(String[] args) {
+        principal();
+    }
+}
+
+╔═══════════════════════════════════════════════════════════╗
+║         COMPILACIÓN CON JAVA                              ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Compilación exitosa, sin errores.
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         EJECUCIÓN                                         ║
+╚═══════════════════════════════════════════════════════════╝
+
+Cuenta de Ana: 1500.0
+Retiro rechazado
+Cuenta de Ana: 1300.0
+Cuenta de Luis: 50.0
+Cuentas creadas: 2
+
+ Ejecución terminada correctamente.

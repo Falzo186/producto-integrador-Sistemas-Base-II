@@ -1,0 +1,6 @@
+// ESPERADO: error linea=5 columna=7 mensaje contiene "el identificador 'b' no esta declarado"
+// Tabuladores antes del token: cada tabulador cuenta como UNA columna (igual que en ANTLR)
+vacio f() {
+		entero a = 1;
+		a =	b	+	a;
+}

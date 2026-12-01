@@ -1,0 +1,161 @@
+Entrada: tests/invalid/05_error_semantico_clases.javaes
+
+=== ANALISIS COMPLETO (opcion 7) ===
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+┌──────────────────────────┬──────────────────┬────────┬────────┐
+│ TOKEN                    │ LEXEMA           │ LÍNEA  │ COLUMNA│
+├──────────────────────────┼──────────────────┼────────┼────────┤
+│ CLASE                    │ clase            │      7 │      1 │
+│ IDENTIFICADOR            │ Alumno           │      7 │      7 │
+│ LLAVE_ABIERTA            │ {                │      7 │     14 │
+│ PRIVADO                  │ privado          │      8 │      5 │
+│ ENTERO_TIPO              │ entero           │      8 │     13 │
+│ IDENTIFICADOR            │ matricula        │      8 │     20 │
+│ PUNTO_Y_COMA             │ ;                │      8 │     29 │
+│ CADENA_TIPO              │ cadena           │      9 │      5 │
+│ IDENTIFICADOR            │ nombre           │      9 │     12 │
+│ PUNTO_Y_COMA             │ ;                │      9 │     18 │
+│ VACIO_TIPO               │ vacio            │     11 │      5 │
+│ IDENTIFICADOR            │ saludar          │     11 │     11 │
+│ PARENTESIS_ABIERTO       │ (                │     11 │     18 │
+│ PARENTESIS_CERRADO       │ )                │     11 │     19 │
+│ LLAVE_ABIERTA            │ {                │     11 │     21 │
+│ IMPRIMIR                 │ imprimir         │     12 │      9 │
+│ PARENTESIS_ABIERTO       │ (                │     12 │     17 │
+│ CADENA                   │ "Hola "          │     12 │     18 │
+│ SUMA                     │ +                │     12 │     26 │
+│ IDENTIFICADOR            │ nombre           │     12 │     28 │
+│ SUMA                     │ +                │     12 │     35 │
+│ IDENTIFICADOR            │ matricula        │     12 │     37 │
+│ PARENTESIS_CERRADO       │ )                │     12 │     46 │
+│ PUNTO_Y_COMA             │ ;                │     12 │     47 │
+│ LLAVE_CERRADA            │ }                │     13 │      5 │
+│ LLAVE_CERRADA            │ }                │     14 │      1 │
+│ VACIO_TIPO               │ vacio            │     16 │      1 │
+│ IDENTIFICADOR            │ principal        │     16 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     16 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     16 │     17 │
+│ LLAVE_ABIERTA            │ {                │     16 │     19 │
+│ IDENTIFICADOR            │ Alumno           │     17 │      5 │
+│ IDENTIFICADOR            │ a                │     17 │     12 │
+│ ASIGNACION               │ =                │     17 │     14 │
+│ NUEVO                    │ nuevo            │     17 │     16 │
+│ IDENTIFICADOR            │ Alumno           │     17 │     22 │
+│ PARENTESIS_ABIERTO       │ (                │     17 │     28 │
+│ PARENTESIS_CERRADO       │ )                │     17 │     29 │
+│ PUNTO_Y_COMA             │ ;                │     17 │     30 │
+│ IMPRIMIR                 │ imprimir         │     18 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     18 │     13 │
+│ IDENTIFICADOR            │ a                │     18 │     14 │
+│ PUNTO                    │ .                │     18 │     15 │
+│ IDENTIFICADOR            │ matricula        │     18 │     16 │
+│ PARENTESIS_CERRADO       │ )                │     18 │     25 │
+│ PUNTO_Y_COMA             │ ;                │     18 │     26 │
+│ IDENTIFICADOR            │ a                │     19 │      5 │
+│ PUNTO                    │ .                │     19 │      6 │
+│ IDENTIFICADOR            │ despedir         │     19 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     19 │     15 │
+│ PARENTESIS_CERRADO       │ )                │     19 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     19 │     17 │
+│ IDENTIFICADOR            │ a                │     20 │      5 │
+│ PUNTO                    │ .                │     20 │      6 │
+│ IDENTIFICADOR            │ saludar          │     20 │      7 │
+│ PARENTESIS_ABIERTO       │ (                │     20 │     14 │
+│ ENTERO                   │ 5                │     20 │     15 │
+│ PARENTESIS_CERRADO       │ )                │     20 │     16 │
+│ PUNTO_Y_COMA             │ ;                │     20 │     17 │
+│ IDENTIFICADOR            │ Maestro          │     21 │      5 │
+│ IDENTIFICADOR            │ m                │     21 │     13 │
+│ ASIGNACION               │ =                │     21 │     15 │
+│ NULO                     │ nulo             │     21 │     17 │
+│ PUNTO_Y_COMA             │ ;                │     21 │     21 │
+│ IMPRIMIR                 │ imprimir         │     22 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     22 │     13 │
+│ IDENTIFICADOR            │ m                │     22 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     22 │     15 │
+│ PUNTO_Y_COMA             │ ;                │     22 │     16 │
+│ ENTERO_TIPO              │ entero           │     23 │      5 │
+│ IDENTIFICADOR            │ x                │     23 │     12 │
+│ ASIGNACION               │ =                │     23 │     14 │
+│ IDENTIFICADOR            │ a                │     23 │     16 │
+│ PUNTO                    │ .                │     23 │     17 │
+│ IDENTIFICADOR            │ saludar          │     23 │     18 │
+│ PARENTESIS_ABIERTO       │ (                │     23 │     25 │
+│ PARENTESIS_CERRADO       │ )                │     23 │     26 │
+│ PUNTO_Y_COMA             │ ;                │     23 │     27 │
+│ IMPRIMIR                 │ imprimir         │     24 │      5 │
+│ PARENTESIS_ABIERTO       │ (                │     24 │     13 │
+│ IDENTIFICADOR            │ x                │     24 │     14 │
+│ PARENTESIS_CERRADO       │ )                │     24 │     15 │
+│ PUNTO_Y_COMA             │ ;                │     24 │     16 │
+│ LLAVE_CERRADA            │ }                │     25 │      1 │
+└──────────────────────────┴──────────────────┴────────┴────────┘
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SINTÁCTICO                                 ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Análisis sintáctico completado sin errores.
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #1
++-----------------------------------------------------+
+| Linea:       18                                     |
+| Columna:     16                                     |
++-----------------------------------------------------+
+| Descripcion: el atributo 'matricula' es 'privado' en la clase 'Alumno' y no es accesible desde aqui
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #2
++-----------------------------------------------------+
+| Linea:       19                                     |
+| Columna:     7                                      |
++-----------------------------------------------------+
+| Descripcion: la clase 'Alumno' no tiene un metodo 'despedir'
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #3
++-----------------------------------------------------+
+| Linea:       20                                     |
+| Columna:     7                                      |
++-----------------------------------------------------+
+| Descripcion: el metodo 'saludar()' espera 0 argumento(s), pero recibio 1
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #4
++-----------------------------------------------------+
+| Linea:       21                                     |
+| Columna:     5                                      |
++-----------------------------------------------------+
+| Descripcion: el tipo 'Maestro' no esta declarado: no es una clase del programa ni una clase importada
++-----------------------------------------------------+
+
+
++-----------------------------------------------------+
+|           ERROR SEMANTICO #5
++-----------------------------------------------------+
+| Linea:       23                                     |
+| Columna:     16                                     |
++-----------------------------------------------------+
+| Descripcion: esta llamada no produce ningun valor (el metodo es 'vacio'): no puede usarse como valor
++-----------------------------------------------------+
+
+
+╔═══════════════════════════════════════════════════════════╗
+║         ANÁLISIS SEMÁNTICO                                ║
+╚═══════════════════════════════════════════════════════════╝
+
+ Se detectaron 5 error(es) semántico(s) y 0 advertencia(s).
+   No se genera la traducción a Java: corrija los errores reportados arriba.

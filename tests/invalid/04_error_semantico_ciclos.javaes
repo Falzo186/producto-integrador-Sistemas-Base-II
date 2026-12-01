@@ -1,0 +1,33 @@
+// ESPERADO: error linea=12 columna=1 mensaje contiene "le falta 'retornar'"
+// ESPERADO: error linea=16 columna=5 mensaje contiene "solo puede usarse dentro de un bucle"
+// ESPERADO: error linea=17 columna=15 mensaje contiene "la condicion de 'mientras'"
+// ESPERADO: error linea=22 columna=9 mensaje contiene "codigo inalcanzable"
+// ESPERADO: advertencia linea=28 columna=14 mensaje contiene "sin haber sido inicializada"
+// ESPERADO: error linea=32 columna=5 mensaje contiene "codigo inalcanzable"
+// INVALIDO 4 (ERROR SEMANTICO): ciclos y flujo del programa mal construidos
+entero contar(entero n) {
+    mientras (n > 0) {
+        n--;
+    }
+}
+
+vacio principal() {
+    entero i = 0;
+    romper;
+    mientras (i + 1) {
+        i++;
+    }
+    para (entero j = 0; j < 3; j++) {
+        continuar;
+        imprimir(j);
+    }
+    entero resultado;
+    si (i > 0) {
+        resultado = contar(i);
+    }
+    imprimir(resultado);
+    mientras (verdadero) {
+        i++;
+    }
+    imprimir("nunca");
+}

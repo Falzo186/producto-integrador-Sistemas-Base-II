@@ -1,0 +1,10 @@
+// ESPERADO: error linea=5 columna=16 mensaje contiene "la variable 'w' se usa en su propia inicializacion, antes de tener valor"
+// ESPERADO: error linea=9 columna=14 mensaje contiene "la variable 'k' podria no haber sido inicializada"
+// D33: usos sin valor que el traductor NO puede arreglar con un valor por defecto: son errores
+vacio f(entero n) {
+    entero w = w + 1;
+    imprimir(w);
+    final entero k;
+    si (n > 0) { k = 1; }
+    imprimir(k);
+}

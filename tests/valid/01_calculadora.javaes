@@ -1,0 +1,51 @@
+// VALIDO 1: variables, tipos, operadores, metodos, 'si' y 'cambiar'
+// SALIDA_ESPERADA: Suma: 15
+// SALIDA_ESPERADA: Resta: 5
+// SALIDA_ESPERADA: Multiplicacion: 50
+// SALIDA_ESPERADA: Division: 2.0
+// SALIDA_ESPERADA: Operacion no valida
+// SALIDA_ESPERADA: El mayor es 10
+// SALIDA_ESPERADA: Promedio: 7.5
+
+decimal operar(entero a, entero b, caracter op) {
+    cambiar (op) {
+        caso '+':
+            retornar a + b;
+        caso '-':
+            retornar a - b;
+        caso '*':
+            retornar a * b;
+        caso '/':
+            si (b != 0) {
+                retornar a / b;
+            }
+            retornar 0;
+        defecto:
+            imprimir("Operacion no valida");
+            retornar 0;
+    }
+}
+
+entero mayor(entero a, entero b) {
+    si (a > b) {
+        retornar a;
+    } sino {
+        retornar b;
+    }
+}
+
+vacio principal() {
+    entero x = 10;
+    entero y = 5;
+    entero suma = x + y;
+    entero resta = x - y;
+    entero producto = x * y;
+    imprimir("Suma: " + suma);
+    imprimir("Resta: " + resta);
+    imprimir("Multiplicacion: " + producto);
+    imprimir("Division: " + operar(x, y, '/'));
+    operar(x, y, '?');
+    imprimir("El mayor es " + mayor(x, y));
+    decimal promedio = (x + y) / 2.0;
+    imprimir("Promedio: " + promedio);
+}

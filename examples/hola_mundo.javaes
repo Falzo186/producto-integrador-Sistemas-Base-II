@@ -1,0 +1,4 @@
+// Primer programa en JavaES
+vacio principal() {
+    imprimir("Hola mundo desde JavaES");
+}

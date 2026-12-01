@@ -1,0 +1,52 @@
+// Constantes: variables 'final' con valor conocido al compilar, usables en 'caso' y en condiciones
+// SALIDA_ESPERADA: max
+// SALIDA_ESPERADA: dos
+// SALIDA_ESPERADA: tope
+// SALIDA_ESPERADA: cinco
+// SALIDA_ESPERADA: otro
+// SALIDA_ESPERADA: r
+// SALIDA_ESPERADA: zeta
+// SALIDA_ESPERADA: 6
+// SALIDA_ESPERADA: 2
+// SALIDA_ESPERADA: 1
+final entero MAX = 3;
+final cadena MODO = "rapido";
+clase Limites {
+    estatico final entero TOPE = 10;
+    estatico final caracter LETRA = 'z';
+    final entero base = 2;
+}
+cadena describir(entero n) {
+    final entero DOS = 2;
+    cambiar (n) {
+        caso MAX: retornar "max";
+        caso DOS: retornar "dos";
+        caso Limites.TOPE: retornar "tope";
+        caso DOS + MAX: retornar "cinco";
+        defecto: retornar "otro";
+    }
+}
+entero siempre() {
+    mientras (MAX == 3) {
+        retornar 1;
+    }
+}
+vacio principal() {
+    imprimir(describir(3));
+    imprimir(describir(2));
+    imprimir(describir(10));
+    imprimir(describir(5));
+    imprimir(describir(1));
+    cambiar (MODO) {
+        caso "rapido": imprimir("r"); romper;
+        defecto: imprimir("l");
+    }
+    cambiar ('z') {
+        caso Limites.LETRA: imprimir("zeta"); romper;
+        caso 'a': imprimir("a"); romper;
+    }
+    final entero local = MAX * 2;
+    imprimir(local);
+    imprimir(nuevo Limites().base);
+    imprimir(siempre());
+}

@@ -1,0 +1,23 @@
+// ESPERADO: error linea=9 columna=1 mensaje contiene "el tipo 'Fantasma' no esta declarado"
+// ESPERADO: error linea=11 columna=5 mensaje contiene "el tipo 'Puerta' no esta declarado"
+// ESPERADO: error linea=12 columna=5 mensaje contiene "el tipo 'Llave' no esta declarado"
+// ESPERADO: error linea=12 columna=17 mensaje contiene "el tipo 'Mano' no esta declarado"
+// ESPERADO: error linea=13 columna=9 mensaje contiene "el tipo 'int' no esta declarado: no es una clase del programa ni una clase importada (en JavaES se escribe 'entero')"
+// ESPERADO: error linea=14 columna=24 mensaje contiene "no se puede crear un objeto de 'Techo'"
+// ESPERADO: error linea=18 columna=21 mensaje contiene "el tipo 'MiError' no esta declarado"
+// A5: tipo no declarado en variable global, atributo, retorno, parametro, local, nuevo y capturar
+Fantasma global;
+clase Casa {
+    Puerta puerta;
+    Llave abrir(Mano m) {
+        int n = 0;
+        Casa c = nuevo Techo();
+        intentar {
+            imprimir(n);
+            imprimir(m);
+        } capturar (MiError e) {
+            imprimir(c);
+        }
+        retornar nulo;
+    }
+}

@@ -1,0 +1,5 @@
+// ESPERADO: error linea=3 columna=31 mensaje contiene "el parametro 'a' esta repetido en la lista de parametros"
+// A3: parametro duplicado en la misma lista
+entero sumar(entero a, entero a) {
+    retornar a + a;
+}

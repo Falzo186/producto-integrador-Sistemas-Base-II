@@ -1,0 +1,31 @@
+// Variables y metodos globales usados desde una clase (el traductor los califica con la clase envoltorio)
+// SALIDA_ESPERADA: 1
+// SALIDA_ESPERADA: 116.0
+// SALIDA_ESPERADA: 12
+// SALIDA_ESPERADA: 12
+// SALIDA_ESPERADA: 13
+entero contador = 0;
+final decimal IVA = 0.16;
+entero siguiente() {
+    contador++;
+    retornar contador;
+}
+clase Factura {
+    decimal subtotal;
+    entero folio = siguiente();
+    decimal total() { retornar subtotal + subtotal * IVA; }
+    vacio registrar() {
+        contador += 10;
+        imprimir(siguiente());
+    }
+}
+vacio principal() {
+    Factura f = nuevo Factura();
+    f.subtotal = 100;
+    imprimir(f.folio);
+    imprimir(f.total());
+    f.registrar();
+    imprimir(contador);
+    Factura g = nuevo Factura();
+    imprimir(g.folio);
+}

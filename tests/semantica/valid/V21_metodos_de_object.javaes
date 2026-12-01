@@ -1,0 +1,28 @@
+// Redefinir toString/equals/hashCode correctamente y usar 'super' (que en JavaES es Object)
+// SALIDA_ESPERADA: $5
+// SALIDA_ESPERADA: $5
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: true
+// SALIDA_ESPERADA: 5
+// SALIDA_ESPERADA: Moneda
+clase Moneda {
+    entero valor;
+    publico cadena toString() { retornar "$" + valor; }
+    publico booleano equals(Object otro) { retornar otro != nulo && hashCode() == otro.hashCode(); }
+    publico entero hashCode() { retornar valor; }
+    vacio mostrar() {
+        imprimir(toString());
+        imprimir(este);
+        imprimir(super.equals(este));
+    }
+}
+vacio principal() {
+    Moneda m = nuevo Moneda();
+    m.valor = 5;
+    Moneda n = nuevo Moneda();
+    n.valor = 5;
+    m.mostrar();
+    imprimir(m.equals(n));
+    imprimir(m.hashCode());
+    imprimir(m.getClass().getSimpleName());
+}

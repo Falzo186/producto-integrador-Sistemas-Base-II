@@ -1,0 +1,6 @@
+// ESPERADO: error linea=5 columna=12 mensaje contiene "el atributo 'ancho' ya fue declarado (primera declaracion en la linea 4)"
+// A3: atributo duplicado en la misma clase
+clase Caja {
+    entero ancho;
+    cadena ancho;
+}

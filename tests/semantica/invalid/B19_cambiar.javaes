@@ -1,0 +1,31 @@
+// ESPERADO: error linea=14 columna=14 mensaje contiene "la expresion de 'cambiar' debe ser 'entero', 'caracter' o 'cadena', pero es 'decimal'"
+// ESPERADO: error linea=15 columna=14 mensaje contiene "la expresion de 'cambiar' debe ser 'entero', 'caracter' o 'cadena', pero es 'booleano'"
+// ESPERADO: error linea=19 columna=14 mensaje contiene "la etiqueta de 'caso' debe ser una constante"
+// ESPERADO: error linea=20 columna=14 mensaje contiene "etiqueta de 'caso' duplicada: ese valor ya aparece en la linea 17"
+// ESPERADO: error linea=21 columna=14 mensaje contiene "etiqueta de 'caso' duplicada: ese valor ya aparece en la linea 18"
+// ESPERADO: error linea=22 columna=14 mensaje contiene "la etiqueta de 'caso' es 'cadena' pero el 'cambiar' es sobre 'entero'"
+// ESPERADO: error linea=24 columna=14 mensaje contiene "etiqueta de 'caso' duplicada"
+// ESPERADO: error linea=28 columna=14 mensaje contiene "la etiqueta de 'caso' es 'entero' pero el 'cambiar' es sobre 'cadena'"
+// ESPERADO: error linea=29 columna=14 mensaje contiene "etiqueta de 'caso' duplicada"
+// B19: tipo del 'cambiar', etiquetas constantes, compatibles y sin repetir
+vacio f(entero n, decimal d, cadena s, booleano b) {
+    final entero K = 2;
+    entero v = 3;
+    cambiar (d) { caso 1: romper; }
+    cambiar (b) { defecto: romper; }
+    cambiar (n) {
+        caso 1: romper;
+        caso K: romper;
+        caso v: romper;
+        caso 1: romper;
+        caso 1 + 1: romper;
+        caso "x": romper;
+        caso 'a': romper;
+        caso 97: romper;
+    }
+    cambiar (s) {
+        caso "a": romper;
+        caso 1: romper;
+        caso "a": romper;
+    }
+}

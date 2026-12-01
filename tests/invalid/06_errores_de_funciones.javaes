@@ -1,0 +1,17 @@
+// ESPERADO: error linea=12 columna=16 mensaje contiene "no esta declarado"
+// ESPERADO: error linea=13 columna=16 mensaje contiene "espera 2 argumento(s)"
+// ESPERADO: error linea=14 columna=5 mensaje contiene "es un metodo"
+// ESPERADO: error linea=15 columna=5 mensaje contiene "no esta declarado"
+// INVALIDO 6 (ERRORES SEMANTICOS): variable no declarada, numero incorrecto de
+// argumentos, asignacion a una funcion y funcion inexistente
+entero multiplicar(entero a, entero b) {
+    retornar a * b;
+}
+
+vacio principal() {
+    entero x = y + 5;
+    entero r = multiplicar(10);
+    multiplicar = 3;
+    dividir(r, x);
+    imprimir(r + x);
+}

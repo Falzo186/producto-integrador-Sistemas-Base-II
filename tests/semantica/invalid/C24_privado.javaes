@@ -1,0 +1,23 @@
+// ESPERADO: error linea=17 columna=20 mensaje contiene "el atributo 'saldo' es 'privado' en la clase 'Cuenta' y no es accesible desde aqui"
+// ESPERADO: error linea=18 columna=11 mensaje contiene "el metodo 'auditar' es 'privado' en la clase 'Cuenta' y no es accesible desde aqui"
+// ESPERADO: error linea=19 columna=18 mensaje contiene "la variable global 'secreto' es 'privado' y no es accesible desde la clase 'Banco'"
+// ESPERADO: error linea=20 columna=9 mensaje contiene "el metodo global 'oculto' es 'privado' y no es accesible desde la clase 'Banco'"
+// C24: 'privado' solo es accesible dentro de la clase que lo declara
+clase Cuenta {
+    privado decimal saldo = 0.0;
+    privado vacio auditar() { imprimir(saldo); }
+    publico vacio depositar(decimal m) { saldo += m; auditar(); }
+    vacio comparar(Cuenta otra) { imprimir(otra.saldo > saldo); otra.auditar(); }
+}
+privado entero secreto = 7;
+privado vacio oculto() { imprimir(secreto); }
+clase Banco {
+    vacio operar(Cuenta c) {
+        c.depositar(1.5);
+        imprimir(c.saldo);
+        c.auditar();
+        imprimir(secreto);
+        oculto();
+    }
+}
+vacio f() { oculto(); imprimir(secreto); }

@@ -1,0 +1,24 @@
+// ESPERADO: error linea=14 columna=14 mensaje contiene "el metodo 'sumar(entero, entero)' espera 2 argumento(s), pero recibio 1"
+// ESPERADO: error linea=15 columna=14 mensaje contiene "el metodo 'sumar(entero, entero)' espera 2 argumento(s), pero recibio 3"
+// ESPERADO: error linea=16 columna=23 mensaje contiene "en el argumento 2 de 'sumar': tipos incompatibles, 'cadena' no se puede convertir a 'entero'"
+// ESPERADO: error linea=17 columna=20 mensaje contiene "en el argumento 1 de 'sumar': posible perdida de precision al convertir 'decimal' a 'entero'"
+// ESPERADO: error linea=18 columna=5 mensaje contiene "ninguna version del metodo 'mostrar' acepta los argumentos (booleano)"
+// ESPERADO: error linea=19 columna=5 mensaje contiene "la llamada a 'mezcla' es ambigua: mas de una version acepta los argumentos (entero, entero)"
+// C22: cantidad y tipo de argumentos; resolucion de sobrecarga
+entero sumar(entero a, entero b) { retornar a + b; }
+vacio mostrar(entero n) { imprimir(n); }
+vacio mostrar(cadena s) { imprimir(s); }
+vacio mezcla(entero a, decimal b) { imprimir(a + b); }
+vacio mezcla(decimal a, entero b) { imprimir(a + b); }
+vacio f() {
+    imprimir(sumar(1));
+    imprimir(sumar(1, 2, 3));
+    imprimir(sumar(1, "dos"));
+    imprimir(sumar(1.5, 2));
+    mostrar(verdadero);
+    mezcla(1, 2);
+    mostrar(5);
+    mostrar("cinco");
+    mostrar('c');
+    mezcla(1, 2.0);
+}
