@@ -8,61 +8,59 @@
 
 ## Compilación y ejecución
 
-1. Abra PowerShell o CMD en la carpeta principal del repositorio o en `producto-integrador`.
-2. Compile (genera las clases de ANTLR en `gen/` y compila todo en `build/`):
+Un único script hace todo: genera las clases de ANTLR, compila el proyecto y abre el menú.
 
-```powershell
-.\compilar.bat
-```
-
-3. Ejecute el menú:
+1. Abra PowerShell o CMD dentro de la carpeta `producto-integrador`.
+2. Ejecute:
 
 ```powershell
 .\ejecutar.bat
 ```
 
-No ejecute `Main.java` directamente desde un IDE sin haber compilado: las clases de ANTLR deben generarse primero.
+La primera vez tarda unos segundos (genera y compila); si ya estaba compilado, vuelve a
+compilar igual para garantizar que todo esté actualizado y luego abre el menú.
+
+No ejecute `Main.java` directamente desde un IDE sin haber corrido `ejecutar.bat` antes: las
+clases de ANTLR deben generarse primero.
 
 ## Menú
 
 | Opción | Qué hace |
 |---|---|
-| 1. Análisis léxico | Tabla de tokens con lexema, línea y columna; ofrece mostrar el árbol |
-| 2. Análisis sintáctico | Valida la estructura y reporta los errores sintácticos |
-| 3. Árbol sintáctico | Muestra el árbol de un programa sin errores |
-| 4. Ejemplos válidos | Analiza un programa de `tests/valid` y ofrece ejecutarlo |
-| 5. Ejemplos con error | Analiza un programa de `tests/invalid` |
-| 6. Análisis semántico | Errores y advertencias semánticas |
-| 7. Análisis completo | Las tres fases; se detiene en la primera con errores |
-| 8. Traducir, compilar y ejecutar | Guarda los `.java` en `salida/`, los compila y ejecuta `principal()` |
-| 9. Salir | Cierra el programa |
+| 1. Mostrar árbol sintáctico | Muestra el árbol de un programa sin errores |
+| 2. Ejecutar ejemplo válido | Elige un programa de `tests/valid`: lo analiza por completo y, si no tiene errores, lo traduce a Java, lo compila y lo ejecuta — todo de forma automática |
+| 3. Ejecutar ejemplo con error | Elige un programa de `tests/invalid` y muestra sus errores |
+| 4. Análisis completo | Léxico, sintáctico y semántico de un archivo cualquiera; se detiene en la primera fase con errores |
+| 5. Traducir, compilar y ejecutar | Para un archivo cualquiera: guarda los `.java` en `salida/`, muestra el código generado, lo compila y ejecuta `principal()` |
+| 6. Salir | Cierra el programa |
 
-En las opciones 1, 2, 3, 6, 7 y 8 se escribe la ruta del archivo; `0` usa `tests/valid/01_calculadora.javaes`.
+En las opciones 1, 4 y 5 se escribe la ruta del archivo; `0` usa `tests/valid/01_calculadora.javaes`.
+En las opciones 2 y 3 se elige un número de una lista.
 
 ## Programas incluidos
 
-**`tests/valid`**
+**`tests/valid`** (5 programas)
 
 - 01_calculadora: variables, operadores, métodos, `si` y `cambiar`
 - 02_ciclos: `para`, `mientras`, `hacer`, `romper`, `continuar` y recursión
 - 03_clases: clases, objetos, `este`, sobrecarga y miembros estáticos
 - 04_excepciones: `intentar`, `capturar`, `finalmente`
 - 05_entrada_datos: `leer()` (pide nombre y edad)
-- 06_programa_completo: funciones, variables globales y locales y control de flujo anidado
 
-**`tests/invalid`**
+**`tests/invalid`** (5 programas)
 
 - 01_error_lexico
 - 02_error_sintactico: falta de `;`, paréntesis sin cerrar y palabra reservada mal ubicada
 - 03_error_semantico_tipos
 - 04_error_semantico_ciclos
 - 05_error_semantico_clases
-- 06_errores_de_funciones: variable no declarada, argumentos incorrectos y asignación a función
-- 07_errores_de_tipo: operaciones incompatibles y retorno de tipo incorrecto
 
-**`tests/runtime`**: `division_entre_cero.javaes` (se usa con la opción 8).
+**`tests/runtime`**: `division_entre_cero.javaes` (se usa con la opción 5, de forma manual).
 
-**`examples`**: programas de ejemplo para la opción 8.
+**`examples`**: programas de ejemplo adicionales para usar con la opción 5.
+
+**`tests/semantica`**: los 24 válidos y 60 inválidos de la batería automática (`PruebasSemanticas`),
+no se usan desde el menú.
 
 ## Solución de problemas
 
@@ -70,4 +68,4 @@ En las opciones 1, 2, 3, 6, 7 y 8 se escribe la ruta del archivo; `0` usa `tests
 |---|---|
 | `javac` no se reconoce | Instale un JDK 17 o superior y agregue su carpeta `bin` al PATH |
 | `UnsupportedClassVersionError` | El `java` del PATH es más antiguo que el `javac`: use la misma versión |
-| Carpeta `build` no encontrada | Ejecute primero `compilar.bat` |
+| Error de compilación al ejecutar `ejecutar.bat` | Revise el mensaje de `javac`; suele deberse a un archivo editado a mano con un error de sintaxis Java |

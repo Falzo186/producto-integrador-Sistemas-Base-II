@@ -1,6 +1,6 @@
 Entrada: tests/valid/05_entrada_datos.javaes
 
-=== ANALISIS COMPLETO (opcion 7) ===
+--- Ejemplo: 05_entrada_datos.javaes ---
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
@@ -139,7 +139,6 @@ Entrada: tests/valid/05_entrada_datos.javaes
 
  Análisis semántico completado sin errores.
 
-=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         TRADUCCIÓN A JAVA                                 ║
@@ -149,7 +148,6 @@ Entrada: tests/valid/05_entrada_datos.javaes
    - ProgramaGlobal.java
    - JavaESRuntime.java
 
-¿Mostrar el código Java? (1=sí, 2=no): 
 // ===== ProgramaGlobal.java =====
 public class ProgramaGlobal {
     static int leerEdad() {
@@ -212,3 +210,16 @@ Escribe tu edad:
 Hola Carlos, tienes 20 y eres mayor de edad
 
  Ejecución terminada correctamente.
+
+
+
+================================
+Ejemplos Validos
+================================
+1. 01_calculadora.javaes
+2. 02_ciclos.javaes
+3. 03_clases.javaes
+4. 04_excepciones.javaes
+5. 05_entrada_datos.javaes
+0. Volver al menú principal
+Seleccione un ejemplo: 

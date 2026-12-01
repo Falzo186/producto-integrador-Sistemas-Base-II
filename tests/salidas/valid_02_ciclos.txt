@@ -1,6 +1,6 @@
 Entrada: tests/valid/02_ciclos.javaes
 
-=== ANALISIS COMPLETO (opcion 7) ===
+--- Ejemplo: 02_ciclos.javaes ---
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
@@ -291,7 +291,6 @@ Entrada: tests/valid/02_ciclos.javaes
 
  Análisis semántico completado sin errores.
 
-=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         TRADUCCIÓN A JAVA                                 ║
@@ -300,7 +299,6 @@ Entrada: tests/valid/02_ciclos.javaes
  Archivos generados en salida\02_ciclos:
    - ProgramaGlobal.java
 
-¿Mostrar el código Java? (1=sí, 2=no): 
 // ===== ProgramaGlobal.java =====
 public class ProgramaGlobal {
     static boolean esPrimo(int n) {
@@ -383,3 +381,16 @@ Cuenta regresiva: 3 2 1
 Fibonacci de 15: 610
 
  Ejecución terminada correctamente.
+
+
+
+================================
+Ejemplos Validos
+================================
+1. 01_calculadora.javaes
+2. 02_ciclos.javaes
+3. 03_clases.javaes
+4. 04_excepciones.javaes
+5. 05_entrada_datos.javaes
+0. Volver al menú principal
+Seleccione un ejemplo: 

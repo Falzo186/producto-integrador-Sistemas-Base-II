@@ -1,6 +1,6 @@
 Entrada: tests/runtime/division_entre_cero.javaes
 
-=== ANALISIS COMPLETO (opcion 7) ===
+=== ANALISIS COMPLETO (opcion 4) ===
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
@@ -62,7 +62,7 @@ Entrada: tests/runtime/division_entre_cero.javaes
 
  Análisis semántico completado sin errores.
 
-=== TRADUCCION, COMPILACION Y EJECUCION (opcion 8) ===
+=== TRADUCCION, COMPILACION Y EJECUCION (opcion 5) ===
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         TRADUCCIÓN A JAVA                                 ║
@@ -71,7 +71,6 @@ Entrada: tests/runtime/division_entre_cero.javaes
  Archivos generados en salida\division_entre_cero:
    - ProgramaGlobal.java
 
-¿Mostrar el código Java? (1=sí, 2=no): 
 // ===== ProgramaGlobal.java =====
 public class ProgramaGlobal {
     static int dividir(int a, int b) {

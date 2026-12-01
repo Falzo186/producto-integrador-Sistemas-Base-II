@@ -1,6 +1,6 @@
 Entrada: tests/invalid/03_error_semantico_tipos.javaes
 
-=== ANALISIS COMPLETO (opcion 7) ===
+--- Ejemplo: 03_error_semantico_tipos.javaes ---
 
 ╔═══════════════════════════════════════════════════════════╗
 ║         ANÁLISIS LÉXICO - TOKENS DETECTADOS                 ║
@@ -142,3 +142,16 @@ Entrada: tests/invalid/03_error_semantico_tipos.javaes
 
  Se detectaron 6 error(es) semántico(s) y 0 advertencia(s).
    No se genera la traducción a Java: corrija los errores reportados arriba.
+
+
+
+================================
+Ejemplos Invalidos
+================================
+1. 01_error_lexico.javaes
+2. 02_error_sintactico.javaes
+3. 03_error_semantico_tipos.javaes
+4. 04_error_semantico_ciclos.javaes
+5. 05_error_semantico_clases.javaes
+0. Volver al menú principal
+Seleccione un ejemplo: 

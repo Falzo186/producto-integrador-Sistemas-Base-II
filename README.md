@@ -8,7 +8,7 @@ y ejecución del programa traducido.
 
 - **Materia:** Programación de Sistemas de Base 2
 - **Institución:** Universidad Autónoma de Tamaulipas
-- **Semestre:** 9 M 2026-2
+- **Semestre:** 2026-2
 - **Profesor:** Muñoz Quintero Dante Adolfo
 
 ## Integrantes
@@ -69,10 +69,10 @@ javac -version
 
 ### Compilar y ejecutar
 
-Desde la carpeta principal del repositorio o desde `producto-integrador`:
+Un único script hace todo: genera las clases de ANTLR, compila el proyecto y abre el menú.
+Dentro de la carpeta `producto-integrador`:
 
 ```powershell
-.\compilar.bat
 .\ejecutar.bat
 ```
 
@@ -80,23 +80,24 @@ Desde la carpeta principal del repositorio o desde `producto-integrador`:
 
 | Opción | Acción |
 |---|---|
-| 1 | Análisis léxico |
-| 2 | Análisis sintáctico |
-| 3 | Árbol sintáctico |
-| 4 | Ejemplos válidos |
-| 5 | Ejemplos con error |
-| 6 | Análisis semántico |
-| 7 | Análisis completo (léxico, sintáctico y semántico) |
-| 8 | Traducir a Java, compilar y ejecutar |
-| 9 | Salir |
+| 1 | Mostrar árbol sintáctico |
+| 2 | Ejecutar ejemplo válido |
+| 3 | Ejecutar ejemplo con error |
+| 4 | Análisis completo (léxico, sintáctico y semántico) |
+| 5 | Traducir a Java, compilar y ejecutar |
+| 6 | Salir |
 
-En las opciones que piden un archivo se escribe su ruta, por ejemplo `tests/valid/06_programa_completo.javaes`.
+En las opciones 2 y 3 se elige un ejemplo de una lista: se muestra el análisis completo y, si el
+programa es válido, se traduce, compila y ejecuta de inmediato, sin preguntar nada más.
+En las opciones 1, 4 y 5 se escribe la ruta de un archivo, por ejemplo `tests/valid/01_calculadora.javaes`.
 
-### Ejecutar la suite de pruebas
+### Ejecutar la suite de pruebas automáticas (opcional)
 
 ```powershell
-.\probar.bat
+java -cp "build;antlr-4.13.2-complete.jar" PruebasSemanticas
 ```
+
+(Requiere haber ejecutado antes `ejecutar.bat` al menos una vez, para que exista `build/`.)
 
 ## Estructura del Proyecto
 
@@ -104,7 +105,7 @@ En las opciones que piden un archivo se escribe su ruta, por ejemplo `tests/vali
 producto-integrador/
 ├── README.md
 ├── LICENSE
-├── compilar.bat · ejecutar.bat · probar.bat
+├── ejecutar.bat          Único script: compila y ejecuta
 ├── antlr-4.13.2-complete.jar
 ├── src/                  Código fuente del compilador
 │   ├── main/             Punto de entrada (menú)

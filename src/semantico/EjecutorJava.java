@@ -19,7 +19,6 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Scanner;
 import java.util.Set;
 import java.util.concurrent.TimeUnit;
 import java.util.stream.Stream;
@@ -44,7 +43,7 @@ public class EjecutorJava {
     private static final int SEGUNDOS_MAXIMOS_CON_LEER = 120; // el usuario necesita tiempo para escribir
     private static final int LINEAS_MAXIMAS = 500;            // evita inundar la consola
 
-    public static void traducirCompilarEjecutar(String rutaArchivo, Scanner entrada) {
+    public static void traducirCompilarEjecutar(String rutaArchivo) {
         String texto = SemanticRunner.leerArchivo(rutaArchivo);
         if (texto == null) {
             return;
@@ -85,12 +84,11 @@ public class EjecutorJava {
             for (File f : fuentes) {
                 System.out.println("   - " + f.getName());
             }
-            System.out.print("\n¿Mostrar el código Java? (1=sí, 2=no): ");
-            if (entrada.nextLine().trim().equals("1")) {
-                for (Map.Entry<String, String> archivo : r.traduccion.entrySet()) {
-                    System.out.println("\n// ===== " + archivo.getKey() + " =====");
-                    System.out.print(archivo.getValue());
-                }
+            // Se muestra siempre el codigo generado (sin preguntar): es la
+            // demostracion de que la traduccion a Java se hizo correctamente.
+            for (Map.Entry<String, String> archivo : r.traduccion.entrySet()) {
+                System.out.println("\n// ===== " + archivo.getKey() + " =====");
+                System.out.print(archivo.getValue());
             }
 
             titulo("COMPILACIÓN CON JAVA");

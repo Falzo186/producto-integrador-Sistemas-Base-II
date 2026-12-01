@@ -69,14 +69,14 @@ Las clases del análisis semántico y la traducción están en `src/semantico/`;
 | `AnalizadorFlujo` | **Recorrido 3.** Por dónde puede pasar la ejecución: código inalcanzable, `retornar` en todos los caminos y asignación definida (JLS cap. 16). Lleva un estado por punto del programa y lo une en cada bifurcación. | árbol decorado | errores del grupo D + advertencia W1 |
 | `TraductorJava` | **Acciones semánticas de traducción.** Visitor con resultado `String`: cada nodo devuelve su código Java armado con el de sus hijos (atributo sintetizado `codigo`). Solo corre si no hubo errores. | árbol decorado + tabla | `Map<archivo.java, código>` |
 | `SemanticRunner` | Orquesta el pipeline completo con el mismo patrón que `ParserRunner`, e imprime el resultado. | ruta del archivo | salida en consola + `Resultado` |
-| `EjecutorJava` | Última etapa (opción 8): guarda los `.java` en `salida/<programa>/`, los compila con el JDK, muestra los errores de `javac` si los hay y ejecuta el programa en un proceso aparte, con límite de tiempo (10 s; 120 s si usa `leer()`) y de 500 líneas de salida. | ruta del archivo | archivos `.java`, `.class` y salida del programa |
+| `EjecutorJava` | Última etapa (opción 5): guarda los `.java` en `salida/<programa>/`, los compila con el JDK, muestra los errores de `javac` si los hay y ejecuta el programa en un proceso aparte, con límite de tiempo (10 s; 120 s si usa `leer()`) y de 500 líneas de salida. | ruta del archivo | archivos `.java`, `.class` y salida del programa |
 | `PruebasSemanticas` | Batería automática (sin JUnit ni dependencias): compara los diagnósticos contra lo declarado en cada archivo de prueba, compila la traducción con `javac` y ejecuta los programas para comparar su salida. | carpetas de ejemplos | resumen + código de salida 0/1 |
 
 ---
 
 ## 3. Flujo de llamadas (para el diagrama de secuencia)
 
-Secuencia real de la opción **7 (análisis completo)** del menú. Cada punto es una llamada:
+Secuencia real de la opción **4 (análisis completo)** del menú. Cada punto es una llamada:
 
 1. `Main.main` lee la opción y la ruta del archivo → llama a `SemanticRunner.ejecutarCompleto(ruta)`.
 2. `SemanticRunner` → `LexerRunner.ejecutarLexico(ruta)`: construye `JavaESLexer`, lo envuelve en
@@ -101,22 +101,22 @@ Secuencia real de la opción **7 (análisis completo)** del menú. Cada punto es
 6. `SemanticRunner.imprimirResultado(resultado)`:
    1. `reporte.imprimir()` → ordena, quita duplicados e imprime las cajas de errores y advertencias.
    2. Imprime el banner `ANÁLISIS SEMÁNTICO` y el resumen (sin errores / N errores y M advertencias).
-   3. Las opciones 6 y 7 **no imprimen** la traducción (`MOSTRAR_TRADUCCION = false`); para verla, guardarla y ejecutarla está la opción 8.
+   3. `SemanticRunner.ejecutarCompleto` no imprime la traducción por sí solo (`MOSTRAR_TRADUCCION = false`
+      dentro de `SemanticRunner`); quien la muestra es `EjecutorJava`, en la opción 5.
 7. Vuelve a `Main`, que muestra otra vez el menú.
 
-La opción **8 (traducir, compilar y ejecutar)**:
+La opción **5 (traducir, compilar y ejecutar)**:
 
-1. `Main` → `EjecutorJava.traducirCompilarEjecutar(ruta, scanner)`.
+1. `Main` → `EjecutorJava.traducirCompilarEjecutar(ruta)`.
 2. `EjecutorJava` → `SemanticRunner.analizarTexto(texto, true)`; si hay errores se muestran y termina.
-3. `guardar(...)` escribe los `.java` en `salida/<programa>/` y, si el usuario quiere, muestra el código.
+3. `guardar(...)` escribe los `.java` en `salida/<programa>/`; se imprime siempre el código generado.
 4. `compilar(...)` usa `javax.tools.JavaCompiler`; si `javac` rechaza algo, muestra el mensaje y termina.
 5. Si hay `principal()`, `ejecutar(...)` lanza otro proceso de Java y muestra su salida.
 
-Las opciones **4 y 5** (ejemplos) ejecutan el análisis completo, ofrecen el árbol sintáctico y,
-si el programa no tiene errores, ofrecen traducirlo y ejecutarlo.
-
-La opción **6 (análisis semántico)** es el mismo flujo sin los pasos 2–4: llama directo a
-`analizarTexto(texto, true)`, de modo que el `ParserErrorListener` imprime los errores
+Las opciones **2 y 3** (ejemplos válidos e inválidos) ejecutan el análisis completo y, si el
+programa no tiene errores, encadenan automáticamente la opción 5 (sin preguntar nada): por eso
+al elegir un ejemplo válido se ve de corrido el análisis, la traducción, la compilación y la
+ejecución.
 sintácticos si los hay.
 
 ---
@@ -218,38 +218,36 @@ bytecode propio ni se optimiza: de eso se encarga `javac` y la máquina virtual 
   el fallo está controlado y se informa ("demasiados niveles de anidamiento"), no se cae el programa.
 - **Llamadas a Java.** Como no se verifican, un programa puede pasar el análisis semántico y ser
   rechazado por `javac` (método inexistente, tipo incompatible devuelto por una lista, excepción
-  verificada sin capturar). La opción 8 compila el resultado y muestra ese error, referido al
+  verificada sin capturar). La opción 5 (o la 2, que la invoca automáticamente) compila el
+  resultado y muestra ese error, referido al
   archivo `.java` generado.
 - **Validaciones imposibles sin tocar la gramática:** ninguna. No fue necesario modificar la gramática.
-  Sí se agregó `-visitor` a la generación de ANTLR en `compilar.bat` (genera
+  Sí se agregó `-visitor` a la generación de ANTLR en `ejecutar.bat` (genera
   `JavaESParserVisitor`/`JavaESParserBaseVisitor`, que usan el analizador y el traductor).
 
 ---
 
 ## 7. Cómo ejecutar
 
-**Compilar desde cero** (genera las clases de ANTLR con `-visitor` y compila todo):
-
-```batch
-.\compilar.bat
-```
-
-**Usar el analizador** (opciones 6 y 7 del menú; las opciones 1 a 3 no cambiaron):
+Un único script compila (clases de ANTLR con `-visitor` incluidas) y ejecuta todo:
 
 ```batch
 .\ejecutar.bat
 ```
 
 ```
-6. Ejecutar análisis semántico                              -> solo la fase semántica
-7. Ejecutar análisis completo (léxico, sintáctico y semántico)
-8. Traducir a Java, compilar y ejecutar
+1. Mostrar árbol sintáctico
+2. Ejecutar ejemplo válido                -> analiza, traduce, compila y ejecuta sin preguntar
+3. Ejecutar ejemplo con error              -> analiza y muestra los errores
+4. Ejecutar análisis completo (léxico, sintáctico y semántico)
+5. Traducir a Java, compilar y ejecutar
+6. Salir
 ```
 
-**Correr la batería de pruebas** (desde la raíz del proyecto):
+**Correr la batería de pruebas** (ya compilado, desde `producto-integrador`):
 
 ```batch
-.\probar.bat
+java -cp "build;antlr-4.13.2-complete.jar" PruebasSemanticas
 ```
 
 Termina con código de salida 0 si todo pasa y 1 si algo falla. Verifica:
@@ -260,7 +258,7 @@ Termina con código de salida 0 si todo pasa y 1 si algo falla. Verifica:
    traducción conserva el significado);
 4. los 60 programas de `tests/semantica/invalid/` producen **exactamente** los
    diagnósticos declarados, en tipo, línea, columna y texto;
-5. los 6 programas válidos y 7 inválidos del menú (`tests/valid` y `tests/invalid`):
+5. los 5 programas válidos y 5 inválidos del menú (`tests/valid` y `tests/invalid`):
    los válidos compilan y dan la salida esperada; los inválidos dan sus errores esperados;
 6. casos extremos (programa vacío, solo comentarios, 200 errores seguidos, 150 `si` anidados,
    expresión de 2000 operandos, 20000 paréntesis).
