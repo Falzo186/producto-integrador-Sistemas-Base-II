@@ -70,7 +70,7 @@ javac -version
 ### Compilar y ejecutar
 
 Un único script hace todo: genera las clases de ANTLR, compila el proyecto y abre el menú.
-Dentro de la carpeta `producto-integrador`:
+Desde la raíz del repositorio (`producto-integrador-Sistemas-Base-II`):
 
 ```powershell
 .\ejecutar.bat
